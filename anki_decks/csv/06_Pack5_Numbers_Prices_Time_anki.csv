@@ -1,0 +1,301 @@
+﻿Cue_RO,English,Category,Portuguese_ptPT,Notes,Tags
+0 — zero,zero,0–100,zero,,pack5 numbers_time_prices
+1 — unu,one,0–100,um,"Feminine: uma (uma hora, uma mesa).",pack5 numbers_time_prices
+2 — doi,two,0–100,dois,"Feminine: duas (duas horas, duas pessoas).",pack5 numbers_time_prices
+3 — trei,three,0–100,três,,pack5 numbers_time_prices
+4 — patru,four,0–100,quatro,,pack5 numbers_time_prices
+5 — cinci,five,0–100,cinco,,pack5 numbers_time_prices
+6 — șase,six,0–100,seis,,pack5 numbers_time_prices
+7 — șapte,seven,0–100,sete,,pack5 numbers_time_prices
+8 — opt,eight,0–100,oito,,pack5 numbers_time_prices
+9 — nouă,nine,0–100,nove,,pack5 numbers_time_prices
+10 — zece,ten,0–100,dez,,pack5 numbers_time_prices
+11 — unsprezece,eleven,0–100,onze,,pack5 numbers_time_prices
+12 — doisprezece,twelve,0–100,doze,,pack5 numbers_time_prices
+13 — treisprezece,thirteen,0–100,treze,,pack5 numbers_time_prices
+14 — paisprezece,fourteen,0–100,catorze,Standard Portugal spelling: catorze.,pack5 numbers_time_prices
+15 — cincisprezece,fifteen,0–100,quinze,,pack5 numbers_time_prices
+16 — șaisprezece,sixteen,0–100,dezasseis,"Portugal spelling with 'a' (dezasseis/dezassete/dezanove), NOT Brazil 'e'!",pack5 numbers_time_prices
+17 — șaptesprezece,seventeen,0–100,dezassete,"Portugal spelling with 'a' (dezasseis/dezassete/dezanove), NOT Brazil 'e'!",pack5 numbers_time_prices
+18 — optsprezece,eighteen,0–100,dezoito,,pack5 numbers_time_prices
+19 — nouăsprezece,nineteen,0–100,dezanove,"Portugal spelling with 'a' (dezasseis/dezassete/dezanove), NOT Brazil 'e'!",pack5 numbers_time_prices
+20 — douăzeci,twenty,0–100,vinte,,pack5 numbers_time_prices
+21 — douăzeci și unu,twenty-one,0–100,vinte e um,,pack5 numbers_time_prices
+22 — douăzeci și doi,twenty-two,0–100,vinte e dois,,pack5 numbers_time_prices
+23 — douăzeci și trei,twenty-three,0–100,vinte e três,,pack5 numbers_time_prices
+24 — douăzeci și patru,twenty-four,0–100,vinte e quatro,,pack5 numbers_time_prices
+25 — douăzeci și cinci,twenty-five,0–100,vinte e cinco,,pack5 numbers_time_prices
+26 — douăzeci și șase,twenty-six,0–100,vinte e seis,,pack5 numbers_time_prices
+27 — douăzeci și șapte,twenty-seven,0–100,vinte e sete,,pack5 numbers_time_prices
+28 — douăzeci și opt,twenty-eight,0–100,vinte e oito,,pack5 numbers_time_prices
+29 — douăzeci și nouă,twenty-nine,0–100,vinte e nove,,pack5 numbers_time_prices
+30 — treizeci,thirty,0–100,trinta,,pack5 numbers_time_prices
+31 — treizeci și unu,thirty-one,0–100,trinta e um,,pack5 numbers_time_prices
+32 — treizeci și doi,thirty-two,0–100,trinta e dois,,pack5 numbers_time_prices
+33 — treizeci și trei,thirty-three,0–100,trinta e três,,pack5 numbers_time_prices
+34 — treizeci și patru,thirty-four,0–100,trinta e quatro,,pack5 numbers_time_prices
+35 — treizeci și cinci,thirty-five,0–100,trinta e cinco,,pack5 numbers_time_prices
+36 — treizeci și șase,thirty-six,0–100,trinta e seis,,pack5 numbers_time_prices
+37 — treizeci și șapte,thirty-seven,0–100,trinta e sete,,pack5 numbers_time_prices
+38 — treizeci și opt,thirty-eight,0–100,trinta e oito,,pack5 numbers_time_prices
+39 — treizeci și nouă,thirty-nine,0–100,trinta e nove,,pack5 numbers_time_prices
+40 — patruzeci,forty,0–100,quarenta,,pack5 numbers_time_prices
+41 — patruzeci și unu,forty-one,0–100,quarenta e um,,pack5 numbers_time_prices
+42 — patruzeci și doi,forty-two,0–100,quarenta e dois,,pack5 numbers_time_prices
+43 — patruzeci și trei,forty-three,0–100,quarenta e três,,pack5 numbers_time_prices
+44 — patruzeci și patru,forty-four,0–100,quarenta e quatro,,pack5 numbers_time_prices
+45 — patruzeci și cinci,forty-five,0–100,quarenta e cinco,,pack5 numbers_time_prices
+46 — patruzeci și șase,forty-six,0–100,quarenta e seis,,pack5 numbers_time_prices
+47 — patruzeci și șapte,forty-seven,0–100,quarenta e sete,,pack5 numbers_time_prices
+48 — patruzeci și opt,forty-eight,0–100,quarenta e oito,,pack5 numbers_time_prices
+49 — patruzeci și nouă,forty-nine,0–100,quarenta e nove,,pack5 numbers_time_prices
+50 — cincizeci,fifty,0–100,cinquenta,AO90 modern spelling: cinquenta.,pack5 numbers_time_prices
+51 — cincizeci și unu,fifty-one,0–100,cinquenta e um,,pack5 numbers_time_prices
+52 — cincizeci și doi,fifty-two,0–100,cinquenta e dois,,pack5 numbers_time_prices
+53 — cincizeci și trei,fifty-three,0–100,cinquenta e três,,pack5 numbers_time_prices
+54 — cincizeci și patru,fifty-four,0–100,cinquenta e quatro,,pack5 numbers_time_prices
+55 — cincizeci și cinci,fifty-five,0–100,cinquenta e cinco,,pack5 numbers_time_prices
+56 — cincizeci și șase,fifty-six,0–100,cinquenta e seis,,pack5 numbers_time_prices
+57 — cincizeci și șapte,fifty-seven,0–100,cinquenta e sete,,pack5 numbers_time_prices
+58 — cincizeci și opt,fifty-eight,0–100,cinquenta e oito,,pack5 numbers_time_prices
+59 — cincizeci și nouă,fifty-nine,0–100,cinquenta e nove,,pack5 numbers_time_prices
+60 — șaizeci,sixty,0–100,sessenta,,pack5 numbers_time_prices
+61 — șaizeci și unu,sixty-one,0–100,sessenta e um,,pack5 numbers_time_prices
+62 — șaizeci și doi,sixty-two,0–100,sessenta e dois,,pack5 numbers_time_prices
+63 — șaizeci și trei,sixty-three,0–100,sessenta e três,,pack5 numbers_time_prices
+64 — șaizeci și patru,sixty-four,0–100,sessenta e quatro,,pack5 numbers_time_prices
+65 — șaizeci și cinci,sixty-five,0–100,sessenta e cinco,,pack5 numbers_time_prices
+66 — șaizeci și șase,sixty-six,0–100,sessenta e seis,,pack5 numbers_time_prices
+67 — șaizeci și șapte,sixty-seven,0–100,sessenta e sete,,pack5 numbers_time_prices
+68 — șaizeci și opt,sixty-eight,0–100,sessenta e oito,,pack5 numbers_time_prices
+69 — șaizeci și nouă,sixty-nine,0–100,sessenta e nove,,pack5 numbers_time_prices
+70 — șaptezeci,seventy,0–100,setenta,,pack5 numbers_time_prices
+71 — șaptezeci și unu,seventy-one,0–100,setenta e um,,pack5 numbers_time_prices
+72 — șaptezeci și doi,seventy-two,0–100,setenta e dois,,pack5 numbers_time_prices
+73 — șaptezeci și trei,seventy-three,0–100,setenta e três,,pack5 numbers_time_prices
+74 — șaptezeci și patru,seventy-four,0–100,setenta e quatro,,pack5 numbers_time_prices
+75 — șaptezeci și cinci,seventy-five,0–100,setenta e cinco,,pack5 numbers_time_prices
+76 — șaptezeci și șase,seventy-six,0–100,setenta e seis,,pack5 numbers_time_prices
+77 — șaptezeci și șapte,seventy-seven,0–100,setenta e sete,,pack5 numbers_time_prices
+78 — șaptezeci și opt,seventy-eight,0–100,setenta e oito,,pack5 numbers_time_prices
+79 — șaptezeci și nouă,seventy-nine,0–100,setenta e nove,,pack5 numbers_time_prices
+80 — optzeci,eighty,0–100,oitenta,,pack5 numbers_time_prices
+81 — optzeci și unu,eighty-one,0–100,oitenta e um,,pack5 numbers_time_prices
+82 — optzeci și doi,eighty-two,0–100,oitenta e dois,,pack5 numbers_time_prices
+83 — optzeci și trei,eighty-three,0–100,oitenta e três,,pack5 numbers_time_prices
+84 — optzeci și patru,eighty-four,0–100,oitenta e quatro,,pack5 numbers_time_prices
+85 — optzeci și cinci,eighty-five,0–100,oitenta e cinco,,pack5 numbers_time_prices
+86 — optzeci și șase,eighty-six,0–100,oitenta e seis,,pack5 numbers_time_prices
+87 — optzeci și șapte,eighty-seven,0–100,oitenta e sete,,pack5 numbers_time_prices
+88 — optzeci și opt,eighty-eight,0–100,oitenta e oito,,pack5 numbers_time_prices
+89 — optzeci și nouă,eighty-nine,0–100,oitenta e nove,,pack5 numbers_time_prices
+90 — nouăzeci,ninety,0–100,noventa,,pack5 numbers_time_prices
+91 — nouăzeci și unu,ninety-one,0–100,noventa e um,,pack5 numbers_time_prices
+92 — nouăzeci și doi,ninety-two,0–100,noventa e dois,,pack5 numbers_time_prices
+93 — nouăzeci și trei,ninety-three,0–100,noventa e três,,pack5 numbers_time_prices
+94 — nouăzeci și patru,ninety-four,0–100,noventa e quatro,,pack5 numbers_time_prices
+95 — nouăzeci și cinci,ninety-five,0–100,noventa e cinco,,pack5 numbers_time_prices
+96 — nouăzeci și șase,ninety-six,0–100,noventa e seis,,pack5 numbers_time_prices
+97 — nouăzeci și șapte,ninety-seven,0–100,noventa e sete,,pack5 numbers_time_prices
+98 — nouăzeci și opt,ninety-eight,0–100,noventa e oito,,pack5 numbers_time_prices
+99 — nouăzeci și nouă,ninety-nine,0–100,noventa e nove,,pack5 numbers_time_prices
+100 — o sută,one hundred,0–100,cem,,pack5 numbers_time_prices
+101 — o sută unu,one hundred and one,Hundreds,cento e um,"Above 100, 'cem' becomes 'cento e...'",pack5 numbers_time_prices
+105 — o sută cinci,one hundred and five,Hundreds,cento e cinco,,pack5 numbers_time_prices
+110 — o sută zece,one hundred and ten,Hundreds,cento e dez,,pack5 numbers_time_prices
+120 — o sută douăzeci,one hundred and twenty,Hundreds,cento e vinte,,pack5 numbers_time_prices
+125 — o sută douăzeci și cinci,one hundred and twenty-five,Hundreds,cento e vinte e cinco,,pack5 numbers_time_prices
+150 — o sută cincizeci,one hundred and fifty,Hundreds,cento e cinquenta,,pack5 numbers_time_prices
+199 — o sută nouăzeci și nouă,one hundred and ninety-nine,Hundreds,cento e noventa e nove,,pack5 numbers_time_prices
+200 — două sute,two hundred,Hundreds,duzentos,Feminine: duzentas (duzentas páginas).,pack5 numbers_time_prices
+250 — două sute cincizeci,two hundred and fifty,Hundreds,duzentos e cinquenta,,pack5 numbers_time_prices
+300 — trei sute,three hundred,Hundreds,trezentos,Feminine: trezentas.,pack5 numbers_time_prices
+340 — trei sute patruzeci,three hundred and forty,Hundreds,trezentos e quarenta,,pack5 numbers_time_prices
+400 — patru sute,four hundred,Hundreds,quatrocentos,,pack5 numbers_time_prices
+480 — patru sute optzeci,four hundred and eighty,Hundreds,quatrocentos e oitenta,,pack5 numbers_time_prices
+500 — cinci sute,five hundred,Hundreds,quinhentos,Watch the nh sound in quinhentos!,pack5 numbers_time_prices
+550 — cinci sute cincizeci,five hundred and fifty,Hundreds,quinhentos e cinquenta,,pack5 numbers_time_prices
+600 — șase sute,six hundred,Hundreds,seiscentos,,pack5 numbers_time_prices
+675 — șase sute șaptezeci și cinci,six hundred and seventy-five,Hundreds,seiscentos e setenta e cinco,,pack5 numbers_time_prices
+700 — șapte sute,seven hundred,Hundreds,setecentos,,pack5 numbers_time_prices
+720 — șapte sute douăzeci,seven hundred and twenty,Hundreds,setecentos e vinte,,pack5 numbers_time_prices
+800 — opt sute,eight hundred,Hundreds,oitocentos,,pack5 numbers_time_prices
+850 — opt sute cincizeci,eight hundred and fifty,Hundreds,oitocentos e cinquenta,,pack5 numbers_time_prices
+900 — nouă sute,nine hundred,Hundreds,novecentos,,pack5 numbers_time_prices
+950 — nouă sute cincizeci,nine hundred and fifty,Hundreds,novecentos e cinquenta,,pack5 numbers_time_prices
+999 — nouă sute nouăzeci și nouă,nine hundred and ninety-nine,Hundreds,novecentos e noventa e nove,,pack5 numbers_time_prices
+1.000 — o mie,one thousand,Thousands–100M,mil,Never 'um mil' — just 'mil'!,pack5 numbers_time_prices
+1.050 — o mie cincizeci,one thousand and fifty,Thousands–100M,mil e cinquenta,,pack5 numbers_time_prices
+1.200 — o mie două sute,one thousand two hundred,Thousands–100M,mil e duzentos,Use 'e' before round hundreds.,pack5 numbers_time_prices
+1.500 — o mie cinci sute,one thousand five hundred,Thousands–100M,mil e quinhentos,,pack5 numbers_time_prices
+1.999 — o mie nouă sute nouăzeci și nouă,one thousand nine hundred ninety-nine,Thousands–100M,mil novecentos e noventa e nove,No 'e' after mil when hundreds+tens follow.,pack5 numbers_time_prices
+2.000 — două mii,two thousand,Thousands–100M,dois mil,,pack5 numbers_time_prices
+2.025 — două mii douăzeci și cinci,two thousand twenty-five,Thousands–100M,dois mil e vinte e cinco,,pack5 numbers_time_prices
+2.026 — două mii douăzeci și șase,two thousand twenty-six,Thousands–100M,dois mil e vinte e seis,,pack5 numbers_time_prices
+2.500 — două mii cinci sute,two thousand five hundred,Thousands–100M,dois mil e quinhentos,The size of your core vocabulary deck!,pack5 numbers_time_prices
+3.000 — trei mii,three thousand,Thousands–100M,três mil,,pack5 numbers_time_prices
+4.500 — patru mii cinci sute,four thousand five hundred,Thousands–100M,quatro mil e quinhentos,,pack5 numbers_time_prices
+5.000 — cinci mii,five thousand,Thousands–100M,cinco mil,,pack5 numbers_time_prices
+7.500 — șapte mii cinci sute,seven thousand five hundred,Thousands–100M,sete mil e quinhentos,,pack5 numbers_time_prices
+10.000 — zece mii,ten thousand,Thousands–100M,dez mil,,pack5 numbers_time_prices
+15.000 — cincisprezece mii,fifteen thousand,Thousands–100M,quinze mil,,pack5 numbers_time_prices
+20.000 — douăzeci de mii,twenty thousand,Thousands–100M,vinte mil,,pack5 numbers_time_prices
+25.000 — douăzeci și cinci de mii,twenty-five thousand,Thousands–100M,vinte e cinco mil,,pack5 numbers_time_prices
+50.000 — cincizeci de mii,fifty thousand,Thousands–100M,cinquenta mil,,pack5 numbers_time_prices
+75.000 — șaptezeci și cinci de mii,seventy-five thousand,Thousands–100M,setenta e cinco mil,,pack5 numbers_time_prices
+100.000 — o sută de mii,one hundred thousand,Thousands–100M,cem mil,,pack5 numbers_time_prices
+250.000 — două sute cincizeci de mii,two hundred fifty thousand,Thousands–100M,duzentos e cinquenta mil,,pack5 numbers_time_prices
+500.000 — cinci sute de mii,five hundred thousand,Thousands–100M,quinhentos mil,,pack5 numbers_time_prices
+1.000.000 — un milion,one million,Thousands–100M,um milhão,Nasal -ão + palatal lh!,pack5 numbers_time_prices
+2.000.000 — două milioane,two million,Thousands–100M,dois milhões,Plural -ões!,pack5 numbers_time_prices
+5.000.000 — cinci milioane,five million,Thousands–100M,cinco milhões,,pack5 numbers_time_prices
+10.000.000 — zece milioane,ten million,Thousands–100M,dez milhões,Roughly Portugal's population!,pack5 numbers_time_prices
+25.000.000 — douăzeci și cinci de milioane,twenty-five million,Thousands–100M,vinte e cinco milhões,,pack5 numbers_time_prices
+50.000.000 — cincizeci de milioane,fifty million,Thousands–100M,cinquenta milhões,,pack5 numbers_time_prices
+100.000.000 — o sută de milioane,one hundred million,Thousands–100M,cem milhões,,pack5 numbers_time_prices
+1.000.000.000 — un miliard,one billion (PT-PT!),Thousands–100M,mil milhões,"In Portugal, 10^9 is 'mil milhões' (NOT Brazilian 'um bilhão')!",pack5 numbers_time_prices
+1.º — primul,first,Ordinals,primeiro,Feminine: primeira.,pack5 numbers_time_prices
+2.º — al doilea,second,Ordinals,segundo,,pack5 numbers_time_prices
+3.º — al treilea,third,Ordinals,terceiro,,pack5 numbers_time_prices
+4.º — al patrulea,fourth,Ordinals,quarto,Also means 'room' and 'quarter'!,pack5 numbers_time_prices
+5.º — al cincilea,fifth,Ordinals,quinto,,pack5 numbers_time_prices
+6.º — al șaselea,sixth,Ordinals,sexto,,pack5 numbers_time_prices
+7.º — al șaptelea,seventh,Ordinals,sétimo,,pack5 numbers_time_prices
+8.º — al optulea,eighth,Ordinals,oitavo,,pack5 numbers_time_prices
+9.º — al nouălea,ninth,Ordinals,nono,,pack5 numbers_time_prices
+10.º — al zecelea,tenth,Ordinals,décimo,,pack5 numbers_time_prices
+11.º — al unsprezecelea,eleventh,Ordinals,décimo primeiro,,pack5 numbers_time_prices
+12.º — al doisprezecelea,twelfth,Ordinals,décimo segundo,,pack5 numbers_time_prices
+20.º — al douăzecilea,twentieth,Ordinals,vigésimo,,pack5 numbers_time_prices
+Último — ultimul,the last,Ordinals,o último,,pack5 numbers_time_prices
+Metade / Um quarto — jumătate și un sfert,half and a quarter,Ordinals,metade e um quarto,,pack5 numbers_time_prices
+"0,20 € — douăzeci de cenți",twenty cents,Euro Prices,vinte cêntimos,"Portugal uses 'cêntimos', never 'centavos'!",pack5 numbers_time_prices
+"0,50 € — cincizeci de cenți",fifty cents,Euro Prices,cinquenta cêntimos,,pack5 numbers_time_prices
+"0,80 € — optzeci de cenți",eighty cents,Euro Prices,oitenta cêntimos,Classic price of a Lisbon bica at a local café!,pack5 numbers_time_prices
+"0,95 € — nouăzeci și cinci de cenți",ninety-five cents,Euro Prices,noventa e cinco cêntimos,,pack5 numbers_time_prices
+"1,00 € — un euro",one euro,Euro Prices,um euro,,pack5 numbers_time_prices
+"1,10 € — un euro și zece",one euro ten,Euro Prices,um euro e dez,Natives drop 'cêntimos' after euros.,pack5 numbers_time_prices
+"1,20 € — un euro și douăzeci",one euro twenty,Euro Prices,um euro e vinte,Typical pastel de nata price!,pack5 numbers_time_prices
+"1,50 € — un euro și cincizeci",one euro fifty,Euro Prices,um euro e cinquenta,,pack5 numbers_time_prices
+"1,80 € — un euro și optzeci",one euro eighty,Euro Prices,um euro e oitenta,,pack5 numbers_time_prices
+"2,00 € — doi euro",two euros,Euro Prices,dois euros,,pack5 numbers_time_prices
+"2,30 € — doi euro și treizeci",two euros thirty,Euro Prices,dois euros e trinta,,pack5 numbers_time_prices
+"2,50 € — doi euro și cincizeci",two euros fifty,Euro Prices,dois euros e cinquenta,,pack5 numbers_time_prices
+"2,90 € — doi euro și nouăzeci",two euros ninety,Euro Prices,dois euros e noventa,,pack5 numbers_time_prices
+"3,50 € — trei euro și cincizeci",three euros fifty,Euro Prices,três euros e cinquenta,,pack5 numbers_time_prices
+"4,20 € — patru euro și douăzeci",four euros twenty,Euro Prices,quatro euros e vinte,,pack5 numbers_time_prices
+"4,95 € — patru euro și nouăzeci și cinci",four euros ninety-five,Euro Prices,quatro euros e noventa e cinco,,pack5 numbers_time_prices
+"5,00 € — cinci euro",five euros,Euro Prices,cinco euros,,pack5 numbers_time_prices
+"6,40 € — șase euro și patruzeci",six euros forty,Euro Prices,seis euros e quarenta,,pack5 numbers_time_prices
+"7,80 € — șapte euro și optzeci",seven euros eighty,Euro Prices,sete euros e oitenta,,pack5 numbers_time_prices
+"8,50 € — opt euro și cincizeci",eight euros fifty,Euro Prices,oito euros e cinquenta,,pack5 numbers_time_prices
+"9,90 € — nouă euro și nouăzeci",nine euros ninety,Euro Prices,nove euros e noventa,,pack5 numbers_time_prices
+"10,00 € — zece euro",ten euros,Euro Prices,dez euros,,pack5 numbers_time_prices
+"12,50 € — doisprezece euro și cincizeci",twelve euros fifty,Euro Prices,doze euros e cinquenta,Typical dish of the day (prato do dia)!,pack5 numbers_time_prices
+"14,90 € — paisprezece euro și nouăzeci",fourteen euros ninety,Euro Prices,catorze euros e noventa,,pack5 numbers_time_prices
+"16,50 € — șaisprezece euro și cincizeci",sixteen euros fifty,Euro Prices,dezasseis euros e cinquenta,Practice Portugal 'dezasseis'!,pack5 numbers_time_prices
+"17,20 € — șaptesprezece euro și douăzeci",seventeen euros twenty,Euro Prices,dezassete euros e vinte,Practice Portugal 'dezassete'!,pack5 numbers_time_prices
+"19,99 € — nouăsprezece euro și nouăzeci și nouă",nineteen euros ninety-nine,Euro Prices,dezanove euros e noventa e nove,Practice Portugal 'dezanove'!,pack5 numbers_time_prices
+"24,50 € — douăzeci și patru de euro și cincizeci",twenty-four euros fifty,Euro Prices,vinte e quatro euros e cinquenta,,pack5 numbers_time_prices
+"32,00 € — treizeci și doi de euro",thirty-two euros,Euro Prices,trinta e dois euros,,pack5 numbers_time_prices
+"45,80 € — patruzeci și cinci de euro și optzeci",forty-five euros eighty,Euro Prices,quarenta e cinco euros e oitenta,,pack5 numbers_time_prices
+"59,90 € — cincizeci și nouă de euro și nouăzeci",fifty-nine euros ninety,Euro Prices,cinquenta e nove euros e noventa,,pack5 numbers_time_prices
+"75,00 € — șaptezeci și cinci de euro",seventy-five euros,Euro Prices,setenta e cinco euros,,pack5 numbers_time_prices
+"120,00 € — o sută douăzeci de euro",one hundred twenty euros,Euro Prices,cento e vinte euros,,pack5 numbers_time_prices
+"250,00 € — două sute cincizeci de euro",two hundred fifty euros,Euro Prices,duzentos e cinquenta euros,,pack5 numbers_time_prices
+1.200 € — o mie două sute de euro,one thousand two hundred euros,Euro Prices,mil e duzentos euros,,pack5 numbers_time_prices
+Quanto custa? — Cât costă această cafea cu pastel?,How much is this coffee with a pastry?,Euro Prices,Quanto custa este café com pastel?,,pack5 numbers_time_prices
+"São 3,40 € — Sunt trei euro și patruzeci, vă rog.","That's three euros forty, please.",Euro Prices,"São três euros e quarenta, se faz favor.",,pack5 numbers_time_prices
+Troco de 20 € — Poftiți restul de la bancnota de douăzeci de euro.,Here's the change from the twenty-euro note.,Euro Prices,Aqui tem o troco da nota de vinte euros.,,pack5 numbers_time_prices
+20% desconto — Astăzi este reducere de douăzeci la sută.,Today there's a twenty percent discount.,Euro Prices,Hoje há vinte por cento de desconto.,,pack5 numbers_time_prices
+"Total 48,60 € — Totalul notei este patruzeci și opt de euro și șaizeci.",The bill total is forty-eight euros sixty.,Euro Prices,O total da conta é quarenta e oito euros e sessenta.,,pack5 numbers_time_prices
+"Que horas são? — Scuzați-mă, știți cât este ceasul?","Excuse me, do you know what time it is?",Telling Time,"Desculpe, sabe que horas são?",,pack5 numbers_time_prices
+01:00 — Este ora unu.,It's one o'clock.,Telling Time,É uma hora.,"Singular 'É' ONLY for 1:00, noon, midnight!",pack5 numbers_time_prices
+02:00 — Este ora două.,It's two o'clock.,Telling Time,São duas horas.,Feminine 'duas' + plural 'São'!,pack5 numbers_time_prices
+03:00 — Este ora trei.,It's three o'clock.,Telling Time,São três horas.,,pack5 numbers_time_prices
+04:00 — Este ora patru.,It's four o'clock.,Telling Time,São quatro horas.,,pack5 numbers_time_prices
+05:00 — Este ora cinci.,It's five o'clock.,Telling Time,São cinco horas.,,pack5 numbers_time_prices
+06:00 — Este ora șase.,It's six o'clock.,Telling Time,São seis horas.,,pack5 numbers_time_prices
+07:00 — Este ora șapte.,It's seven o'clock.,Telling Time,São sete horas.,,pack5 numbers_time_prices
+08:00 — Este ora opt.,It's eight o'clock.,Telling Time,São oito horas.,,pack5 numbers_time_prices
+09:00 — Este ora nouă.,It's nine o'clock.,Telling Time,São nove horas.,,pack5 numbers_time_prices
+10:00 — Este ora zece.,It's ten o'clock.,Telling Time,São dez horas.,,pack5 numbers_time_prices
+11:00 — Este ora unsprezece.,It's eleven o'clock.,Telling Time,São onze horas.,,pack5 numbers_time_prices
+12:00 — Este amiază.,It's noon.,Telling Time,É meio-dia.,Singular 'É'!,pack5 numbers_time_prices
+00:00 — Este miezul nopții.,It's midnight.,Telling Time,É meia-noite.,Singular 'É'!,pack5 numbers_time_prices
+02:05 — Este două și cinci.,It's two oh-five.,Telling Time,São duas e cinco.,,pack5 numbers_time_prices
+02:10 — Este două și zece.,It's two ten.,Telling Time,São duas e dez.,,pack5 numbers_time_prices
+02:15 — Este două și un sfert.,It's quarter past two.,Telling Time,São duas e um quarto.,Classic Portugal phrasing!,pack5 numbers_time_prices
+02:20 — Este două și douăzeci.,It's two twenty.,Telling Time,São duas e vinte.,,pack5 numbers_time_prices
+02:30 — Este două și jumătate.,It's half past two.,Telling Time,São duas e meia.,Always feminine 'meia' (half an hour).,pack5 numbers_time_prices
+02:40 — Mai sunt douăzeci până la trei.,It's twenty to three.,Telling Time,Faltam vinte para as três.,Portugal loves 'Faltam X para as...'!,pack5 numbers_time_prices
+02:45 — Este trei fără un sfert.,It's quarter to three.,Telling Time,Falta um quarto para as três.,Singular 'Falta' with 'um quarto'!,pack5 numbers_time_prices
+02:50 — Este trei fără zece.,It's ten to three.,Telling Time,Faltam dez para as três.,,pack5 numbers_time_prices
+02:55 — Este trei fără cinci.,It's five to three.,Telling Time,Faltam cinco para as três.,,pack5 numbers_time_prices
+07:15 — Este șapte și un sfert dimineața.,It's 7:15 a.m.,Telling Time,São sete e um quarto da manhã.,,pack5 numbers_time_prices
+08:30 — Este opt și jumătate dimineața.,It's 8:30 a.m.,Telling Time,São oito e meia da manhã.,,pack5 numbers_time_prices
+12:30 — Este douăsprezece și jumătate ziua.,It's 12:30 p.m.,Telling Time,É meio-dia e meia.,,pack5 numbers_time_prices
+13:45 — Este două fără un sfert după-amiaza.,It's 1:45 p.m.,Telling Time,Falta um quarto para as duas da tarde.,,pack5 numbers_time_prices
+15:00 — Este ora trei după-amiaza.,It's 3:00 p.m.,Telling Time,São três da tarde.,,pack5 numbers_time_prices
+16:20 — Este patru și douăzeci după-amiaza.,It's 4:20 p.m.,Telling Time,São quatro e vinte da tarde.,,pack5 numbers_time_prices
+18:30 — Este șase și jumătate seara.,It's 6:30 p.m.,Telling Time,São seis e meia da tarde.,,pack5 numbers_time_prices
+20:00 — Este ora opt seara.,It's 8:00 p.m.,Telling Time,São oito da noite.,,pack5 numbers_time_prices
+21:45 — Este zece fără un sfert seara.,It's 9:45 p.m.,Telling Time,Falta um quarto para as dez da noite.,,pack5 numbers_time_prices
+À 01:00 — Prânzul este la unu după-amiaza.,Lunch is at 1:00 p.m.,Telling Time,O almoço é à uma da tarde.,Contraction 'à uma'!,pack5 numbers_time_prices
+Às 07:30 — Mă trezesc la șapte și jumătate.,I wake up at 7:30.,Telling Time,Acordo às sete e meia.,Contraction 'às' for all hours 2–12!,pack5 numbers_time_prices
+Às 09:00 em ponto — Ședința începe la nouă fix.,The meeting starts at nine sharp.,Telling Time,A reunião começa às nove em ponto.,,pack5 numbers_time_prices
+Das 9h às 17h — Muzeul este deschis de la nouă la cinci.,The museum is open from nine to five.,Telling Time,O museu abre das nove às cinco.,,pack5 numbers_time_prices
+15:40 (24h) — Trenul pleacă la cincisprezece și patruzeci.,The train departs at 15:40.,Telling Time,O comboio parte às quinze e quarenta.,Timetables use 24-hour clock!,pack5 numbers_time_prices
+19:15 (24h) — Zborul aterizează la nouăsprezece și cincisprezece.,The flight lands at 19:15.,Telling Time,O voo aterra às dezanove e quinze.,,pack5 numbers_time_prices
+Meia hora — Fac doar jumătate de oră până acolo.,It only takes me half an hour to get there.,Telling Time,Demoro apenas meia hora até lá.,,pack5 numbers_time_prices
+Daqui a 10 min — Plecăm peste zece minute.,We're leaving in ten minutes.,Telling Time,Saímos daqui a dez minutos.,,pack5 numbers_time_prices
+Mon — luni,Monday,"Days, Months & Dates",segunda-feira,Literally 'second-fair'! Never Latin moon/planet names!,pack5 numbers_time_prices
+Tue — marți,Tuesday,"Days, Months & Dates",terça-feira,Literally 'third-fair'.,pack5 numbers_time_prices
+Wed — miercuri,Wednesday,"Days, Months & Dates",quarta-feira,Literally 'fourth-fair'.,pack5 numbers_time_prices
+Thu — joi,Thursday,"Days, Months & Dates",quinta-feira,Literally 'fifth-fair'.,pack5 numbers_time_prices
+Fri — vineri,Friday,"Days, Months & Dates",sexta-feira,Literally 'sixth-fair'.,pack5 numbers_time_prices
+Sat — sâmbătă,Saturday,"Days, Months & Dates",sábado,Masculine: no sábado / aos sábados.,pack5 numbers_time_prices
+Sun — duminică,Sunday,"Days, Months & Dates",domingo,Masculine: no domingo / aos domingos.,pack5 numbers_time_prices
+Weekend — weekendul,the weekend,"Days, Months & Dates",o fim de semana,,pack5 numbers_time_prices
+Weekdays — zilele lucrătoare,weekdays / business days,"Days, Months & Dates",os dias úteis,,pack5 numbers_time_prices
+On Mondays — lunea,on Mondays (recurring),"Days, Months & Dates",às segundas-feiras,Use 'às' for recurring -feira days!,pack5 numbers_time_prices
+On Tuesday — marți (aceasta),on Tuesday (specific),"Days, Months & Dates",na terça-feira,Use 'na' for one specific -feira day.,pack5 numbers_time_prices
+On Saturdays — sâmbăta,on Saturdays (recurring),"Days, Months & Dates",aos sábados,,pack5 numbers_time_prices
+Jan — ianuarie,January,"Days, Months & Dates",janeiro,Months are lowercase in AO90!,pack5 numbers_time_prices
+Feb — februarie,February,"Days, Months & Dates",fevereiro,,pack5 numbers_time_prices
+Mar — martie,March,"Days, Months & Dates",março,,pack5 numbers_time_prices
+Apr — aprilie,April,"Days, Months & Dates",abril,,pack5 numbers_time_prices
+May — mai,May,"Days, Months & Dates",maio,,pack5 numbers_time_prices
+Jun — iunie,June,"Days, Months & Dates",junho,Santos Populares month in Lisbon!,pack5 numbers_time_prices
+Jul — iulie,July,"Days, Months & Dates",julho,Notice lh in julho vs nh in junho!,pack5 numbers_time_prices
+Aug — august,August,"Days, Months & Dates",agosto,,pack5 numbers_time_prices
+Sep — septembrie,September,"Days, Months & Dates",setembro,,pack5 numbers_time_prices
+Oct — octombrie,October,"Days, Months & Dates",outubro,,pack5 numbers_time_prices
+Nov — noiembrie,November,"Days, Months & Dates",novembro,,pack5 numbers_time_prices
+Dec — decembrie,December,"Days, Months & Dates",dezembro,,pack5 numbers_time_prices
+Spring — primăvara,spring,"Days, Months & Dates",a primavera,,pack5 numbers_time_prices
+Summer — vara,summer,"Days, Months & Dates",o verão,,pack5 numbers_time_prices
+Autumn — toamna,autumn / fall,"Days, Months & Dates",o outono,,pack5 numbers_time_prices
+Winter — iarna,winter,"Days, Months & Dates",o inverno,,pack5 numbers_time_prices
+Today — astăzi,today,"Days, Months & Dates",hoje,"Silent h, j = Romanian j!",pack5 numbers_time_prices
+Yesterday — ieri,yesterday,"Days, Months & Dates",ontem,,pack5 numbers_time_prices
+Day before yest. — alaltăieri,the day before yesterday,"Days, Months & Dates",anteontem,,pack5 numbers_time_prices
+Tomorrow — mâine,tomorrow,"Days, Months & Dates",amanhã,,pack5 numbers_time_prices
+Day after tom. — poimâine,the day after tomorrow,"Days, Months & Dates",depois de amanhã,,pack5 numbers_time_prices
+This week — săptămâna aceasta,this week,"Days, Months & Dates",esta semana,,pack5 numbers_time_prices
+Last week — săptămâna trecută,last week,"Days, Months & Dates",na semana passada,,pack5 numbers_time_prices
+Next week — săptămâna viitoare,next week,"Days, Months & Dates",na próxima semana,,pack5 numbers_time_prices
+This month — luna aceasta,this month,"Days, Months & Dates",este mês,,pack5 numbers_time_prices
+Last month — luna trecută,last month,"Days, Months & Dates",no mês passado,,pack5 numbers_time_prices
+Next month — luna viitoare,next month,"Days, Months & Dates",no próximo mês,,pack5 numbers_time_prices
+This year — anul acesta,this year,"Days, Months & Dates",este ano,,pack5 numbers_time_prices
+Last year — anul trecut,last year,"Days, Months & Dates",no ano passado,,pack5 numbers_time_prices
+Next year — anul viitor,next year,"Days, Months & Dates",no próximo ano,,pack5 numbers_time_prices
+What date? — În ce dată suntem astăzi?,What day/date is today?,"Days, Months & Dates",Que dia é hoje?,,pack5 numbers_time_prices
+1st of May — Astăzi este întâi mai.,Today is May 1st.,"Days, Months & Dates",Hoje é dia um de maio.,Portugal uses 'dia um' (or 'primeiro').,pack5 numbers_time_prices
+15th of March — Cincisprezece martie.,March 15th.,"Days, Months & Dates",Dia quinze de março.,,pack5 numbers_time_prices
+10th of June — Zece iunie este Ziua Portugaliei.,June 10th is Portugal Day.,"Days, Months & Dates",Dia dez de junho é o Dia de Portugal.,,pack5 numbers_time_prices
+25th of April — Douăzeci și cinci aprilie este sărbătoare națională.,April 25th is a national holiday.,"Days, Months & Dates",Vinte e cinco de abril é feriado nacional.,,pack5 numbers_time_prices
+In 2026 — În două mii douăzeci și șase.,In 2026.,"Days, Months & Dates",Em dois mil e vinte e seis.,,pack5 numbers_time_prices
+3 days ago — Acum trei zile.,Three days ago.,"Days, Months & Dates",Há três dias.,,pack5 numbers_time_prices
+In 2 weeks — Peste două săptămâni.,In two weeks.,"Days, Months & Dates",Daqui a duas semanas.,,pack5 numbers_time_prices

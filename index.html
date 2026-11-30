@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B4980" />
+  <title>Patrick's European Portuguese (pt-PT) Learning Hub</title>
+  <link rel="icon" type="image/svg+xml" href="hub/icon.svg" />
+  <link rel="apple-touch-icon" href="hub/icon-192.png" />
+  <script>if(location.protocol.startsWith("http")){var l=document.createElement("link");l.rel="manifest";l.href="manifest.json";document.head.appendChild(l);}</script>
+  <link rel="stylesheet" href="hub/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Sidebar Navigation (Ordered Logically) -->
+    <aside class="sidebar" aria-label="Primary Navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">PT</div>
+        <div>
+          <div class="brand-title">Portugal Studio</div>
+          <div class="brand-sub">Strictly pt-PT · RO → Lisbon</div>
+        </div>
+      </div>
+
+      <ul class="nav-list" id="desktop-nav">
+        <li class="nav-section-label">Daily Command</li>
+        <li><button class="nav-btn active" data-route="today"><span class="nav-step">0</span><span>Start Here · Today</span></button></li>
+        <li><button class="nav-btn" data-route="flashcards"><span class="nav-step">🃏</span><span>Flashcards (2,511 · FSRS)</span></button></li>
+
+        <li class="nav-section-label">Study Order (Steps 1–6)</li>
+        <li><button class="nav-btn" data-route="sounds"><span class="nav-step">1</span><span>Week-1 Sound Trainer</span></button></li>
+        <li><button class="nav-btn" data-route="islands"><span class="nav-step">2</span><span>Language Islands (600)</span></button></li>
+        <li><button class="nav-btn" data-route="verbs"><span class="nav-step">3</span><span>Verbs &amp; Grammar (1,320)</span></button></li>
+        <li><button class="nav-btn" data-route="shield"><span class="nav-step">4</span><span>False Friends &amp; Shield</span></button></li>
+        <li><button class="nav-btn" data-route="numbers"><span class="nav-step">5</span><span>Numbers, Prices &amp; Time</span></button></li>
+        <li><button class="nav-btn" data-route="core"><span class="nav-step">6</span><span>Core 2,500 &amp; Audio Vault</span></button></li>
+
+        <li class="nav-section-label">Tools &amp; Sync</li>
+        <li><button class="nav-btn" data-route="resources"><span class="nav-step">7</span><span>Anki FSRS &amp; Resources</span></button></li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-soft btn-sm" id="btn-open-phone-side">📱 Open on Phone (QR)</button>
+        <button class="btn btn-sm" id="btn-theme-side">🌙 Switch Dark Mode</button>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <span class="mobile-brand">🇵🇹 PT-PT Studio</span>
+          <span class="pt-lock-pill">● Portugal (pt-PT) Lock · AO90</span>
+        </div>
+        <div class="topbar-actions">
+          <label for="global-speed" class="sr-only" style="position:absolute;left:-9999px">Audio Speed</label>
+          <select id="global-speed" class="select-input" style="min-height:34px;min-width:86px;padding:4px 8px;font-size:13px;" title="Clip playback speed">
+            <option value="0.75">0.75× Slow</option>
+            <option value="0.85">0.85× Clear</option>
+            <option value="1" selected>1.0× Natural</option>
+            <option value="1.25">1.25× Fast</option>
+          </select>
+          <button class="btn btn-sm btn-soft" id="btn-open-phone-top" title="Open Hub on your phone over Wi-Fi">📱 Phone</button>
+          <button class="btn btn-sm" id="btn-theme-top" title="Toggle Light / Dark theme" aria-label="Toggle Light or Dark theme">🌙</button>
+        </div>
+      </header>
+
+      <main class="content-wrap" id="app-main" aria-live="polite"></main>
+    </div>
+  </div>
+
+  <!-- Persistent Global Audio Track Bar -->
+  <div class="global-player" id="global-player" role="region" aria-label="Audio Track Player">
+    <div class="gp-top">
+      <div class="gp-meta">
+        <div class="gp-title" id="gp-title">Audio Track</div>
+        <div class="gp-sub" id="gp-sub">Lisbon Neural Voice · pt-PT</div>
+      </div>
+      <div class="gp-controls">
+        <button class="btn btn-sm" id="gp-prev" style="display:none" title="Previous chapter" aria-label="Previous chapter">⏮</button>
+        <button class="btn btn-sm" id="gp-next" style="display:none" title="Next chapter" aria-label="Next chapter">⏭</button>
+        <select id="gp-speed" class="select-input gp-speed" style="min-height:34px;padding:4px 8px;font-size:13px;" title="Track speed">
+          <option value="0.75">0.75×</option>
+          <option value="0.85">0.85×</option>
+          <option value="1" selected>1.0×</option>
+          <option value="1.25">1.25×</option>
+          <option value="1.5">1.5×</option>
+        </select>
+        <button class="btn btn-sm" id="gp-close" aria-label="Close audio player">✕</button>
+      </div>
+    </div>
+    <audio id="gp-audio" class="gp-audio" controls preload="metadata"></audio>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="Mobile Navigation" id="mobile-nav">
+    <button class="mobile-nav-btn active" data-route="today"><span class="mobile-nav-icon">🏠</span><span>Today</span></button>
+    <button class="mobile-nav-btn" data-route="flashcards"><span class="mobile-nav-icon">🃏</span><span>Cards</span></button>
+    <button class="mobile-nav-btn" data-route="sounds"><span class="mobile-nav-icon">🎧</span><span>Sounds</span></button>
+    <button class="mobile-nav-btn" data-route="islands"><span class="mobile-nav-icon">🏝️</span><span>Islands</span></button>
+    <button class="mobile-nav-btn" id="btn-mobile-more"><span class="mobile-nav-icon">☰</span><span>All Steps</span></button>
+  </nav>
+
+  <!-- Mobile All-Steps Drawer Modal -->
+  <div class="modal-backdrop" id="modal-more" role="dialog" aria-modal="true" aria-labelledby="more-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 class="card-title" id="more-title" style="margin:0">All Steps (Ordered)</h2>
+        <button class="btn btn-sm" id="close-more">✕</button>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;" id="mobile-drawer-links">
+        <button class="btn" data-route="today" style="justify-content:flex-start">0. Start Here · Daily Routine &amp; Timers</button>
+        <button class="btn btn-soft" data-route="flashcards" style="justify-content:flex-start">🃏 Flashcards · All 2,511 Anki Cards (FSRS)</button>
+        <button class="btn" data-route="sounds" style="justify-content:flex-start">1. Week-1 Sound Trainer &amp; Bridge</button>
+        <button class="btn" data-route="islands" style="justify-content:flex-start">2. Patrick's 10 Language Islands (600)</button>
+        <button class="btn" data-route="verbs" style="justify-content:flex-start">3. Top 200 Verbs &amp; Unlabeled Grammar</button>
+        <button class="btn" data-route="shield" style="justify-content:flex-start">4. False Friends &amp; Mnemonic Shield</button>
+        <button class="btn" data-route="numbers" style="justify-content:flex-start">5. Numbers, Prices, Time &amp; Dates (300)</button>
+        <button class="btn" data-route="core" style="justify-content:flex-start">6. Core 2,500 Words, Sentences &amp; Audio</button>
+        <button class="btn" data-route="resources" style="justify-content:flex-start">7. Anki FSRS Decks, Prompts &amp; Resources</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Open on Phone (Wi-Fi QR) Modal -->
+  <div class="modal-backdrop" id="modal-phone" role="dialog" aria-modal="true" aria-labelledby="phone-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 class="card-title" id="phone-title" style="margin:0">📱 Open on Phone (Android / iPhone)</h2>
+        <button class="btn btn-sm" id="close-phone">✕</button>
+      </div>
+      <p id="phone-intro-text" style="font-size:14px;color:var(--text-muted);margin-top:0">
+        Connect your phone to the <strong>same Wi-Fi</strong> as your Mac, double-click <code>Start_Hub_For_PC_and_Phone.command</code> in Finder, and scan the QR code below with your phone's camera.
+      </p>
+      <div id="phone-status-box"></div>
+      <div class="qr-wrap" id="phone-qr-box"></div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <input id="phone-url-input" class="search-input" type="text" placeholder="https://... or http://192.168.1.x:8765" />
+        <button class="btn btn-primary btn-sm" id="btn-update-qr">Update QR</button>
+      </div>
+      <p style="font-size:12.5px;color:var(--text-soft);margin-bottom:0;margin-top:12px">
+        <strong>Install as an App:</strong> In Chrome on Android tap <em>Menu (⋮) → Install app / Add to Home screen</em> (or on iPhone <em>Share → Add to Home Screen</em>) so this Hub opens offline like a native app!
+      </p>
+    </div>
+  </div>
+
+  <!-- In-App System Knowledge & Guides Reader Modal -->
+  <div class="modal-backdrop" id="modal-reader" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="modal-card reader-modal">
+      <div class="reader-head">
+        <div style="min-width:0;flex:1">
+          <div class="pill pill-accent" id="reader-badge" style="margin-bottom:4px">System Guide</div>
+          <h2 class="card-title" id="reader-title" style="margin:0;line-height:1.25">System Knowledge &amp; Guides</h2>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-shrink:0">
+          <a class="btn btn-sm" id="reader-raw-link" href="#" download title="Download raw Markdown file">⬇ .md</a>
+          <button class="btn btn-sm" id="close-reader" aria-label="Close guide reader">✕</button>
+        </div>
+      </div>
+      <div class="reader-nav" id="reader-nav" aria-label="Switch system guide"></div>
+      <div class="reader-body md-prose" id="reader-body"></div>
+    </div>
+  </div>
+
+  <!-- Hidden Clip Audio Player -->
+  <audio id="clip-player" preload="none"></audio>
+
+  <!-- Data Bundles (works offline & over file:// with zero CORS issues) -->
+  <script src="hub/data/pack1.js"></script>
+  <script src="hub/data/pack2.js"></script>
+  <script src="hub/data/pack3.js"></script>
+  <script src="hub/data/pack4.js"></script>
+  <script src="hub/data/pack5.js"></script>
+  <script src="hub/data/core_library.js"></script>
+  <script src="hub/data/meta_guides.js"></script>
+  <script src="hub/data/guides_content.js"></script>
+  <script src="hub/qr.js"></script>
+  <script src="hub/fsrs.js"></script>
+  <script src="hub/app.js"></script>
+</body>
+</html>

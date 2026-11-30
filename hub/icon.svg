@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1B4980"/>
+  <rect x="12" y="12" width="104" height="104" rx="20" fill="none" stroke="#EBF2FA" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M64 24 L80 48 L104 64 L80 80 L64 104 L48 80 L24 64 L48 48 Z" fill="#FAF8F4" fill-opacity="0.16" stroke="#FAF8F4" stroke-width="3"/>
+  <circle cx="64" cy="64" r="24" fill="#FAF8F4"/>
+  <text x="64" y="72" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="24" fill="#1B4980">PT</text>
+</svg>

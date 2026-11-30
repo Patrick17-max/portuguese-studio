@@ -1,0 +1,2501 @@
+﻿Romanian,English,Context,Portuguese_ptPT,Tags
+"că, care, ce","that, which, what",Word #1 (conjunction),que,core_words ch01 cognate
+"la, către, articol feminin","to, at, the (fem.)",Word #2 (preposition),a,core_words ch01 cognate
+"articol masculin, îl","the (masc.), him, it",Word #3 (article),o,core_words ch01 new
+nu,"no, not",Word #4 (adverb),não,core_words ch01 cognate
+"de, din, de la","of, from",Word #5 (preposition),de,core_words ch01 cognate
+a fi (stare sau loc),to be (state or location),Word #6 (verb),estar,core_words ch01 false_friend
+"a merge, a se duce",to go,Word #7 (verb),ir,core_words ch01 new
+și,and,Word #8 (conjunction),e,core_words ch01 new
+a avea,to have,Word #9 (verb),ter,core_words ch01 new
+"a fi (esență, identitate)","to be (permanent, identity)",Word #10 (verb),ser,core_words ch01 new
+"un, o","a, an, one",Word #11 (article),um,core_words ch01 cognate
+"pentru, spre","for, to, in order to",Word #12 (preposition),para,core_words ch01 new
+eu,I,Word #13 (pronoun),eu,core_words ch01 cognate
+"dacă, se","if, oneself",Word #14 (conjunction),se,core_words ch01 cognate
+cu,with,Word #15 (preposition),com,core_words ch01 cognate
+a face,"to do, to make",Word #16 (verb),fazer,core_words ch01 cognate
+a putea,"can, to be able to",Word #17 (verb),poder,core_words ch01 cognate
+a ști,to know (a fact),Word #18 (verb),saber,core_words ch01 new
+el,he,Word #19 (pronoun),ele,core_words ch01 cognate
+bine,well,Word #20 (adverb),bem,core_words ch01 cognate
+"în, pe, la","in, on, at",Word #21 (preposition),em,core_words ch01 cognate
+"dar, însă",but,Word #22 (conjunction),mas,core_words ch01 new
+a vrea,to want,Word #23 (verb),querer,core_words ch01 new
+"de la, a","of the, from the (fem.)",Word #24 (contraction),da,core_words ch01 new
+"asta, aceea",that (neuter),Word #25 (pronoun),isso,core_words ch01 new
+"cum, ca","how, like, as",Word #26 (adverb),como,core_words ch01 cognate
+"a zice, a spune","to say, to tell",Word #27 (verb),dizer,core_words ch01 cognate
+"al meu, meu","my, mine",Word #28 (pronoun),meu,core_words ch01 cognate
+da,yes,Word #29 (adverb),sim,core_words ch01 new
+"mai mult, mai",more,Word #30 (adverb),mais,core_words ch01 cognate
+"în, pe","in the, on the (fem.)",Word #31 (contraction),na,core_words ch01 new
+aici,here,Word #32 (adverb),aqui,core_words ch01 cognate
+a vedea,to see,Word #33 (verb),ver,core_words ch01 cognate
+"foarte, mult","very, much, many",Word #34 (adverb),muito,core_words ch01 cognate
+"asta, aceasta",this (neuter),Word #35 (pronoun),isto,core_words ch01 new
+ea,she,Word #36 (pronoun),ela,core_words ch01 cognate
+"deja, acum","already, now",Word #37 (adverb),já,core_words ch01 new
+lucrul,the thing,Word #38 (noun (f)),a coisa,core_words ch01 new
+la,"to the, at the (fem.)",Word #39 (contraction),à,core_words ch01 new
+"doar, numai, singur","only, just, alone",Word #40 (adverb),só,core_words ch01 cognate
+la,"to the, at the (masc.)",Word #41 (contraction),ao,core_words ch01 new
+"te, îți","you, to you (informal sg.)",Word #42 (pronoun),te,core_words ch01 cognate
+"tot, totul","everything, all",Word #43 (pronoun),tudo,core_words ch01 cognate
+"a crede, a găsi","to think, to find",Word #44 (verb),achar,core_words ch01 new
+"pentru că, de ce","because, why",Word #45 (conjunction),porque,core_words ch01 new
+acum,now,Word #46 (adverb),agora,core_words ch01 new
+"a rămâne, a deveni","to stay, to become",Word #47 (verb),ficar,core_words ch01 new
+acolo,there,Word #48 (adverb),lá,core_words ch01 new
+când,when,Word #49 (conjunction),quando,core_words ch01 cognate
+a vorbi,"to speak, to talk",Word #50 (verb),falar,core_words ch01 new
+a avea nevoie,to need,Word #51 (verb),precisar,core_words ch01 false_friend
+"al său, al dumneavoastră","his, her, your (formal)",Word #52 (pronoun),seu,core_words ch01 cognate
+unde,where,Word #53 (adverb),onde,core_words ch01 cognate
+cine,"who, whom",Word #54 (pronoun),quem,core_words ch01 cognate
+"atunci, deci","then, so",Word #55 (adverb),então,core_words ch01 new
+nimic,nothing,Word #56 (pronoun),nada,core_words ch01 new
+"dumneavoastră, tu",you (formal or neutral sg.),Word #57 (pronoun),você,core_words ch01 new
+a veni,to come,Word #58 (verb),vir,core_words ch01 cognate
+"a gândi, a se gândi",to think,Word #59 (verb),pensar,core_words ch01 new
+"sau, ori",or,Word #60 (conjunction),ou,core_words ch01 cognate
+al tău,"your, yours (informal sg.)",Word #61 (pronoun),teu,core_words ch01 cognate
+"a aștepta, a spera","to wait, to hope",Word #62 (verb),esperar,core_words ch01 cognate
+"data, rânduiala","the time (occasion), turn",Word #63 (noun (f)),a vez,core_words ch01 new
+"chiar, același","same, even, really",Word #64 (adverb),mesmo,core_words ch01 new
+"a trece, a petrece","to pass, to spend (time)",Word #65 (verb),passar,core_words ch01 cognate
+a se întoarce,"to return, to come back",Word #66 (verb),voltar,core_words ch01 new
+ei,they (masc. or mixed),Word #67 (pronoun),eles,core_words ch01 cognate
+noi,we,Word #68 (pronoun),nós,core_words ch01 cognate
+mine,me (after preposition),Word #69 (pronoun),mim,core_words ch01 cognate
+"ne, nouă","us, to us",Word #70 (pronoun),nos,core_words ch01 cognate
+"acest, acesta",this (masc.),Word #71 (pronoun),este,core_words ch01 cognate
+casa,"the house, home",Word #72 (noun (f)),a casa,core_words ch01 cognate
+ziua,the day,Word #73 (noun (m)),o dia,core_words ch01 cognate
+bun,good,Word #74 (adjective),bom,core_words ch01 cognate
+niciodată,never,Word #75 (adverb),nunca,core_words ch01 new
+a da,to give,Word #76 (verb),dar,core_words ch01 cognate
+"timpul, vremea","the time, weather",Word #77 (noun (m)),o tempo,core_words ch01 cognate
+"până la, chiar și","until, up to, even",Word #78 (preposition),até,core_words ch01 new
+"a lucra, a munci",to work,Word #79 (verb),trabalhar,core_words ch01 new
+"așa, astfel","like this, so, thus",Word #80 (adverb),assim,core_words ch01 new
+a-i plăcea,to like,Word #81 (verb),gostar,core_words ch01 new
+încă,"still, yet",Word #82 (adverb),ainda,core_words ch01 new
+a părea,"to seem, to look like",Word #83 (verb),parecer,core_words ch01 cognate
+anul,the year,Word #84 (noun (m)),o ano,core_words ch01 cognate
+tatăl,the father,Word #85 (noun (m)),o pai,core_words ch01 new
+"mai bun, cel mai bun","better, best",Word #86 (adjective),melhor,core_words ch01 new
+"a ieși, a pleca","to go out, to leave",Word #87 (verb),sair,core_words ch01 new
+"a auzi, a asculta","to hear, to listen",Word #88 (verb),ouvir,core_words ch01 cognate
+persoana,the person,Word #89 (noun (f)),a pessoa,core_words ch01 cognate
+"de asemenea, și","also, too",Word #90 (adverb),também,core_words ch01 new
+"a se uita, a privi","to look, to watch",Word #91 (verb),olhar,core_words ch01 new
+favoarea,the favor,Word #92 (noun (m)),o favor,core_words ch01 cognate
+"despre, peste, asupra","about, on, over",Word #93 (preposition),sobre,core_words ch01 new
+"a reuși, a obține","to manage, to achieve",Word #94 (verb),conseguir,core_words ch01 new
+a se întâmpla,to happen,Word #95 (verb),acontecer,core_words ch01 new
+mulțumesc,thank you,Word #96 (interjection),obrigado,core_words ch01 new
+tine,"you (after preposition, informal sg.)",Word #97 (pronoun),ti,core_words ch01 cognate
+atât de,"so, as",Word #98 (adverb),tão,core_words ch01 new
+a lăsa,"to leave, to let",Word #99 (verb),deixar,core_words ch01 new
+noaptea,the night,Word #100 (noun (f)),a noite,core_words ch01 cognate
+"după aceea, apoi","after, later, afterwards",Word #101 (adverb),depois,core_words ch02 new
+"a merge pe jos, a umbla","to walk, to go around",Word #102 (verb),andar,core_words ch02 new
+mama,the mother,Word #103 (noun (f)),a mãe,core_words ch02 cognate
+viața,the life,Word #104 (noun (f)),a vida,core_words ch02 cognate
+poate,"maybe, perhaps",Word #105 (adverb),talvez,core_words ch02 new
+"mereu, întotdeauna",always,Word #106 (adverb),sempre,core_words ch02 new
+nici,"neither, nor, not even",Word #107 (conjunction),nem,core_words ch02 new
+"sigur, corect, anumit","right, certain, sure",Word #108 (adjective),certo,core_words ch02 cognate
+a încerca,"to try, to attempt",Word #109 (verb),tentar,core_words ch02 false_friend
+cineva,"someone, somebody",Word #110 (pronoun),alguém,core_words ch02 new
+"a găsi, a întâlni","to find, to meet",Word #111 (verb),encontrar,core_words ch02 cognate
+"a ajunge, a sosi","to arrive, to be enough",Word #112 (verb),chegar,core_words ch02 new
+"al lui, de la el","his, of him",Word #113 (contraction),dele,core_words ch02 new
+fără,without,Word #114 (preposition),sem,core_words ch02 new
+domnul,"the gentleman, sir, Mr.",Word #115 (noun (m)),o senhor,core_words ch02 cognate
+"omul, bărbatul",the man,Word #116 (noun (m)),o homem,core_words ch02 cognate
+a simți,to feel,Word #117 (verb),sentir,core_words ch02 cognate
+"tipul, felul","the type, kind, guy",Word #118 (noun (m)),o tipo,core_words ch02 cognate
+"a termina, a se sfârși","to finish, to end",Word #119 (verb),acabar,core_words ch02 new
+"prin, pe la, de către","by the, through the (masc.)",Word #120 (contraction),pelo,core_words ch02 new
+prietenul,the friend,Word #121 (noun (m)),o amigo,core_words ch02 cognate
+ceva,something,Word #122 (pronoun),algo,core_words ch02 new
+al nostru,"our, ours",Word #123 (pronoun),nosso,core_words ch02 cognate
+doi,two,Word #124 (numeral),dois,core_words ch02 cognate
+a ajuta,to help,Word #125 (verb),ajudar,core_words ch02 cognate
+"clar, desigur","clear, of course",Word #126 (adjective),claro,core_words ch02 cognate
+fiul,the son,Word #127 (noun (m)),o filho,core_words ch02 cognate
+adevărul,the truth,Word #128 (noun (f)),a verdade,core_words ch02 new
+înainte,before,Word #129 (adverb),antes,core_words ch02 new
+"femeia, soția","the woman, wife",Word #130 (noun (f)),a mulher,core_words ch02 new
+mare,"big, large, great",Word #131 (adjective),grande,core_words ch02 cognate
+a cunoaște,"to know, to meet",Word #132 (verb),conhecer,core_words ch02 cognate
+"a duce, a lua","to take, to carry",Word #133 (verb),levar,core_words ch02 new
+îi,"to him, to her, to you (formal)",Word #134 (pronoun),lhe,core_words ch02 new
+ora,"the hour, time",Word #135 (noun (f)),a hora,core_words ch02 cognate
+nimeni,"nobody, no one",Word #136 (pronoun),ninguém,core_words ch02 new
+a trăi,to live,Word #137 (verb),viver,core_words ch02 cognate
+"doar, abia","only, merely, barely",Word #138 (adverb),apenas,core_words ch02 new
+"voi, dumneavoastră",you (plural),Word #139 (pronoun),vocês,core_words ch02 new
+acolo,there (near you),Word #140 (adverb),aí,core_words ch02 new
+a începe,"to begin, to start",Word #141 (verb),começar,core_words ch02 new
+problema,the problem,Word #142 (noun (m)),o problema,core_words ch02 cognate
+a intra,"to enter, to go in",Word #143 (verb),entrar,core_words ch02 cognate
+cu mine,with me,Word #144 (pronoun),comigo,core_words ch02 cognate
+"căci, păi, da","for, well, indeed",Word #145 (conjunction),pois,core_words ch02 new
+scuza,"the excuse, apology",Word #146 (noun (f)),a desculpa,core_words ch02 new
+"a cere, a comanda","to ask for, to order",Word #147 (verb),pedir,core_words ch02 new
+"acel, acela","that (near you, masc.)",Word #148 (pronoun),esse,core_words ch02 new
+banii,the money,Word #149 (noun (m)),o dinheiro,core_words ch02 new
+"a omorî, a ucide",to kill,Word #150 (verb),matar,core_words ch02 new
+"orice, oricare","any, whichever",Word #151 (pronoun),qualquer,core_words ch02 new
+puțin,"little, few",Word #152 (adverb),pouco,core_words ch02 new
+"a exista, a fi","to exist, there to be",Word #153 (verb),haver,core_words ch02 new
+numele,the name,Word #154 (noun (m)),o nome,core_words ch02 cognate
+"aici, încoace",here,Word #155 (adverb),cá,core_words ch02 new
+într-un,"in a, in one (masc.)",Word #156 (contraction),num,core_words ch02 new
+care,"which, what",Word #157 (pronoun),qual,core_words ch02 cognate
+"despre asta, de asta","of that, about that",Word #158 (contraction),disso,core_words ch02 new
+de aici,from here,Word #159 (adverb),daqui,core_words ch02 new
+a pierde,to lose,Word #160 (verb),perder,core_words ch02 cognate
+afară,"outside, out",Word #161 (adverb),fora,core_words ch02 cognate
+"a chema, a numi",to call,Word #162 (verb),chamar,core_words ch02 cognate
+"azi, astăzi",today,Word #163 (adverb),hoje,core_words ch02 new
+"a folosi, a utiliza",to use,Word #164 (verb),usar,core_words ch02 cognate
+serios,serious,Word #165 (adjective),sério,core_words ch02 cognate
+mașina,the car,Word #166 (noun (m)),o carro,core_words ch02 cognate
+"certitudinea, siguranța",the certainty,Word #167 (noun (f)),a certeza,core_words ch02 cognate
+"a înțelege, a-și da seama","to understand, to realize",Word #168 (verb),perceber,core_words ch02 false_friend
+"alt, altul","other, another",Word #169 (pronoun),outro,core_words ch02 cognate
+"a opri, a se opri",to stop,Word #170 (verb),parar,core_words ch02 new
+a continua,to continue,Word #171 (verb),continuar,core_words ch02 cognate
+"tot, fiecare","all, every, whole",Word #172 (pronoun),todo,core_words ch02 cognate
+"rău, prost","badly, poorly",Word #173 (adverb),mal,core_words ch02 cognate
+lumea,the world,Word #174 (noun (m)),o mundo,core_words ch02 new
+"a scoate, a lua","to take out, to remove",Word #175 (verb),tirar,core_words ch02 new
+a căuta,"to look for, to search",Word #176 (verb),procurar,core_words ch02 false_friend
+cât,how much,Word #177 (adverb),quanto,core_words ch02 cognate
+"cu sine, cu dumneavoastră","with oneself, with you (formal)",Word #178 (pronoun),consigo,core_words ch02 new
+"partea, latura",the side,Word #179 (noun (m)),o lado,core_words ch02 cognate
+"nou, tânăr","new, young",Word #180 (adjective),novo,core_words ch02 cognate
+cu tine,with you (informal sg.),Word #181 (pronoun),contigo,core_words ch02 cognate
+trei,three,Word #182 (numeral),três,core_words ch02 cognate
+"a lua, a bea","to take, to have (a drink)",Word #183 (verb),tomar,core_words ch02 new
+"deși, cu toate că","although, away",Word #184 (conjunction),embora,core_words ch02 new
+"băiatul, tânărul","the boy, young man",Word #185 (noun (m)),o rapaz,core_words ch02 new
+de ce,why (interrogative),Word #186 (adverb),porquê,core_words ch02 new
+"mai puțin, minus","less, fewer, minus",Word #187 (adverb),menos,core_words ch02 cognate
+mâna,the hand,Word #188 (noun (f)),a mão,core_words ch02 cognate
+partea,the part,Word #189 (noun (f)),a parte,core_words ch02 cognate
+locul,the place,Word #190 (noun (m)),o lugar,core_words ch02 new
+arma,"the weapon, gun",Word #191 (noun (f)),a arma,core_words ch02 cognate
+ideea,the idea,Word #192 (noun (f)),a ideia,core_words ch02 cognate
+"primul, întâi",first,Word #193 (adjective),primeiro,core_words ch02 cognate
+înăuntru,"inside, within",Word #194 (adverb),dentro,core_words ch02 cognate
+"motivul, dreptatea, rațiunea","the reason, right",Word #195 (noun (f)),a razão,core_words ch02 cognate
+minutul,the minute,Word #196 (noun (m)),o minuto,core_words ch02 cognate
+familia,the family,Word #197 (noun (f)),a família,core_words ch02 cognate
+"a suna, a porni, a conecta","to call (phone), to turn on, to connect",Word #198 (verb),ligar,core_words ch02 new
+mort,dead,Word #199 (adjective),morto,core_words ch02 cognate
+"gata, pregătit","ready, alright",Word #200 (adjective),pronto,core_words ch02 cognate
+poliția,the police,Word #201 (noun (f)),a polícia,core_words ch03 cognate
+a înțelege,to understand,Word #202 (verb),entender,core_words ch03 new
+a pune,"to put, to place",Word #203 (verb),pôr,core_words ch03 cognate
+"vreun, ceva","some, any",Word #204 (pronoun),algum,core_words ch03 new
+acolo,over there,Word #205 (adverb),ali,core_words ch03 new
+a muri,to die,Word #206 (verb),morrer,core_words ch03 cognate
+"acel, acela","that (far, masc.)",Word #207 (pronoun),aquele,core_words ch03 new
+a mânca,to eat,Word #208 (verb),comer,core_words ch03 new
+a aduce,to bring,Word #209 (verb),trazer,core_words ch03 new
+cazul,the case,Word #210 (noun (m)),o caso,core_words ch03 cognate
+"a alerga, a fugi",to run,Word #211 (verb),correr,core_words ch03 new
+capul,the head,Word #212 (noun (f)),a cabeça,core_words ch03 cognate
+"sine, dumneavoastră","oneself, you (formal, after prep.)",Word #213 (pronoun),si,core_words ch03 cognate
+săptămâna,the week,Word #214 (noun (f)),a semana,core_words ch03 cognate
+fratele,the brother,Word #215 (noun (m)),o irmão,core_words ch03 new
+"raza, fulgerul","the ray, lightning",Word #216 (noun (m)),o raio,core_words ch03 cognate
+momentul,the moment,Word #217 (noun (m)),o momento,core_words ch03 cognate
+"aceea, acel lucru","that (far, neuter)",Word #218 (pronoun),aquilo,core_words ch03 new
+"excelent, grozav","great, optimal",Word #219 (adjective),ótimo,core_words ch03 cognate
+"forma, felul","the form, shape, way",Word #220 (noun (f)),a forma,core_words ch03 cognate
+"a schimba, a se muta","to change, to move",Word #221 (verb),mudar,core_words ch03 cognate
+"în urmă, în spate","behind, back, ago",Word #222 (adverb),atrás,core_words ch03 new
+orașul,the city,Word #223 (noun (f)),a cidade,core_words ch03 cognate
+"între, printre","between, among",Word #224 (preposition),entre,core_words ch03 cognate
+"povestea, istoria","the story, history",Word #225 (noun (f)),a história,core_words ch03 cognate
+ușa,the door,Word #226 (noun (f)),a porta,core_words ch03 cognate
+"asemenea, atare",such,Word #227 (adjective),tal,core_words ch03 new
+a deschide,to open,Word #228 (verb),abrir,core_words ch03 new
+atât de mult,"so much, so many",Word #229 (adverb),tanto,core_words ch03 cognate
+"dragostea, iubirea",the love,Word #230 (noun (m)),o amor,core_words ch03 cognate
+a dormi,to sleep,Word #231 (verb),dormir,core_words ch03 cognate
+"fața, partea din față",the front,Word #232 (noun (f)),a frente,core_words ch03 cognate
+doamna,"the lady, madam, Mrs.",Word #233 (noun (f)),a senhora,core_words ch03 cognate
+"de la, din, de când","since, from",Word #234 (preposition),desde,core_words ch03 new
+"lumea, oamenii",the people,Word #235 (noun (f)),a gente,core_words ch03 new
+"nota de plată, contul","the bill, account",Word #236 (noun (f)),a conta,core_words ch03 cognate
+"niciun, niciunul","none, no, not any",Word #237 (pronoun),nenhum,core_words ch03 new
+după-amiaza,the afternoon,Word #238 (noun (f)),a tarde,core_words ch03 new
+a plăti,to pay,Word #239 (verb),pagar,core_words ch03 new
+copilul,the child,Word #240 (noun (f)),a criança,core_words ch03 new
+moartea,the death,Word #241 (noun (f)),a morte,core_words ch03 cognate
+"modul, felul, maniera","the way, manner",Word #242 (noun (f)),a maneira,core_words ch03 cognate
+fericit,happy,Word #243 (adjective),feliz,core_words ch03 cognate
+"sus, deasupra","above, on top",Word #244 (adverb),cima,core_words ch03 new
+"împreună, alături","together, next to",Word #245 (adverb),junto,core_words ch03 new
+în timpul,during,Word #246 (preposition),durante,core_words ch03 cognate
+aproape,"almost, nearly",Word #247 (adverb),quase,core_words ch03 new
+"drumul, calea","the way, path",Word #248 (noun (m)),o caminho,core_words ch03 new
+"a trebui, a datora","must, should, to owe",Word #249 (verb),dever,core_words ch03 new
+mâine,tomorrow,Word #250 (adverb),amanhã,core_words ch03 new
+"a trimite, a ordona","to send, to order",Word #251 (verb),mandar,core_words ch03 new
+în acest,in this (masc.),Word #252 (contraction),neste,core_words ch03 new
+"împotriva, contra",against,Word #253 (preposition),contra,core_words ch03 cognate
+"frica, teama",the fear,Word #254 (noun (m)),o medo,core_words ch03 new
+"a număra, a povesti","to count, to tell",Word #255 (verb),contar,core_words ch03 cognate
+"al doilea, după","second, according to",Word #256 (preposition),segundo,core_words ch03 cognate
+"a urma, a urmări",to follow,Word #257 (verb),seguir,core_words ch03 new
+întrebarea,the question,Word #258 (noun (f)),a pergunta,core_words ch03 new
+"fața, chipul",the face,Word #259 (noun (f)),a cara,core_words ch03 new
+agentul,"the agent, officer",Word #260 (noun (m)),o agente,core_words ch03 cognate
+a uita,to forget,Word #261 (verb),esquecer,core_words ch03 new
+în timp ce,while,Word #262 (conjunction),enquanto,core_words ch03 new
+"al acestui, de la acest","of this, from this (masc.)",Word #263 (contraction),deste,core_words ch03 new
+a alege,to choose,Word #264 (verb),escolher,core_words ch03 new
+fiica,the daughter,Word #265 (noun (f)),a filha,core_words ch03 cognate
+"la revedere, adio",goodbye,Word #266 (interjection),adeus,core_words ch03 cognate
+dimineață,morning,Word #267 (noun (f)),a manhã,core_words ch03 new
+"a-și aminti, a reaminti","to remember, to remind",Word #268 (verb),lembrar,core_words ch03 new
+"pământ, țară","earth, land",Word #269 (noun (f)),a terra,core_words ch03 cognate
+aproape,"near, close",Word #270 (adverb),perto,core_words ch03 new
+rău,bad,Word #271 (adjective),mau,core_words ch03 new
+"dificil, greu","difficult, hard",Word #272 (adjective),difícil,core_words ch03 cognate
+"înălțime, moment","height, moment",Word #273 (noun (f)),a altura,core_words ch03 new
+"siguranță, securitate","safety, security",Word #274 (noun (f)),a segurança,core_words ch03 cognate
+echipă,team,Word #275 (noun (f)),a equipa,core_words ch03 cognate
+cinci,five,Word #276 (numeral),cinco,core_words ch03 cognate
+a scrie,to write,Word #277 (verb),escrever,core_words ch03 cognate
+"puști, copil","kid, boy",Word #278 (noun (m)),o miúdo,core_words ch03 new
+"a însemna, a semnifica",to mean,Word #279 (verb),significar,core_words ch03 cognate
+dolar,dollar,Word #280 (noun (m)),o dólar,core_words ch03 cognate
+a cădea,to fall,Word #281 (verb),cair,core_words ch03 cognate
+"calm, liniște",calm,Word #282 (noun (f)),a calma,core_words ch03 cognate
+"jos, scund","low, short",Word #283 (adjective),baixo,core_words ch03 new
+a câștiga,"to win, to earn",Word #284 (verb),ganhar,core_words ch03 new
+inimă,heart,Word #285 (noun (m)),o coração,core_words ch03 new
+"bătrân, vechi",old,Word #286 (adjective),velho,core_words ch03 new
+a crede,to believe,Word #287 (verb),acreditar,core_words ch03 cognate
+"a prinde, a lua","to catch, to pick up",Word #288 (verb),apanhar,core_words ch03 new
+"fetiță, fată","girl, young lady",Word #289 (noun (f)),a menina,core_words ch03 new
+"mijloc, jumătate","middle, half, means",Word #290 (noun (m)),o meio,core_words ch03 new
+"a descoperi, a afla","to discover, to find out",Word #291 (verb),descobrir,core_words ch03 cognate
+diferit,different,Word #292 (adjective),diferente,core_words ch03 cognate
+"sfârșit, capăt",end,Word #293 (noun (m)),o fim,core_words ch03 new
+șef,"boss, chief",Word #294 (noun (m)),o chefe,core_words ch03 cognate
+"a face rost, a aranja","to get, to fix, to arrange",Word #295 (verb),arranjar,core_words ch03 cognate
+"rapid, repede","fast, quick",Word #296 (adjective),rápido,core_words ch03 cognate
+exact,exactly,Word #297 (adverb),exatamente,core_words ch03 cognate
+școală,school,Word #298 (noun (f)),a escola,core_words ch03 cognate
+carte,book,Word #299 (noun (m)),o livro,core_words ch03 new
+"petrecere, sărbătoare","party, celebration",Word #300 (noun (f)),a festa,core_words ch03 new
+patru,four,Word #301 (numeral),quatro,core_words ch04 cognate
+"suficient, destul","enough, sufficient",Word #302 (adjective),suficiente,core_words ch04 cognate
+căpitan,captain,Word #303 (noun (m)),o capitão,core_words ch04 cognate
+soră,sister,Word #304 (noun (f)),a irmã,core_words ch04 new
+mic,"small, little",Word #305 (adjective),pequeno,core_words ch04 new
+ieri,yesterday,Word #306 (adverb),ontem,core_words ch04 new
+președinte,president,Word #307 (noun (m)),o presidente,core_words ch04 cognate
+"curând, imediat","soon, right away",Word #308 (adverb),logo,core_words ch04 new
+"acord, înțelegere","agreement, deal",Word #309 (noun (m)),o acordo,core_words ch04 cognate
+afacere,"business, deal",Word #310 (noun (m)),o negócio,core_words ch04 new
+soț,husband,Word #311 (noun (m)),o marido,core_words ch04 new
+posibil,possible,Word #312 (adjective),possível,core_words ch04 cognate
+a arăta,to show,Word #313 (verb),mostrar,core_words ch04 new
+lună,month,Word #314 (noun (m)),o mês,core_words ch04 new
+bebeluș,baby,Word #315 (noun (m)),o bebé,core_words ch04 cognate
+"cu adevărat, într-adevăr","really, truly",Word #316 (adverb),realmente,core_words ch04 cognate
+"ciudat, straniu","strange, weird",Word #317 (adjective),estranho,core_words ch04 cognate
+"a se juca, a glumi","to play, to joke",Word #318 (verb),brincar,core_words ch04 new
+"a aduce, a căuta","to fetch, to pick up",Word #319 (verb),buscar,core_words ch04 new
+singur,alone,Word #320 (adjective),sozinho,core_words ch04 new
+a întreba,to ask,Word #321 (verb),perguntar,core_words ch04 new
+"a conta, a păsa","to matter, to mind",Word #322 (verb),importar,core_words ch04 new
+"păcat, milă, pedeapsă","pity, shame, penalty",Word #323 (noun (f)),a pena,core_words ch04 false_friend
+repede,"quickly, fast",Word #324 (adverb),depressa,core_words ch04 new
+"propriu, însuși","own, self",Word #325 (adjective),próprio,core_words ch04 cognate
+"medic, doctor","doctor, physician",Word #326 (noun (m)),o médico,core_words ch04 cognate
+o mie,thousand,Word #327 (numeral),mil,core_words ch04 cognate
+plăcere,pleasure,Word #328 (noun (m)),o prazer,core_words ch04 cognate
+"a îngrijora, a preocupa","to worry, to concern",Word #329 (verb),preocupar,core_words ch04 cognate
+lumină,light,Word #330 (noun (f)),a luz,core_words ch04 new
+"dovadă, probă","proof, evidence, test",Word #331 (noun (f)),a prova,core_words ch04 cognate
+"a trata, a se ocupa","to treat, to handle",Word #332 (verb),tratar,core_words ch04 cognate
+"a decide, a hotărî",to decide,Word #333 (verb),decidir,core_words ch04 cognate
+"puternic, tare",strong,Word #334 (adjective),forte,core_words ch04 cognate
+telefon,telephone,Word #335 (noun (m)),o telefone,core_words ch04 cognate
+departe,far,Word #336 (adverb),longe,core_words ch04 new
+"a pleca, a sparge","to leave, to break",Word #337 (verb),partir,core_words ch04 new
+loc,"place, spot",Word #338 (noun (m)),o local,core_words ch04 cognate
+milion,million,Word #339 (noun (m)),o milhão,core_words ch04 cognate
+stradă,street,Word #340 (noun (f)),a rua,core_words ch04 new
+punct,"point, dot",Word #341 (noun (m)),o ponto,core_words ch04 cognate
+rege,king,Word #342 (noun (m)),o rei,core_words ch04 cognate
+ușor,easy,Word #343 (adjective),fácil,core_words ch04 new
+film,"movie, film",Word #344 (noun (m)),o filme,core_words ch04 cognate
+"semn, semnal","sign, signal",Word #345 (noun (m)),o sinal,core_words ch04 cognate
+special,special,Word #346 (adjective),especial,core_words ch04 cognate
+a salva,to save,Word #347 (verb),salvar,core_words ch04 cognate
+loc,"place, spot",Word #348 (noun (m)),o sítio,core_words ch04 false_friend
+"mai rău, cel mai rău","worse, worst",Word #349 (adjective),pior,core_words ch04 new
+"drept, corect","straight, right",Word #350 (adjective),direito,core_words ch04 cognate
+"sală, cameră","room, hall",Word #351 (noun (f)),a sala,core_words ch04 cognate
+pace,peace,Word #352 (noun (f)),a paz,core_words ch04 cognate
+cină,dinner,Word #353 (noun (m)),o jantar,core_words ch04 new
+greșit,wrong,Word #354 (adjective),errado,core_words ch04 new
+informație,information,Word #355 (noun (f)),a informação,core_words ch04 cognate
+prea mult,too much,Word #356 (adverb),demasiado,core_words ch04 new
+vină,"blame, fault, guilt",Word #357 (noun (f)),a culpa,core_words ch04 new
+a închide,to close,Word #358 (verb),fechar,core_words ch04 new
+"dincolo, pe lângă","beyond, besides",Word #359 (adverb),além,core_words ch04 new
+șase,six,Word #360 (numeral),seis,core_words ch04 cognate
+"știre, veste",news,Word #361 (noun (f)),a notícia,core_words ch04 false_friend
+"grație, haz","grace, fun, joke",Word #362 (noun (f)),a graça,core_words ch04 cognate
+"nuntă, căsătorie","marriage, wedding",Word #363 (noun (m)),o casamento,core_words ch04 cognate
+țară,country,Word #364 (noun (m)),o país,core_words ch04 new
+a lupta,to fight,Word #365 (verb),lutar,core_words ch04 cognate
+pat,bed,Word #366 (noun (f)),a cama,core_words ch04 new
+sigur,"safe, sure",Word #367 (adjective),seguro,core_words ch04 cognate
+rest,"rest, remainder",Word #368 (noun (m)),o resto,core_words ch04 cognate
+"lipsă, greșeală","lack, absence",Word #369 (noun (f)),a falta,core_words ch04 new
+"oportunitate, ocazie",opportunity,Word #370 (noun (f)),a oportunidade,core_words ch04 cognate
+"permisiune, licență","permission, license",Word #371 (noun (f)),a licença,core_words ch04 cognate
+a crede,to believe,Word #372 (verb),crer,core_words ch04 cognate
+a trimite,to send,Word #373 (verb),enviar,core_words ch04 new
+măcar,"even, at all",Word #374 (adverb),sequer,core_words ch04 new
+"asasin, criminal","murderer, killer",Word #375 (noun (m)),o assassino,core_words ch04 cognate
+atenție,attention,Word #376 (noun (f)),a atenção,core_words ch04 cognate
+mâncare,food,Word #377 (noun (f)),a comida,core_words ch04 new
+"următor, apropiat","next, near",Word #378 (adjective),próximo,core_words ch04 new
+"destul, suficient","quite, enough",Word #379 (adverb),bastante,core_words ch04 new
+diavol,devil,Word #380 (noun (m)),o diabo,core_words ch04 cognate
+capabil,capable,Word #381 (adjective),capaz,core_words ch04 cognate
+foc,fire,Word #382 (noun (m)),o fogo,core_words ch04 cognate
+"apel, chemare","call, phone call",Word #383 (noun (f)),a chamada,core_words ch04 new
+a fura,"to steal, to rob",Word #384 (verb),roubar,core_words ch04 new
+minge,ball,Word #385 (noun (f)),a bola,core_words ch04 false_friend
+"închisoare, arest","prison, arrest",Word #386 (noun (f)),a prisão,core_words ch04 new
+sistem,system,Word #387 (noun (m)),o sistema,core_words ch04 cognate
+"prea mult, de altfel","too much, besides",Word #388 (adverb),demais,core_words ch04 new
+vis,dream,Word #389 (noun (m)),o sonho,core_words ch04 new
+aer,air,Word #390 (noun (m)),o ar,core_words ch04 cognate
+"prin urmare, deci",therefore,Word #391 (conjunction),portanto,core_words ch04 new
+cer,"sky, heaven",Word #392 (noun (m)),o céu,core_words ch04 cognate
+spital,hospital,Word #393 (noun (m)),o hospital,core_words ch04 cognate
+a fugi,"to flee, to run away",Word #394 (verb),fugir,core_words ch04 cognate
+relație,relationship,Word #395 (noun (f)),a relação,core_words ch04 cognate
+"a juca, a arunca","to play, to throw",Word #396 (verb),jogar,core_words ch04 cognate
+crimă,crime,Word #397 (noun (m)),o crime,core_words ch04 cognate
+probabil,probably,Word #398 (adverb),provavelmente,core_words ch04 cognate
+liber,free,Word #399 (adjective),livre,core_words ch04 cognate
+"subiect, problemă","subject, matter",Word #400 (noun (m)),o assunto,core_words ch04 new
+"a menține, a păstra","to keep, to maintain",Word #401 (verb),manter,core_words ch05 cognate
+"arestat, blocat","arrested, trapped",Word #402 (adjective),preso,core_words ch05 new
+"scrisoare, carte de joc","letter, playing card",Word #403 (noun (f)),a carta,core_words ch05 false_friend
+cheie,key,Word #404 (noun (f)),a chave,core_words ch05 cognate
+fapt,fact,Word #405 (noun (m)),o facto,core_words ch05 cognate
+răspuns,"answer, response",Word #406 (noun (f)),a resposta,core_words ch05 cognate
+uman,human,Word #407 (adjective),humano,core_words ch05 cognate
+"chestiune, întrebare","question, issue",Word #408 (noun (f)),a questão,core_words ch05 cognate
+"haine, îmbrăcăminte","clothes, clothing",Word #409 (noun (f)),a roupa,core_words ch05 new
+drog,drug,Word #410 (noun (f)),a droga,core_words ch05 cognate
+serviciu,service,Word #411 (noun (m)),o serviço,core_words ch05 cognate
+situație,situation,Word #412 (noun (f)),a situação,core_words ch05 cognate
+"picior, labă a piciorului",foot,Word #413 (noun (m)),o pé,core_words ch05 new
+a exista,to exist,Word #414 (verb),existir,core_words ch05 cognate
+atac,attack,Word #415 (noun (m)),o ataque,core_words ch05 cognate
+gură,mouth,Word #416 (noun (f)),a boca,core_words ch05 new
+muzică,music,Word #417 (noun (f)),a música,core_words ch05 cognate
+a prefera,to prefer,Word #418 (verb),preferir,core_words ch05 cognate
+"eroare, greșeală","error, mistake",Word #419 (noun (m)),o erro,core_words ch05 cognate
+avion,airplane,Word #420 (noun (m)),o avião,core_words ch05 cognate
+"cafea, cafenea","coffee, cafe",Word #421 (noun (m)),o café,core_words ch05 cognate
+linie,line,Word #422 (noun (f)),a linha,core_words ch05 cognate
+nebun,"crazy, mad",Word #423 (adjective),louco,core_words ch05 new
+"înalt, tare","tall, high, loud",Word #424 (adjective),alto,core_words ch05 cognate
+zece,ten,Word #425 (numeral),dez,core_words ch05 cognate
+a explica,to explain,Word #426 (verb),explicar,core_words ch05 cognate
+"conversație, discuție",conversation,Word #427 (noun (f)),a conversa,core_words ch05 cognate
+"real, regal","real, royal",Word #428 (adjective),real,core_words ch05 cognate
+viitor,future,Word #429 (noun (m)),o futuro,core_words ch05 new
+"cameră, primărie","camera, chamber",Word #430 (noun (f)),a câmara,core_words ch05 cognate
+"ipoteză, șansă","hypothesis, chance",Word #431 (noun (f)),a hipótese,core_words ch05 cognate
+"paznic, gardian",guard,Word #432 (noun (m)),o guarda,core_words ch05 cognate
+victimă,victim,Word #433 (noun (f)),a vítima,core_words ch05 cognate
+sub,under,Word #434 (preposition),sob,core_words ch05 cognate
+"fund, fundal","bottom, background",Word #435 (noun (m)),o fundo,core_words ch05 cognate
+normal,normal,Word #436 (adjective),normal,core_words ch05 cognate
+soție,wife,Word #437 (noun (f)),a esposa,core_words ch05 new
+grup,group,Word #438 (noun (m)),o grupo,core_words ch05 cognate
+câine,dog,Word #439 (noun (m)),o cão,core_words ch05 cognate
+"câmp, teren","field, countryside",Word #440 (noun (m)),o campo,core_words ch05 cognate
+secret,secret,Word #441 (noun (m)),o segredo,core_words ch05 cognate
+a râde,to laugh,Word #442 (verb),rir,core_words ch05 cognate
+a primi,to receive,Word #443 (verb),receber,core_words ch05 new
+sex,sex,Word #444 (noun (m)),o sexo,core_words ch05 cognate
+mesaj,message,Word #445 (noun (f)),a mensagem,core_words ch05 cognate
+durere,"pain, ache",Word #446 (noun (f)),a dor,core_words ch05 false_friend
+păr,hair,Word #447 (noun (m)),o cabelo,core_words ch05 new
+"vedere, priveliște","view, sight",Word #448 (noun (f)),a vista,core_words ch05 new
+animal,animal,Word #449 (noun (m)),o animal,core_words ch05 cognate
+a interesa,"to interest, to matter",Word #450 (verb),interessar,core_words ch05 cognate
+a adora,"to adore, to love",Word #451 (verb),adorar,core_words ch05 cognate
+tânăr,young,Word #452 (adjective),jovem,core_words ch05 new
+"tip, băiat","guy, bloke",Word #453 (noun (m)),o gajo,core_words ch05 new
+devreme,early,Word #454 (adverb),cedo,core_words ch05 new
+bolnav,"sick, ill",Word #455 (adjective),doente,core_words ch05 new
+misiune,mission,Word #456 (noun (f)),a missão,core_words ch05 cognate
+"coastă, litoral",coast,Word #457 (noun (f)),a costa,core_words ch05 cognate
+adevărat,"true, real",Word #458 (adjective),verdadeiro,core_words ch05 new
+"frumos, drăguț","pretty, handsome",Word #459 (adjective),bonito,core_words ch05 new
+"cutie, casierie","box, cashier",Word #460 (noun (f)),a caixa,core_words ch05 new
+"final, sfârșit","end, finale",Word #461 (noun (m)),o final,core_words ch05 cognate
+navă,"ship, spaceship",Word #462 (noun (f)),a nave,core_words ch05 cognate
+"podea, pământ","floor, ground",Word #463 (noun (m)),o chão,core_words ch05 new
+a se căsători,to marry,Word #464 (verb),casar,core_words ch05 cognate
+"voință, chef","will, desire",Word #465 (noun (f)),a vontade,core_words ch05 cognate
+"baie, duș","bath, shower",Word #466 (noun (m)),o banho,core_words ch05 cognate
+"a atinge, a cânta","to touch, to play music",Word #467 (verb),tocar,core_words ch05 new
+barcă,"boat, ship",Word #468 (noun (m)),o barco,core_words ch05 cognate
+"ambii, amândoi",both,Word #469 (pronoun),ambos,core_words ch05 cognate
+"cadou, prezent","gift, present",Word #470 (noun (m)),o presente,core_words ch05 cognate
+"tare, grozav","cool, awesome",Word #471 (adjective),fixe,core_words ch05 new
+cal,horse,Word #472 (noun (m)),o cavalo,core_words ch05 cognate
+avocat,lawyer,Word #473 (noun (m)),o advogado,core_words ch05 cognate
+perfect,perfect,Word #474 (adjective),perfeito,core_words ch05 cognate
+"loc de muncă, slujbă","job, employment",Word #475 (noun (m)),o emprego,core_words ch05 new
+în sfârșit,finally,Word #476 (adverb),finalmente,core_words ch05 cognate
+listă,list,Word #477 (noun (f)),a lista,core_words ch05 cognate
+"frumos, superb","beautiful, lovely",Word #478 (adjective),lindo,core_words ch05 new
+"a valora, a merita",to be worth,Word #479 (verb),valer,core_words ch05 cognate
+băutură,"drink, beverage",Word #480 (noun (f)),a bebida,core_words ch05 cognate
+a tăcea,"to be quiet, to shut up",Word #481 (verb),calar,core_words ch05 new
+scurt,"brief, short",Word #482 (adjective),breve,core_words ch05 new
+"bucată, puțin","bit, piece",Word #483 (noun (m)),o bocado,core_words ch05 cognate
+"fotografie, poză",photo,Word #484 (noun (f)),a foto,core_words ch05 cognate
+masă,table,Word #485 (noun (f)),a mesa,core_words ch05 cognate
+picior,leg,Word #486 (noun (f)),a perna,core_words ch05 false_friend
+soldat,soldier,Word #487 (noun (m)),o soldado,core_words ch05 cognate
+a termina,"to finish, to end",Word #488 (verb),terminar,core_words ch05 cognate
+respect,respect,Word #489 (noun (m)),o respeito,core_words ch05 cognate
+birou,office,Word #490 (noun (m)),o escritório,core_words ch05 new
+"tati, tată","dad, daddy",Word #491 (noun (m)),o papá,core_words ch05 new
+minte,mind,Word #492 (noun (f)),a mente,core_words ch05 cognate
+călătorie,"trip, journey",Word #493 (noun (f)),a viagem,core_words ch05 new
+"ordine, ordin",order,Word #494 (noun (f)),a ordem,core_words ch05 cognate
+"a crea, a crește","to create, to raise",Word #495 (verb),criar,core_words ch05 cognate
+client,"client, customer",Word #496 (noun (m)),o cliente,core_words ch05 cognate
+accident,accident,Word #497 (noun (m)),o acidente,core_words ch05 cognate
+regulă,rule,Word #498 (noun (f)),a regra,core_words ch05 cognate
+simplu,simple,Word #499 (adjective),simples,core_words ch05 cognate
+armată,army,Word #500 (noun (m)),o exército,core_words ch05 new
+unchi,uncle,Word #501 (noun (m)),o tio,core_words ch06 new
+a accepta,to accept,Word #502 (verb),aceitar,core_words ch06 cognate
+din nou,again,Word #503 (adverb),novamente,core_words ch06 new
+"a funcționa, a merge","to work, to function",Word #504 (verb),funcionar,core_words ch06 cognate
+decizie,decision,Word #505 (noun (f)),a decisão,core_words ch06 cognate
+braț,arm,Word #506 (noun (m)),o braço,core_words ch06 cognate
+voce,voice,Word #507 (noun (f)),a voz,core_words ch06 cognate
+a avea încredere,to trust,Word #508 (verb),confiar,core_words ch06 new
+luptă,"fight, struggle",Word #509 (noun (f)),a luta,core_words ch06 cognate
+"complet, cu totul",completely,Word #510 (adverb),completamente,core_words ch06 cognate
+profesor,"teacher, professor",Word #511 (noun (m)),o professor,core_words ch06 cognate
+bancă,"bank, bench",Word #512 (noun (m)),o banco,core_words ch06 cognate
+"mașinărie, aparat",machine,Word #513 (noun (f)),a máquina,core_words ch06 cognate
+fantastic,fantastic,Word #514 (adjective),fantástico,core_words ch06 cognate
+bombă,bomb,Word #515 (noun (f)),a bomba,core_words ch06 cognate
+"mod, fel","way, manner",Word #516 (noun (m)),o modo,core_words ch06 cognate
+"a face, a deveni","to make, to become",Word #517 (verb),tornar,core_words ch06 new
+"scenă, chestie","scene, thing",Word #518 (noun (f)),a cena,core_words ch06 cognate
+"inamic, dușman",enemy,Word #519 (noun (m)),o inimigo,core_words ch06 cognate
+test,test,Word #520 (noun (m)),o teste,core_words ch06 cognate
+a învăța,to learn,Word #521 (verb),aprender,core_words ch06 new
+poziție,position,Word #522 (noun (f)),a posição,core_words ch06 cognate
+"ședință, întâlnire",meeting,Word #523 (noun (f)),a reunião,core_words ch06 cognate
+doctor,doctor,Word #524 (noun (m)),o doutor,core_words ch06 cognate
+general,general,Word #525 (noun (m)),o general,core_words ch06 cognate
+program,"program, show",Word #526 (noun (m)),o programa,core_words ch06 cognate
+a iubi,to love,Word #527 (verb),amar,core_words ch06 new
+a minți,to lie,Word #528 (verb),mentir,core_words ch06 cognate
+acțiune,action,Word #529 (noun (f)),a ação,core_words ch06 cognate
+incredibil,"incredible, amazing",Word #530 (adjective),incrível,core_words ch06 cognate
+stea,star,Word #531 (noun (f)),a estrela,core_words ch06 cognate
+"a pune, a așeza","to put, to place",Word #532 (verb),colocar,core_words ch06 new
+"cablu, capăt","cable, end, corporal",Word #533 (noun (m)),o cabo,core_words ch06 new
+excelent,excellent,Word #534 (adjective),excelente,core_words ch06 cognate
+soare,sun,Word #535 (noun (m)),o sol,core_words ch06 cognate
+guvern,government,Word #536 (noun (m)),o governo,core_words ch06 cognate
+plin,full,Word #537 (adjective),cheio,core_words ch06 new
+după,after,Word #538 (preposition),após,core_words ch06 new
+a rezolva,"to solve, to resolve",Word #539 (verb),resolver,core_words ch06 cognate
+"drum, șosea","road, highway",Word #540 (noun (f)),a estrada,core_words ch06 new
+foame,hunger,Word #541 (noun (f)),a fome,core_words ch06 cognate
+hotel,hotel,Word #542 (noun (m)),o hotel,core_words ch06 cognate
+energie,energy,Word #543 (noun (f)),a energia,core_words ch06 cognate
+ieșire,"exit, way out",Word #544 (noun (f)),a saída,core_words ch06 new
+țintă,target,Word #545 (noun (m)),o alvo,core_words ch06 false_friend
+control,control,Word #546 (noun (m)),o controlo,core_words ch06 cognate
+"companie, firmă",company,Word #547 (noun (f)),a companhia,core_words ch06 cognate
+pur și simplu,simply,Word #548 (adverb),simplesmente,core_words ch06 cognate
+cod,code,Word #549 (noun (m)),o código,core_words ch06 cognate
+"operațiune, operație",operation,Word #550 (noun (f)),a operação,core_words ch06 cognate
+comandant,commander,Word #551 (noun (m)),o comandante,core_words ch06 cognate
+a apărea,"to appear, to show up",Word #552 (verb),aparecer,core_words ch06 cognate
+"îndoială, dubiu",doubt,Word #553 (noun (f)),a dúvida,core_words ch06 cognate
+"metru, metrou","meter, subway",Word #554 (noun (m)),o metro,core_words ch06 cognate
+oribil,horrible,Word #555 (adjective),horrível,core_words ch06 cognate
+negru,"black, dark",Word #556 (adjective),negro,core_words ch06 cognate
+a jura,to swear,Word #557 (verb),jurar,core_words ch06 cognate
+nord,north,Word #558 (noun (m)),o norte,core_words ch06 cognate
+imposibil,impossible,Word #559 (adjective),impossível,core_words ch06 cognate
+interesant,interesting,Word #560 (adjective),interessante,core_words ch06 cognate
+a trage cu arma,"to shoot, to fire",Word #561 (verb),disparar,core_words ch06 new
+surpriză,surprise,Word #562 (noun (f)),a surpresa,core_words ch06 cognate
+centru,center,Word #563 (noun (m)),o centro,core_words ch06 cognate
+"felicitări, la mulți ani","congratulations, happy birthday",Word #564 (interjection),parabéns,core_words ch06 new
+glonț,bullet,Word #565 (noun (f)),a bala,core_words ch06 false_friend
+iubită,girlfriend,Word #566 (noun (f)),a namorada,core_words ch06 new
+"cald, fierbinte","hot, warm",Word #567 (adjective),quente,core_words ch06 new
+lege,law,Word #568 (noun (f)),a lei,core_words ch06 cognate
+bar,bar,Word #569 (noun (m)),o bar,core_words ch06 cognate
+"curs, lecție","class, lesson",Word #570 (noun (f)),a aula,core_words ch06 false_friend
+speranță,hope,Word #571 (noun (f)),a esperança,core_words ch06 cognate
+a se trezi,to wake up,Word #572 (verb),acordar,core_words ch06 new
+a asculta,to listen,Word #573 (verb),escutar,core_words ch06 cognate
+fereastră,window,Word #574 (noun (f)),a janela,core_words ch06 new
+rochie,dress,Word #575 (noun (m)),o vestido,core_words ch06 false_friend
+"destin, destinație","destiny, destination",Word #576 (noun (m)),o destino,core_words ch06 cognate
+a vinde,to sell,Word #577 (verb),vender,core_words ch06 cognate
+"prin, de-a curmezișul","through, across",Word #578 (adverb),através,core_words ch06 new
+jumătate,half,Word #579 (noun (f)),a metade,core_words ch06 new
+"maestru, meșter",master,Word #580 (noun (m)),o mestre,core_words ch06 cognate
+pericol,danger,Word #581 (noun (m)),o perigo,core_words ch06 cognate
+"valiză, geantă","suitcase, bag",Word #582 (noun (f)),a mala,core_words ch06 new
+"sfat, consiliu","advice, council",Word #583 (noun (m)),o conselho,core_words ch06 cognate
+periculos,dangerous,Word #584 (adjective),perigoso,core_words ch06 cognate
+"hârtie, rol","paper, role",Word #585 (noun (m)),o papel,core_words ch06 new
+risc,risk,Word #586 (noun (m)),o risco,core_words ch06 cognate
+"munte, deal, grămadă","hill, mount, heap",Word #587 (noun (m)),o monte,core_words ch06 cognate
+"amuzant, drăguț","funny, cute",Word #588 (adjective),engraçado,core_words ch06 new
+a paria,to bet,Word #589 (verb),apostar,core_words ch06 new
+experiență,experience,Word #590 (noun (f)),a experiência,core_words ch06 cognate
+minciună,lie,Word #591 (noun (f)),a mentira,core_words ch06 cognate
+stânga,"left, left side",Word #592 (noun (f)),a esquerda,core_words ch06 new
+iubit,boyfriend,Word #593 (noun (m)),o namorado,core_words ch06 new
+planetă,planet,Word #594 (noun (m)),o planeta,core_words ch06 cognate
+"sărac, biet",poor,Word #595 (adjective),pobre,core_words ch06 new
+apartament,apartment,Word #596 (noun (m)),o apartamento,core_words ch06 cognate
+suspect,suspect,Word #597 (noun (m)),o suspeito,core_words ch06 cognate
+imediat,immediately,Word #598 (adverb),imediatamente,core_words ch06 cognate
+onoare,honor,Word #599 (noun (f)),a honra,core_words ch06 cognate
+"a bate, a lovi","to hit, to knock, to beat",Word #600 (verb),bater,core_words ch06 cognate
+deget,"finger, toe",Word #601 (noun (m)),o dedo,core_words ch07 cognate
+"memorie, amintire",memory,Word #602 (noun (f)),a memória,core_words ch07 cognate
+"copac, arbore",tree,Word #603 (noun (f)),a árvore,core_words ch07 cognate
+dreapta,"right, right side",Word #604 (noun (f)),a direita,core_words ch07 new
+"iad, infern",hell,Word #605 (noun (m)),o inferno,core_words ch07 cognate
+opt,eight,Word #606 (numeral),oito,core_words ch07 cognate
+"amuzant, distractiv","fun, entertaining",Word #607 (adjective),divertido,core_words ch07 new
+calculator,computer,Word #608 (noun (m)),o computador,core_words ch07 new
+frumos,"beautiful, handsome",Word #609 (adjective),belo,core_words ch07 new
+"egal, la fel","equal, same",Word #610 (adjective),igual,core_words ch07 cognate
+"mulțumit, bucuros","happy, pleased",Word #611 (adjective),contente,core_words ch07 new
+nivel,level,Word #612 (noun (m)),o nível,core_words ch07 cognate
+a imagina,to imagine,Word #613 (verb),imaginar,core_words ch07 cognate
+"specie, fel","species, kind",Word #614 (noun (f)),a espécie,core_words ch07 cognate
+"zonă, arie",area,Word #615 (noun (f)),a área,core_words ch07 cognate
+preot,priest,Word #616 (noun (m)),o padre,core_words ch07 false_friend
+inteligent,intelligent,Word #617 (adjective),inteligente,core_words ch07 cognate
+"a lua, a prinde","to pick up, to grab",Word #618 (verb),pegar,core_words ch07 new
+"a se descurca, a face față","to deal with, to cope",Word #619 (verb),lidar,core_words ch07 new
+"legătură, apel telefonic","connection, call",Word #620 (noun (f)),a ligação,core_words ch07 new
+a promite,to promise,Word #621 (verb),prometer,core_words ch07 cognate
+regină,queen,Word #622 (noun (f)),a rainha,core_words ch07 cognate
+"a dovedi, a gusta","to prove, to taste",Word #623 (verb),provar,core_words ch07 cognate
+direcție,direction,Word #624 (noun (f)),a direção,core_words ch07 cognate
+sud,south,Word #625 (noun (m)),o sul,core_words ch07 cognate
+"pistă, indiciu","clue, track, lane",Word #626 (noun (f)),a pista,core_words ch07 cognate
+oficial,official,Word #627 (adjective),oficial,core_words ch07 cognate
+bere,beer,Word #628 (noun (f)),a cerveja,core_words ch07 new
+a înțelege,to understand,Word #629 (verb),compreender,core_words ch07 new
+"a arunca, a trage","to throw, to shoot",Word #630 (verb),atirar,core_words ch07 new
+"dedesubt, sub","underneath, below",Word #631 (adverb),debaixo,core_words ch07 new
+insulă,island,Word #632 (noun (f)),a ilha,core_words ch07 new
+perete,wall,Word #633 (noun (f)),a parede,core_words ch07 cognate
+"termen, condiție",term,Word #634 (noun (m)),o termo,core_words ch07 cognate
+"încotro, unde",where to,Word #635 (adverb),aonde,core_words ch07 new
+aur,gold,Word #636 (noun (m)),o ouro,core_words ch07 cognate
+"rece, friguros",cold,Word #637 (adjective),frio,core_words ch07 cognate
+creier,brain,Word #638 (noun (m)),o cérebro,core_words ch07 cognate
+pacient,patient,Word #639 (noun (m)),o paciente,core_words ch07 cognate
+"card, cartelă",card,Word #640 (noun (m)),o cartão,core_words ch07 false_friend
+pereche,"pair, couple",Word #641 (noun (m)),o par,core_words ch07 cognate
+trist,sad,Word #642 (adjective),triste,core_words ch07 cognate
+"jos, mai jos","below, down",Word #643 (adverb),abaixo,core_words ch07 new
+libertate,"freedom, liberty",Word #644 (noun (f)),a liberdade,core_words ch07 cognate
+a tăia,to cut,Word #645 (verb),cortar,core_words ch07 new
+zonă,"zone, area",Word #646 (noun (f)),a zona,core_words ch07 cognate
+piatră,"stone, rock",Word #647 (noun (f)),a pedra,core_words ch07 cognate
+vizită,visit,Word #648 (noun (f)),a visita,core_words ch07 cognate
+a plânge,"to cry, to weep",Word #649 (verb),chorar,core_words ch07 new
+tren,train,Word #650 (noun (m)),o comboio,core_words ch07 false_friend
+"a pregăti, a prepara",to prepare,Word #651 (verb),preparar,core_words ch07 cognate
+intrare,"entrance, entry",Word #652 (noun (f)),a entrada,core_words ch07 cognate
+diferență,difference,Word #653 (noun (f)),a diferença,core_words ch07 cognate
+a ataca,to attack,Word #654 (verb),atacar,core_words ch07 cognate
+"tribunal, instanță",court,Word #655 (noun (m)),o tribunal,core_words ch07 cognate
+a ascunde,to hide,Word #656 (verb),esconder,core_words ch07 cognate
+raport,report,Word #657 (noun (m)),o relatório,core_words ch07 new
+carne,"meat, flesh",Word #658 (noun (f)),a carne,core_words ch07 cognate
+"sac, pungă","bag, sack",Word #659 (noun (m)),o saco,core_words ch07 cognate
+îngrijorat,worried,Word #660 (adjective),preocupado,core_words ch07 false_friend
+biserică,church,Word #661 (noun (f)),a igreja,core_words ch07 new
+a dansa,to dance,Word #662 (verb),dançar,core_words ch07 cognate
+"teribil, groaznic",terrible,Word #663 (adjective),terrível,core_words ch07 cognate
+"a dura, a întârzia","to take time, to delay",Word #664 (verb),demorar,core_words ch07 new
+martor,witness,Word #665 (noun (f)),a testemunha,core_words ch07 new
+coleg,colleague,Word #666 (noun (m)),o colega,core_words ch07 cognate
+rezultat,result,Word #667 (noun (m)),o resultado,core_words ch07 cognate
+a se întoarce,"to return, to come back",Word #668 (verb),regressar,core_words ch07 new
+responsabil,responsible,Word #669 (adjective),responsável,core_words ch07 cognate
+dorință,"wish, desire",Word #670 (noun (m)),o desejo,core_words ch07 new
+mare,sea,Word #671 (noun (m)),o mar,core_words ch07 cognate
+"zi de naștere, aniversare","birthday, anniversary",Word #672 (noun (m)),o aniversário,core_words ch07 cognate
+"întâmplare, hazard","chance, coincidence",Word #673 (noun (m)),o acaso,core_words ch07 new
+"vechi, antic","old, ancient, former",Word #674 (adjective),antigo,core_words ch07 cognate
+costum,suit,Word #675 (noun (m)),o fato,core_words ch07 false_friend
+enorm,"enormous, huge",Word #676 (adjective),enorme,core_words ch07 cognate
+principal,"main, principal",Word #677 (adjective),principal,core_words ch07 cognate
+a verifica,"to check, to verify",Word #678 (verb),verificar,core_words ch07 cognate
+"a se așeza, a așeza","to sit, to seat",Word #679 (verb),sentar,core_words ch07 new
+"marcă, semn","brand, mark",Word #680 (noun (f)),a marca,core_words ch07 cognate
+următor,"following, next",Word #681 (adjective),seguinte,core_words ch07 new
+pahar,"glass, cup",Word #682 (noun (m)),o copo,core_words ch07 new
+public,public,Word #683 (adjective),público,core_words ch07 cognate
+"a discuta, a se certa","to discuss, to argue",Word #684 (verb),discutir,core_words ch07 cognate
+"ajutor, salvare","help, aid",Word #685 (noun (m)),o socorro,core_words ch07 new
+majoritate,"majority, most",Word #686 (noun (f)),a maioria,core_words ch07 cognate
+spirit,spirit,Word #687 (noun (m)),o espírito,core_words ch07 cognate
+a curăța,to clean,Word #688 (verb),limpar,core_words ch07 new
+"comandă, telecomandă","command, remote control",Word #689 (noun (m)),o comando,core_words ch07 cognate
+unitate,"unit, unity",Word #690 (noun (f)),a unidade,core_words ch07 cognate
+"inocent, nevinovat",innocent,Word #691 (adjective),inocente,core_words ch07 cognate
+"nebun, trăsnit","crazy, mad",Word #692 (adjective),maluco,core_words ch07 new
+bunică,grandmother,Word #693 (noun (f)),a avó,core_words ch07 new
+dulce,sweet,Word #694 (adjective),doce,core_words ch07 cognate
+preț,price,Word #695 (noun (m)),o preço,core_words ch07 cognate
+"gaură, groapă",hole,Word #696 (noun (m)),o buraco,core_words ch07 new
+"a băga, a pune","to put in, to insert",Word #697 (verb),meter,core_words ch07 new
+"contrar, opus","contrary, opposite",Word #698 (adjective),contrário,core_words ch07 cognate
+a urca,"to go up, to climb",Word #699 (verb),subir,core_words ch07 new
+"investigație, cercetare","investigation, research",Word #700 (noun (f)),a investigação,core_words ch07 cognate
+"a scăpa, a evada",to escape,Word #701 (verb),escapar,core_words ch08 cognate
+a locui,"to live, to reside",Word #702 (verb),morar,core_words ch08 new
+a dispărea,to disappear,Word #703 (verb),desaparecer,core_words ch08 cognate
+nebunie,"madness, craziness",Word #704 (noun (f)),a loucura,core_words ch08 new
+dinte,tooth,Word #705 (noun (m)),o dente,core_words ch08 cognate
+"scop, intenție","purpose, intention",Word #706 (noun (m)),o propósito,core_words ch08 new
+"înregistrare, registru","record, register",Word #707 (noun (m)),o registo,core_words ch08 cognate
+membru,member,Word #708 (noun (m)),o membro,core_words ch08 cognate
+apărare,defense,Word #709 (noun (f)),a defesa,core_words ch08 new
+ocupat,"busy, occupied",Word #710 (adjective),ocupado,core_words ch08 cognate
+sănătate,health,Word #711 (noun (f)),a saúde,core_words ch08 cognate
+roșu,red,Word #712 (adjective),vermelho,core_words ch08 new
+"a recupera, a-și reveni","to recover, to retrieve",Word #713 (verb),recuperar,core_words ch08 cognate
+"clădire, edificiu",building,Word #714 (noun (m)),o edifício,core_words ch08 cognate
+"imens, uriaș","immense, huge",Word #715 (adjective),imenso,core_words ch08 cognate
+necesar,necessary,Word #716 (adjective),necessário,core_words ch08 cognate
+"navă, vapor",ship,Word #717 (noun (m)),o navio,core_words ch08 cognate
+lung,long,Word #718 (adjective),longo,core_words ch08 cognate
+bogat,"rich, wealthy",Word #719 (adjective),rico,core_words ch08 new
+"a ajunge, a fi de ajuns",to be enough,Word #720 (verb),bastar,core_words ch08 new
+ziar,newspaper,Word #721 (noun (m)),o jornal,core_words ch08 false_friend
+"deasupra, sus",above,Word #722 (adverb),acima,core_words ch08 new
+piele,skin,Word #723 (noun (f)),a pele,core_words ch08 cognate
+pește,fish,Word #724 (noun (m)),o peixe,core_words ch08 cognate
+pantof,shoe,Word #725 (noun (m)),o sapato,core_words ch08 new
+club,club,Word #726 (noun (m)),o clube,core_words ch08 cognate
+negru,black,Word #727 (adjective),preto,core_words ch08 new
+a răspunde,"to answer, to reply",Word #728 (verb),responder,core_words ch08 cognate
+a supraviețui,to survive,Word #729 (verb),sobreviver,core_words ch08 cognate
+bilet,ticket,Word #730 (noun (m)),o bilhete,core_words ch08 cognate
+acces,access,Word #731 (noun (m)),o acesso,core_words ch08 cognate
+culoare,color,Word #732 (noun (f)),a cor,core_words ch08 new
+partener,partner,Word #733 (noun (m)),o parceiro,core_words ch08 new
+"stație, gară, anotimp","station, season",Word #734 (noun (f)),a estação,core_words ch08 cognate
+"opinie, părere",opinion,Word #735 (noun (f)),a opinião,core_words ch08 cognate
+lider,leader,Word #736 (noun (m)),o líder,core_words ch08 cognate
+dor,"longing, missing someone",Word #737 (noun (f)),a saudade,core_words ch08 new
+"a se nimeri, a se întâmpla","to happen by chance, to suit",Word #738 (verb),calhar,core_words ch08 new
+bătălie,battle,Word #739 (noun (f)),a batalha,core_words ch08 cognate
+a distruge,to destroy,Word #740 (verb),destruir,core_words ch08 cognate
+"notă, bancnotă","note, grade, banknote",Word #741 (noun (f)),a nota,core_words ch08 cognate
+laborator,laboratory,Word #742 (noun (m)),o laboratório,core_words ch08 cognate
+"până la urmă, de fapt","after all, in the end",Word #743 (adverb),afinal,core_words ch08 new
+realitate,reality,Word #744 (noun (f)),a realidade,core_words ch08 cognate
+"a răni, a supăra","to hurt, to offend",Word #745 (verb),magoar,core_words ch08 new
+"videoclip, video",video,Word #746 (noun (m)),o vídeo,core_words ch08 cognate
+militar,military,Word #747 (adjective),militar,core_words ch08 cognate
+"domn, cavaler",gentleman,Word #748 (noun (m)),o cavalheiro,core_words ch08 cognate
+"drept, corect, strâmt","fair, just, tight",Word #749 (adjective),justo,core_words ch08 cognate
+vin,wine,Word #750 (noun (m)),o vinho,core_words ch08 cognate
+întârziat,"late, delayed",Word #751 (adjective),atrasado,core_words ch08 new
+"dubă, furgonetă","van, pickup truck",Word #752 (noun (f)),a carrinha,core_words ch08 new
+"a striga, a țipa","to shout, to scream",Word #753 (verb),gritar,core_words ch08 new
+"a avea grijă, a îngriji","to take care, to look after",Word #754 (verb),cuidar,core_words ch08 new
+"altfel, dacă nu","otherwise, if not",Word #755 (conjunction),senão,core_words ch08 new
+"pisică, motan",cat,Word #756 (noun (m)),o gato,core_words ch08 new
+munte,mountain,Word #757 (noun (f)),a montanha,core_words ch08 cognate
+radio,radio,Word #758 (noun (m)),o rádio,core_words ch08 cognate
+exemplu,example,Word #759 (noun (m)),o exemplo,core_words ch08 cognate
+amenințare,threat,Word #760 (noun (f)),a ameaça,core_words ch08 cognate
+"televizor, televiziune",television,Word #761 (noun (f)),a televisão,core_words ch08 cognate
+"dur, tare","hard, tough",Word #762 (adjective),duro,core_words ch08 cognate
+sentiment,"feeling, sentiment",Word #763 (noun (m)),o sentimento,core_words ch08 cognate
+valoare,value,Word #764 (noun (m)),o valor,core_words ch08 cognate
+"a livra, a preda","to deliver, to hand over",Word #765 (verb),entregar,core_words ch08 new
+"a eșua, a da greș","to fail, to miss",Word #766 (verb),falhar,core_words ch08 new
+bunic,grandfather,Word #767 (noun (m)),o avô,core_words ch08 new
+a urî,to hate,Word #768 (verb),odiar,core_words ch08 new
+artă,art,Word #769 (noun (f)),a arte,core_words ch08 cognate
+departament,department,Word #770 (noun (m)),o departamento,core_words ch08 cognate
+"total, complet","totally, completely",Word #771 (adverb),totalmente,core_words ch08 cognate
+floare,flower,Word #772 (noun (f)),a flor,core_words ch08 cognate
+bucătărie,kitchen,Word #773 (noun (f)),a cozinha,core_words ch08 new
+boală,"illness, disease",Word #774 (noun (f)),a doença,core_words ch08 new
+minunat,"wonderful, marvelous",Word #775 (adjective),maravilhoso,core_words ch08 new
+mișcare,"movement, motion",Word #776 (noun (m)),o movimento,core_words ch08 new
+"cursă, alergare","race, run",Word #777 (noun (f)),a corrida,core_words ch08 new
+"a acorda, a fi util","to pay attention, to render, to be useful",Word #778 (verb),prestar,core_words ch08 cognate
+opțiune,option,Word #779 (noun (f)),a opção,core_words ch08 cognate
+a presupune,"to suppose, to assume",Word #780 (verb),supor,core_words ch08 cognate
+a cânta,to sing,Word #781 (verb),cantar,core_words ch08 cognate
+urgență,emergency,Word #782 (noun (f)),a emergência,core_words ch08 new
+"fel, îndemânare","way, knack, manner",Word #783 (noun (m)),o jeito,core_words ch08 new
+impresie,impression,Word #784 (noun (f)),a impressão,core_words ch08 cognate
+cuțit,knife,Word #785 (noun (f)),a faca,core_words ch08 new
+albastru,blue,Word #786 (adjective),azul,core_words ch08 new
+schimb,"exchange, swap",Word #787 (noun (f)),a troca,core_words ch08 new
+"schimbare, mutare","change, move",Word #788 (noun (f)),a mudança,core_words ch08 new
+prânz,lunch,Word #789 (noun (m)),o almoço,core_words ch08 new
+verde,green,Word #790 (adjective),verde,core_words ch08 cognate
+a obișnui,"to usually do, to be accustomed to",Word #791 (verb),costumar,core_words ch08 new
+erou,hero,Word #792 (noun (m)),o herói,core_words ch08 cognate
+restaurant,restaurant,Word #793 (noun (m)),o restaurante,core_words ch08 cognate
+"sursă, fântână","source, fountain",Word #794 (noun (f)),a fonte,core_words ch08 cognate
+început,"beginning, start",Word #795 (noun (m)),o início,core_words ch08 new
+gunoi,"trash, garbage",Word #796 (noun (m)),o lixo,core_words ch08 new
+corect,"correct, right",Word #797 (adjective),correto,core_words ch08 cognate
+căsătorit,married,Word #798 (adjective),casado,core_words ch08 new
+"liniște, tăcere",silence,Word #799 (noun (m)),o silêncio,core_words ch08 cognate
+curat,clean,Word #800 (adjective),limpo,core_words ch08 new
+cu excepția,except,Word #801 (preposition),exceto,core_words ch09 cognate
+director,director,Word #802 (noun (m)),o diretor,core_words ch09 cognate
+nouă,nine,Word #803 (numeral),nove,core_words ch09 cognate
+încet,slowly,Word #804 (adverb),devagar,core_words ch09 new
+strălucitor,"brilliant, bright",Word #805 (adjective),brilhante,core_words ch09 cognate
+zbor,flight,Word #806 (noun (m)),o voo,core_words ch09 new
+întreg,"whole, entire",Word #807 (adjective),inteiro,core_words ch09 cognate
+"obiectiv, scop","objective, goal",Word #808 (noun (m)),o objetivo,core_words ch09 cognate
+încredere,"trust, confidence",Word #809 (noun (f)),a confiança,core_words ch09 cognate
+a crește,to grow,Word #810 (verb),crescer,core_words ch09 cognate
+"simpatic, amabil","nice, friendly",Word #811 (adjective),simpático,core_words ch09 cognate
+"justiție, dreptate",justice,Word #812 (noun (f)),a justiça,core_words ch09 cognate
+a renunța,to give up,Word #813 (verb),desistir,core_words ch09 new
+presiune,pressure,Word #814 (noun (f)),a pressão,core_words ch09 cognate
+a evita,to avoid,Word #815 (verb),evitar,core_words ch09 cognate
+"a rezulta, a funcționa","to result, to work out",Word #816 (verb),resultar,core_words ch09 cognate
+"a preda, a învăța pe cineva",to teach,Word #817 (verb),ensinar,core_words ch09 new
+"luptă, combatere","combat, fight",Word #818 (noun (m)),o combate,core_words ch09 cognate
+nebun,"crazy, mad",Word #819 (adjective),doido,core_words ch09 new
+gheață,ice,Word #820 (noun (m)),o gelo,core_words ch09 cognate
+limbă,"tongue, language",Word #821 (noun (f)),a língua,core_words ch09 cognate
+"serie, serial",series,Word #822 (noun (f)),a série,core_words ch09 cognate
+miros,"smell, scent",Word #823 (noun (m)),o cheiro,core_words ch09 new
+a trage,to pull,Word #824 (verb),puxar,core_words ch09 false_friend
+"proces, dosar","process, trial",Word #825 (noun (m)),o processo,core_words ch09 cognate
+a conduce,"to drive, to lead",Word #826 (verb),conduzir,core_words ch09 cognate
+interes,interest,Word #827 (noun (m)),o interesse,core_words ch09 cognate
+sprijin,support,Word #828 (noun (m)),o apoio,core_words ch09 new
+ceai,tea,Word #829 (noun (m)),o chá,core_words ch09 cognate
+parc,park,Word #830 (noun (m)),o parque,core_words ch09 cognate
+spectacol,"show, spectacle",Word #831 (noun (m)),o espetáculo,core_words ch09 cognate
+magie,magic,Word #832 (noun (f)),a magia,core_words ch09 cognate
+așezat,"seated, sitting",Word #833 (adjective),sentado,core_words ch09 new
+"viziune, vedere","vision, sight",Word #834 (noun (f)),a visão,core_words ch09 cognate
+a sări,to jump,Word #835 (verb),saltar,core_words ch09 cognate
+cântec,song,Word #836 (noun (f)),a canção,core_words ch09 cognate
+universitate,university,Word #837 (noun (f)),a universidade,core_words ch09 cognate
+autobuz,bus,Word #838 (noun (m)),o autocarro,core_words ch09 cognate
+proiect,project,Word #839 (noun (m)),o projeto,core_words ch09 cognate
+"a telefona, a suna","to phone, to call",Word #840 (verb),telefonar,core_words ch09 cognate
+curaj,courage,Word #841 (noun (f)),a coragem,core_words ch09 cognate
+porc,pig,Word #842 (noun (m)),o porco,core_words ch09 cognate
+os,bone,Word #843 (noun (m)),o osso,core_words ch09 cognate
+a ridica,"to lift, to get up",Word #844 (verb),levantar,core_words ch09 new
+englez,English,Word #845 (adjective),inglês,core_words ch09 cognate
+"geacă, haină","jacket, coat",Word #846 (noun (m)),o casaco,core_words ch09 new
+scaun,chair,Word #847 (noun (f)),a cadeira,core_words ch09 new
+mătușă,aunt,Word #848 (noun (f)),a tia,core_words ch09 new
+profesional,professional,Word #849 (adjective),profissional,core_words ch09 cognate
+"isteț, deștept","clever, smart",Word #850 (adjective),esperto,core_words ch09 false_friend
+rănit,"injured, wounded",Word #851 (adjective),ferido,core_words ch09 new
+bucată,piece,Word #852 (noun (m)),o pedaço,core_words ch09 new
+lună,moon,Word #853 (noun (f)),a lua,core_words ch09 cognate
+a studia,to study,Word #854 (verb),estudar,core_words ch09 cognate
+"a observa, a repara","to notice, to repair",Word #855 (verb),reparar,core_words ch09 false_friend
+"invitat, oaspete",guest,Word #856 (noun (m)),o convidado,core_words ch09 cognate
+comun,common,Word #857 (adjective),comum,core_words ch09 cognate
+pădure,forest,Word #858 (noun (f)),a floresta,core_words ch09 cognate
+"grozav, tare","cool, great",Word #859 (adjective),porreiro,core_words ch09 new
+"pod, punte",bridge,Word #860 (noun (f)),a ponte,core_words ch09 cognate
+efect,effect,Word #861 (noun (m)),o efeito,core_words ch09 cognate
+dans,dance,Word #862 (noun (f)),a dança,core_words ch09 cognate
+"din păcate, din nefericire",unfortunately,Word #863 (adverb),infelizmente,core_words ch09 cognate
+a controla,to control,Word #864 (verb),controlar,core_words ch09 cognate
+credință,faith,Word #865 (noun (f)),a fé,core_words ch09 new
+gât,neck,Word #866 (noun (m)),o pescoço,core_words ch09 new
+unit,united,Word #867 (adjective),unido,core_words ch09 cognate
+a zbura,to fly,Word #868 (verb),voar,core_words ch09 new
+sfânt,"holy, saintly",Word #869 (adjective),santo,core_words ch09 cognate
+ou,egg,Word #870 (noun (m)),o ovo,core_words ch09 cognate
+"a lua peste picior, a se bucura","to mock, to enjoy",Word #871 (verb),gozar,core_words ch09 new
+camion,"truck, lorry",Word #872 (noun (m)),o camião,core_words ch09 cognate
+"proprietar, stăpân",owner,Word #873 (noun (m)),o dono,core_words ch09 new
+condiție,condition,Word #874 (noun (f)),a condição,core_words ch09 cognate
+cât de,how,Word #875 (adverb),quão,core_words ch09 new
+partid,political party,Word #876 (noun (m)),o partido,core_words ch09 cognate
+ceas,"watch, clock",Word #877 (noun (m)),o relógio,core_words ch09 new
+"rus, rusesc",Russian,Word #878 (adjective),russo,core_words ch09 cognate
+a prezenta,"to present, to introduce",Word #879 (verb),apresentar,core_words ch09 cognate
+iertare,"forgiveness, pardon",Word #880 (noun (m)),o perdão,core_words ch09 cognate
+nas,nose,Word #881 (noun (m)),o nariz,core_words ch09 new
+maxim,maximum,Word #882 (adjective),máximo,core_words ch09 cognate
+"birou, cabinet","office, cabinet",Word #883 (noun (m)),o gabinete,core_words ch09 cognate
+"gașcă, lume","guys, folks",Word #884 (noun (f)),a malta,core_words ch09 new
+central,central,Word #885 (adjective),central,core_words ch09 cognate
+rușine,"shame, embarrassment",Word #886 (noun (f)),a vergonha,core_words ch09 new
+secret,secret,Word #887 (adjective),secreto,core_words ch09 cognate
+distanță,distance,Word #888 (noun (f)),a distância,core_words ch09 cognate
+"a avertiza, a anunța","to warn, to let know",Word #889 (verb),avisar,core_words ch09 cognate
+"a întoarce, a coti",to turn,Word #890 (verb),virar,core_words ch09 new
+prințesă,princess,Word #891 (noun (f)),a princesa,core_words ch09 cognate
+a coborî,"to go down, to descend",Word #892 (verb),descer,core_words ch09 cognate
+mărime,size,Word #893 (noun (m)),o tamanho,core_words ch09 new
+hoț,thief,Word #894 (noun (m)),o ladrão,core_words ch09 new
+succes,success,Word #895 (noun (m)),o sucesso,core_words ch09 cognate
+viteză,"speed, velocity",Word #896 (noun (f)),a velocidade,core_words ch09 cognate
+căutare,search,Word #897 (noun (f)),a busca,core_words ch09 new
+"criminal, infracțional",criminal,Word #898 (adjective),criminoso,core_words ch09 cognate
+"liniștit, nemișcat","quiet, still",Word #899 (adjective),quieto,core_words ch09 cognate
+examen,exam,Word #900 (noun (m)),o exame,core_words ch09 cognate
+"aspect, înfățișare","aspect, appearance",Word #901 (noun (m)),o aspeto,core_words ch10 cognate
+inel,ring,Word #902 (noun (m)),o anel,core_words ch10 cognate
+sărut,kiss,Word #903 (noun (m)),o beijo,core_words ch10 new
+"datorat, cuvenit","due, proper",Word #904 (adjective),devido,core_words ch10 cognate
+exact,exact,Word #905 (adjective),exato,core_words ch10 cognate
+zgomot,noise,Word #906 (noun (m)),o barulho,core_words ch10 new
+"rețea, plasă","network, net",Word #907 (noun (f)),a rede,core_words ch10 cognate
+mie,thousand,Word #908 (noun (m)),o milhar,core_words ch10 cognate
+înger,angel,Word #909 (noun (m)),o anjo,core_words ch10 cognate
+"scump, drag","expensive, dear",Word #910 (adjective),caro,core_words ch10 new
+vinovat,guilty,Word #911 (adjective),culpado,core_words ch10 cognate
+"a păstra, a pune deoparte","to keep, to store",Word #912 (verb),guardar,core_words ch10 cognate
+sunet,sound,Word #913 (noun (m)),o som,core_words ch10 cognate
+a se preface,to pretend,Word #914 (verb),fingir,core_words ch10 new
+vrăjitoare,witch,Word #915 (noun (f)),a bruxa,core_words ch10 new
+"familiar, familial","familiar, family",Word #916 (adjective),familiar,core_words ch10 cognate
+natură,nature,Word #917 (noun (f)),a natureza,core_words ch10 cognate
+plajă,beach,Word #918 (noun (f)),a praia,core_words ch10 new
+"a servi, a fi de folos",to serve,Word #919 (verb),servir,core_words ch10 cognate
+tăietură,cut,Word #920 (noun (m)),o corte,core_words ch10 new
+a respira,to breathe,Word #921 (verb),respirar,core_words ch10 cognate
+limită,limit,Word #922 (noun (m)),o limite,core_words ch10 cognate
+hartă,map,Word #923 (noun (m)),o mapa,core_words ch10 cognate
+teorie,theory,Word #924 (noun (f)),a teoria,core_words ch10 cognate
+"carieră, cursă","career, route",Word #925 (noun (f)),a carreira,core_words ch10 cognate
+"a rezista, a suporta","to endure, to hold on",Word #926 (verb),aguentar,core_words ch10 new
+a călători,to travel,Word #927 (verb),viajar,core_words ch10 new
+prizonier,prisoner,Word #928 (noun (m)),o prisioneiro,core_words ch10 cognate
+turn,tower,Word #929 (noun (f)),a torre,core_words ch10 cognate
+obosit,tired,Word #930 (adjective),cansado,core_words ch10 new
+"proces, judecată","trial, judgment",Word #931 (noun (m)),o julgamento,core_words ch10 new
+a cauza,to cause,Word #932 (verb),causar,core_words ch10 cognate
+"tovarăș, partener","companion, partner",Word #933 (noun (m)),o companheiro,core_words ch10 cognate
+proprietate,property,Word #934 (noun (f)),a propriedade,core_words ch10 cognate
+"german, nemțesc",German,Word #935 (adjective),alemão,core_words ch10 new
+"trupă, bandă",band,Word #936 (noun (f)),a banda,core_words ch10 cognate
+protecție,protection,Word #937 (noun (f)),a proteção,core_words ch10 cognate
+cu siguranță,certainly,Word #938 (adverb),certamente,core_words ch10 cognate
+"a opri, a închide","to turn off, to hang up",Word #939 (verb),desligar,core_words ch10 new
+"de obicei, în mod normal","normally, usually",Word #940 (adverb),normalmente,core_words ch10 cognate
+"grav, serios","serious, grave",Word #941 (adjective),grave,core_words ch10 cognate
+pierdere,loss,Word #942 (noun (f)),a perda,core_words ch10 cognate
+facultate,"faculty, college",Word #943 (noun (f)),a faculdade,core_words ch10 cognate
+"stare, stat","state, condition",Word #944 (noun (m)),o estado,core_words ch10 cognate
+"teamă, îngrijorare","fear, concern",Word #945 (noun (m)),o receio,core_words ch10 new
+truc,trick,Word #946 (noun (m)),o truque,core_words ch10 cognate
+"prăjitură, tort",cake,Word #947 (noun (m)),o bolo,core_words ch10 new
+material,material,Word #948 (noun (m)),o material,core_words ch10 cognate
+"confuzie, dezordine","confusion, mess",Word #949 (noun (f)),a confusão,core_words ch10 cognate
+"mai ales, în special",especially,Word #950 (adverb),especialmente,core_words ch10 cognate
+"șoarece, șobolan","mouse, rat",Word #951 (noun (m)),o rato,core_words ch10 false_friend
+vânt,wind,Word #952 (noun (m)),o vento,core_words ch10 cognate
+a investiga,to investigate,Word #953 (verb),investigar,core_words ch10 cognate
+"față, chip",face,Word #954 (noun (m)),o rosto,core_words ch10 false_friend
+interior,"interior, inside",Word #955 (noun (m)),o interior,core_words ch10 cognate
+sticlă,bottle,Word #956 (noun (f)),a garrafa,core_words ch10 new
+slab,weak,Word #957 (adjective),fraco,core_words ch10 new
+național,national,Word #958 (adjective),nacional,core_words ch10 cognate
+vampir,vampire,Word #959 (noun (m)),o vampiro,core_words ch10 cognate
+"nervos, agitat",nervous,Word #960 (adjective),nervoso,core_words ch10 cognate
+demon,demon,Word #961 (noun (m)),o demónio,core_words ch10 cognate
+prinț,prince,Word #962 (noun (m)),o príncipe,core_words ch10 cognate
+responsabilitate,responsibility,Word #963 (noun (f)),a responsabilidade,core_words ch10 cognate
+ofertă,offer,Word #964 (noun (f)),a oferta,core_words ch10 cognate
+scară,"stairs, ladder",Word #965 (noun (f)),a escada,core_words ch10 cognate
+"plecare, partidă","departure, match",Word #966 (noun (f)),a partida,core_words ch10 cognate
+politică,"politics, policy",Word #967 (noun (f)),a política,core_words ch10 cognate
+acuzație,accusation,Word #968 (noun (f)),a acusação,core_words ch10 cognate
+a construi,to build,Word #969 (verb),construir,core_words ch10 cognate
+interesat,interested,Word #970 (adjective),interessado,core_words ch10 cognate
+"gând, gândire",thought,Word #971 (noun (m)),o pensamento,core_words ch10 new
+"a mișca, a atinge","to move, to touch",Word #972 (verb),mexer,core_words ch10 new
+creatură,creature,Word #973 (noun (f)),a criatura,core_words ch10 cognate
+greutate,weight,Word #974 (noun (m)),o peso,core_words ch10 new
+sexual,sexual,Word #975 (adjective),sexual,core_words ch10 cognate
+pilot,pilot,Word #976 (noun (m)),o piloto,core_words ch10 cognate
+întunecat,dark,Word #977 (adjective),escuro,core_words ch10 cognate
+imagine,image,Word #978 (noun (f)),a imagem,core_words ch10 cognate
+piept,"chest, breast",Word #979 (noun (m)),o peito,core_words ch10 cognate
+plăcut,pleasant,Word #980 (adjective),agradável,core_words ch10 cognate
+rană,"wound, injury",Word #981 (noun (f)),a ferida,core_words ch10 false_friend
+pălărie,hat,Word #982 (noun (m)),o chapéu,core_words ch10 new
+legal,"legal, lawful",Word #983 (adjective),legal,core_words ch10 cognate
+federal,federal,Word #984 (adjective),federal,core_words ch10 cognate
+a semna,to sign,Word #985 (verb),assinar,core_words ch10 cognate
+regat,kingdom,Word #986 (noun (m)),o reino,core_words ch10 cognate
+terorist,terrorist,Word #987 (noun (m)),o terrorista,core_words ch10 cognate
+dată,date,Word #988 (noun (f)),a data,core_words ch10 cognate
+"a aduna, a uni","to gather, to join",Word #989 (verb),juntar,core_words ch10 new
+a suferi,to suffer,Word #990 (verb),sofrer,core_words ch10 cognate
+autoritate,authority,Word #991 (noun (f)),a autoridade,core_words ch10 cognate
+ridicol,ridiculous,Word #992 (adjective),ridículo,core_words ch10 cognate
+judecător,judge,Word #993 (noun (m)),o juiz,core_words ch10 cognate
+"evadare, fugă","escape, flight",Word #994 (noun (f)),a fuga,core_words ch10 cognate
+a acționa,to act,Word #995 (verb),agir,core_words ch10 cognate
+"coridor, alergător","hallway, runner",Word #996 (noun (m)),o corredor,core_words ch10 cognate
+total,total,Word #997 (adjective),total,core_words ch10 cognate
+antrenament,training,Word #998 (noun (m)),o treino,core_words ch10 cognate
+intenție,intention,Word #999 (noun (f)),a intenção,core_words ch10 cognate
+stil,style,Word #1000 (noun (m)),o estilo,core_words ch10 cognate
+natural,natural,Word #1001 (adjective),natural,core_words ch11 cognate
+fișier,file,Word #1002 (noun (m)),o ficheiro,core_words ch11 cognate
+fals,"false, fake",Word #1003 (adjective),falso,core_words ch11 cognate
+"închisoare, lanț","prison, chain",Word #1004 (noun (f)),a cadeia,core_words ch11 new
+a avansa,"to advance, to move forward",Word #1005 (verb),avançar,core_words ch11 cognate
+maimuță,monkey,Word #1006 (noun (m)),o macaco,core_words ch11 new
+a înfrunta,"to face, to confront",Word #1007 (verb),enfrentar,core_words ch11 cognate
+pariu,bet,Word #1008 (noun (f)),a aposta,core_words ch11 new
+frumusețe,beauty,Word #1009 (noun (f)),a beleza,core_words ch11 new
+a împiedica,"to prevent, to stop",Word #1010 (verb),impedir,core_words ch11 cognate
+a se odihni,to rest,Word #1011 (verb),descansar,core_words ch11 new
+motor,"engine, motor",Word #1012 (noun (m)),o motor,core_words ch11 cognate
+"fermă, moșie","farm, estate",Word #1013 (noun (f)),a quinta,core_words ch11 new
+"evident, clar",obvious,Word #1014 (adjective),óbvio,core_words ch11 cognate
+"evreu, evreiesc",Jewish,Word #1015 (adjective),judeu,core_words ch11 cognate
+"a învinge, a câștiga","to win, to defeat",Word #1016 (verb),vencer,core_words ch11 cognate
+"a culca, a arunca","to lay down, to throw away",Word #1017 (verb),deitar,core_words ch11 new
+a visa,to dream,Word #1018 (verb),sonhar,core_words ch11 new
+aeroport,airport,Word #1019 (noun (m)),o aeroporto,core_words ch11 cognate
+a mulțumi,to thank,Word #1020 (verb),agradecer,core_words ch11 new
+"înșelat, greșit","mistaken, wrong",Word #1021 (adjective),enganado,core_words ch11 new
+pagină,page,Word #1022 (noun (f)),a página,core_words ch11 cognate
+văr,cousin,Word #1023 (noun (m)),o primo,core_words ch11 new
+secol,century,Word #1024 (noun (m)),o século,core_words ch11 cognate
+vânzare,sale,Word #1025 (noun (f)),a venda,core_words ch11 cognate
+piață,market,Word #1026 (noun (m)),o mercado,core_words ch11 cognate
+"a planifica, a plănui",to plan,Word #1027 (verb),planear,core_words ch11 cognate
+pasăre,bird,Word #1028 (noun (m)),o pássaro,core_words ch11 cognate
+"ureche, auz","ear, hearing",Word #1029 (noun (m)),o ouvido,core_words ch11 new
+"cunoștință, cunoaștere",knowledge,Word #1030 (noun (m)),o conhecimento,core_words ch11 cognate
+victorie,victory,Word #1031 (noun (f)),a vitória,core_words ch11 cognate
+"evident, în mod evident",obviously,Word #1032 (adverb),obviamente,core_words ch11 cognate
+a traversa,to cross,Word #1033 (verb),atravessar,core_words ch11 cognate
+vest,west,Word #1034 (noun (m)),o oeste,core_words ch11 cognate
+contract,contract,Word #1035 (noun (m)),o contrato,core_words ch11 cognate
+blestem,curse,Word #1036 (noun (f)),a maldição,core_words ch11 new
+soluție,solution,Word #1037 (noun (f)),a solução,core_words ch11 cognate
+a fuma,to smoke,Word #1038 (verb),fumar,core_words ch11 cognate
+"patron, șef",boss,Word #1039 (noun (m)),o patrão,core_words ch11 cognate
+"repede, rapid","quickly, rapidly",Word #1040 (adverb),rapidamente,core_words ch11 cognate
+"necesitate, nevoie","need, necessity",Word #1041 (noun (f)),a necessidade,core_words ch11 cognate
+umbră,"shadow, shade",Word #1042 (noun (f)),a sombra,core_words ch11 cognate
+implicat,involved,Word #1043 (adjective),envolvido,core_words ch11 new
+original,original,Word #1044 (adjective),original,core_words ch11 cognate
+douăzeci,twenty,Word #1045 (numeral),vinte,core_words ch11 new
+"pic, bucățică",little bit,Word #1046 (noun (m)),o bocadinho,core_words ch11 new
+"cercetare, căutare","research, search",Word #1047 (noun (f)),a pesquisa,core_words ch11 new
+maior,major,Word #1048 (noun (m)),o major,core_words ch11 cognate
+gen,"gender, genre",Word #1049 (noun (m)),o género,core_words ch11 cognate
+știință,science,Word #1050 (noun (f)),a ciência,core_words ch11 cognate
+vecin,neighbor,Word #1051 (noun (m)),o vizinho,core_words ch11 cognate
+furtună,storm,Word #1052 (noun (f)),a tempestade,core_words ch11 new
+"clipă, instantaneu","instant, moment",Word #1053 (noun (m)),o instante,core_words ch11 cognate
+a se naște,to be born,Word #1054 (verb),nascer,core_words ch11 cognate
+undeva,somewhere,Word #1055 (adverb),algures,core_words ch11 new
+"mireasă, logodnică","bride, fiancée",Word #1056 (noun (f)),a noiva,core_words ch11 new
+"asasinat, crimă","murder, assassination",Word #1057 (noun (m)),o assassinato,core_words ch11 cognate
+puternic,powerful,Word #1058 (adjective),poderoso,core_words ch11 new
+"a schimba, a da la schimb","to exchange, to swap",Word #1059 (verb),trocar,core_words ch11 new
+"asaltul, jaful","assault, robbery",Word #1060 (noun (m)),o assalto,core_words ch11 cognate
+clasa,class,Word #1061 (noun (f)),a classe,core_words ch11 cognate
+"a înșela, a păcăli","to deceive, to trick",Word #1062 (verb),enganar,core_words ch11 new
+a fi de acord,to agree,Word #1063 (verb),concordar,core_words ch11 cognate
+"viu, în viață","alive, living",Word #1064 (adjective),vivo,core_words ch11 cognate
+"coarda, frânghia","rope, cord",Word #1065 (noun (f)),a corda,core_words ch11 cognate
+documentul,document,Word #1066 (noun (m)),o documento,core_words ch11 cognate
+căldura,"heat, warmth",Word #1067 (noun (m)),o calor,core_words ch11 cognate
+răzbunarea,"revenge, vengeance",Word #1068 (noun (f)),a vingança,core_words ch11 new
+"balul, dansul","ball, dance",Word #1069 (noun (m)),o baile,core_words ch11 false_friend
+"principiul, începutul","principle, beginning",Word #1070 (noun (m)),o princípio,core_words ch11 cognate
+explozia,explosion,Word #1071 (noun (f)),a explosão,core_words ch11 cognate
+buzunarul,pocket,Word #1072 (noun (m)),o bolso,core_words ch11 new
+"mândria, orgoliul",pride,Word #1073 (noun (m)),o orgulho,core_words ch11 cognate
+cu voi,with you plural,Word #1074 (pronoun),convosco,core_words ch11 new
+"epoca, perioada","era, period, season",Word #1075 (noun (f)),a época,core_words ch11 cognate
+"adresa, domiciliul",address,Word #1076 (noun (f)),a morada,core_words ch11 new
+articolul,"article, item",Word #1077 (noun (m)),o artigo,core_words ch11 cognate
+digital,digital,Word #1078 (adjective),digital,core_words ch11 cognate
+a vizita,to visit,Word #1079 (verb),visitar,core_words ch11 cognate
+complicat,complicated,Word #1080 (adjective),complicado,core_words ch11 cognate
+"a aresta, a prinde","to arrest, to fasten",Word #1081 (verb),prender,core_words ch11 cognate
+asistentul,assistant,Word #1082 (noun (m)),o assistente,core_words ch11 cognate
+tehnologia,technology,Word #1083 (noun (f)),a tecnologia,core_words ch11 cognate
+premiul,"prize, award",Word #1084 (noun (m)),o prémio,core_words ch11 cognate
+superior,"superior, upper",Word #1085 (adjective),superior,core_words ch11 cognate
+seiful,"safe, vault",Word #1086 (noun (m)),o cofre,core_words ch11 new
+al treilea,third,Word #1087 (adjective),terceiro,core_words ch11 cognate
+senzația,"sensation, feeling",Word #1088 (noun (f)),a sensação,core_words ch11 cognate
+căminul,"home, hearth",Word #1089 (noun (m)),o lar,core_words ch11 new
+universul,universe,Word #1090 (noun (m)),o universo,core_words ch11 cognate
+personal,personally,Word #1091 (adverb),pessoalmente,core_words ch11 cognate
+"lovitura, escrocheria","blow, strike, scam",Word #1092 (noun (m)),o golpe,core_words ch11 new
+"supărat, furios",angry,Word #1093 (adjective),zangado,core_words ch11 new
+lupul,wolf,Word #1094 (noun (m)),o lobo,core_words ch11 cognate
+"beleaua, încurcătura","trouble, mess",Word #1095 (noun (m)),o sarilho,core_words ch11 new
+taxiul,taxi,Word #1096 (noun (m)),o táxi,core_words ch11 cognate
+absolut,absolutely,Word #1097 (adverb),absolutamente,core_words ch11 cognate
+capacitatea,"capacity, ability",Word #1098 (noun (f)),a capacidade,core_words ch11 cognate
+social,social,Word #1099 (adjective),social,core_words ch11 cognate
+"avertismentul, anunțul","warning, notice",Word #1100 (noun (m)),o aviso,core_words ch11 cognate
+coșmarul,nightmare,Word #1101 (noun (m)),o pesadelo,core_words ch12 new
+a risca,to risk,Word #1102 (verb),arriscar,core_words ch12 cognate
+a abandona,to abandon,Word #1103 (verb),abandonar,core_words ch12 cognate
+țigara,cigarette,Word #1104 (noun (m)),o cigarro,core_words ch12 cognate
+dispus,"willing, disposed",Word #1105 (adjective),disposto,core_words ch12 cognate
+echipamentul,equipment,Word #1106 (noun (m)),o equipamento,core_words ch12 cognate
+"mândru, orgolios",proud,Word #1107 (adjective),orgulhoso,core_words ch12 cognate
+a îmbunătăți,to improve,Word #1108 (verb),melhorar,core_words ch12 cognate
+"ocazia, autostopul","ride, lift",Word #1109 (noun (f)),a boleia,core_words ch12 new
+laptele,milk,Word #1110 (noun (m)),o leite,core_words ch12 cognate
+a dori,"to wish, to desire",Word #1111 (verb),desejar,core_words ch12 new
+posibilitatea,possibility,Word #1112 (noun (f)),a possibilidade,core_words ch12 cognate
+modelul,model,Word #1113 (noun (m)),o modelo,core_words ch12 cognate
+a strica,"to spoil, to ruin",Word #1114 (verb),estragar,core_words ch12 cognate
+creditul,credit,Word #1115 (noun (m)),o crédito,core_words ch12 cognate
+vânătoarea,"hunt, hunting",Word #1116 (noun (f)),a caça,core_words ch12 new
+satul,village,Word #1117 (noun (f)),a aldeia,core_words ch12 new
+civil,"civil, civilian",Word #1118 (adjective),civil,core_words ch12 cognate
+"a angaja, a contracta","to hire, to contract",Word #1119 (verb),contratar,core_words ch12 cognate
+poarta,gate,Word #1120 (noun (m)),o portão,core_words ch12 cognate
+cămașa,shirt,Word #1121 (noun (f)),a camisa,core_words ch12 cognate
+asistenta medicală,nurse,Word #1122 (noun (f)),a enfermeira,core_words ch12 new
+direct,directly,Word #1123 (adverb),diretamente,core_words ch12 cognate
+"biroul, secretara","desk, female secretary",Word #1124 (noun (f)),a secretária,core_words ch12 false_friend
+"frontiera, granița","border, frontier",Word #1125 (noun (f)),a fronteira,core_words ch12 cognate
+"drăguț, fain","cute, nice, cool",Word #1126 (adjective),giro,core_words ch12 new
+lacul,lake,Word #1127 (noun (m)),o lago,core_words ch12 cognate
+"pastele, aluatul","pasta, dough, mass",Word #1128 (noun (f)),a massa,core_words ch12 false_friend
+direct,"direct, straight",Word #1129 (adjective),direto,core_words ch12 cognate
+presa,"press, media",Word #1130 (noun (f)),a imprensa,core_words ch12 cognate
+fotbalul,"football, soccer",Word #1131 (noun (m)),o futebol,core_words ch12 cognate
+"tentativa, încercarea",attempt,Word #1132 (noun (f)),a tentativa,core_words ch12 cognate
+capcana,trap,Word #1133 (noun (f)),a armadilha,core_words ch12 new
+lecția,lesson,Word #1134 (noun (f)),a lição,core_words ch12 cognate
+detaliul,detail,Word #1135 (noun (m)),o detalhe,core_words ch12 cognate
+cavalerul,"knight, rider",Word #1136 (noun (m)),o cavaleiro,core_words ch12 cognate
+comunicarea,communication,Word #1137 (noun (f)),a comunicação,core_words ch12 cognate
+dragonul,dragon,Word #1138 (noun (m)),o dragão,core_words ch12 cognate
+"mai mic, minor","smaller, minor",Word #1139 (adjective),menor,core_words ch12 cognate
+geniul,genius,Word #1140 (noun (m)),o génio,core_words ch12 cognate
+gol,empty,Word #1141 (adjective),vazio,core_words ch12 new
+"valul, unda",wave,Word #1142 (noun (f)),a onda,core_words ch12 cognate
+cartierul,neighborhood,Word #1143 (noun (m)),o bairro,core_words ch12 new
+elicopterul,helicopter,Word #1144 (noun (m)),o helicóptero,core_words ch12 cognate
+cinematograful,cinema,Word #1145 (noun (m)),o cinema,core_words ch12 cognate
+"tabloul, tabla","painting, board, frame",Word #1146 (noun (m)),o quadro,core_words ch12 cognate
+îndrăgostit,in love,Word #1147 (adjective),apaixonado,core_words ch12 new
+sătul,"fed up, full",Word #1148 (adjective),farto,core_words ch12 new
+studiul,study,Word #1149 (noun (m)),o estudo,core_words ch12 cognate
+"blocul, clădirea",apartment building,Word #1150 (noun (m)),o prédio,core_words ch12 new
+promisiunea,promise,Word #1151 (noun (f)),a promessa,core_words ch12 cognate
+"a nimeri, a potrivi","to hit the mark, to get right",Word #1152 (verb),acertar,core_words ch12 new
+alerta,"alert, warning",Word #1153 (noun (m)),o alerta,core_words ch12 cognate
+a oferi,"to offer, to give",Word #1154 (verb),oferecer,core_words ch12 cognate
+"furia, turbarea","anger, rage",Word #1155 (noun (f)),a raiva,core_words ch12 new
+genunchiul,knee,Word #1156 (noun (m)),o joelho,core_words ch12 new
+"opera, lucrarea","work, construction",Word #1157 (noun (f)),a obra,core_words ch12 cognate
+a inventa,to invent,Word #1158 (verb),inventar,core_words ch12 cognate
+discursul,speech,Word #1159 (noun (m)),o discurso,core_words ch12 cognate
+"angajatul, ospătarul","employee, waiter",Word #1160 (noun (m)),o empregado,core_words ch12 new
+ciocolata,chocolate,Word #1161 (noun (m)),o chocolate,core_words ch12 cognate
+talentul,talent,Word #1162 (noun (m)),o talento,core_words ch12 cognate
+a comite,to commit,Word #1163 (verb),cometer,core_words ch12 cognate
+a confirma,to confirm,Word #1164 (verb),confirmar,core_words ch12 cognate
+interviul,interview,Word #1165 (noun (f)),a entrevista,core_words ch12 cognate
+jucătorul,player,Word #1166 (noun (m)),o jogador,core_words ch12 cognate
+cuplul,couple,Word #1167 (noun (m)),o casal,core_words ch12 new
+măsura,"measure, measurement",Word #1168 (noun (f)),a medida,core_words ch12 cognate
+"votul, jurământul","vote, vow",Word #1169 (noun (m)),o voto,core_words ch12 cognate
+"gigantul, uriașul",giant,Word #1170 (noun (m)),o gigante,core_words ch12 cognate
+beat,drunk,Word #1171 (adjective),bêbado,core_words ch12 new
+ilegal,illegal,Word #1172 (adjective),ilegal,core_words ch12 cognate
+"chirurgia, operația",surgery,Word #1173 (noun (f)),a cirurgia,core_words ch12 cognate
+suta,hundred,Word #1174 (noun (f)),a centena,core_words ch12 cognate
+autorizația,authorization,Word #1175 (noun (f)),a autorização,core_words ch12 cognate
+tratamentul,treatment,Word #1176 (noun (m)),o tratamento,core_words ch12 cognate
+copia,copy,Word #1177 (noun (f)),a cópia,core_words ch12 cognate
+cecul,check,Word #1178 (noun (m)),o cheque,core_words ch12 cognate
+gazul,gas,Word #1179 (noun (m)),o gás,core_words ch12 cognate
+roșia,tomato,Word #1180 (noun (m)),o tomate,core_words ch12 new
+prezența,presence,Word #1181 (noun (f)),a presença,core_words ch12 cognate
+"în față, înainte","in front, ahead",Word #1182 (adverb),diante,core_words ch12 new
+"a încărca, a apăsa","to carry, to load, to press",Word #1183 (verb),carregar,core_words ch12 cognate
+a considera,to consider,Word #1184 (verb),considerar,core_words ch12 cognate
+"gluma, joaca","joke, play",Word #1185 (noun (f)),a brincadeira,core_words ch12 new
+virusul,virus,Word #1186 (noun (m)),o vírus,core_words ch12 cognate
+înarmat,armed,Word #1187 (adjective),armado,core_words ch12 cognate
+util,useful,Word #1188 (adjective),útil,core_words ch12 cognate
+gras,fat,Word #1189 (adjective),gordo,core_words ch12 new
+încărcătura,"load, cargo",Word #1190 (noun (f)),a carga,core_words ch12 cognate
+masca,mask,Word #1191 (noun (f)),a máscara,core_words ch12 cognate
+"a retrage, a scoate","to withdraw, to remove",Word #1192 (verb),retirar,core_words ch12 cognate
+"rezerva, rezervarea","reserve, reservation",Word #1193 (noun (f)),a reserva,core_words ch12 cognate
+ursul,bear,Word #1194 (noun (m)),o urso,core_words ch12 cognate
+"a împărtăși, a distribui",to share,Word #1195 (verb),partilhar,core_words ch12 cognate
+"onest, cinstit",honest,Word #1196 (adjective),honesto,core_words ch12 cognate
+faimos,famous,Word #1197 (adjective),famoso,core_words ch12 cognate
+înghețata,ice cream,Word #1198 (noun (m)),o gelado,core_words ch12 new
+"lanțul, curentul","chain, current",Word #1199 (noun (f)),a corrente,core_words ch12 cognate
+"defecțiunea, greșeala","flaw, failure, fault",Word #1200 (noun (f)),a falha,core_words ch12 new
+aparent,apparently,Word #1201 (adverb),aparentemente,core_words ch13 cognate
+a exploda,to explode,Word #1202 (verb),explodir,core_words ch13 cognate
+a elibera,"to free, to release",Word #1203 (verb),libertar,core_words ch13 cognate
+trandafirul,rose,Word #1204 (noun (f)),a rosa,core_words ch13 cognate
+iarba,"grass, herb",Word #1205 (noun (f)),a erva,core_words ch13 cognate
+cadavrul,corpse,Word #1206 (noun (m)),o cadáver,core_words ch13 cognate
+iată,"behold, here is",Word #1207 (adverb),eis,core_words ch13 new
+mincinos,"lying, liar",Word #1208 (adjective),mentiroso,core_words ch13 cognate
+"a crește, a mări",to increase,Word #1209 (verb),aumentar,core_words ch13 new
+zăpada,snow,Word #1210 (noun (f)),a neve,core_words ch13 new
+națiunea,nation,Word #1211 (noun (f)),a nação,core_words ch13 cognate
+revista,magazine,Word #1212 (noun (f)),a revista,core_words ch13 cognate
+"prost, caraghios","silly, foolish",Word #1213 (adjective),parvo,core_words ch13 new
+"a îndeplini, a respecta","to fulfill, to comply",Word #1214 (verb),cumprir,core_words ch13 new
+livrarea,delivery,Word #1215 (noun (f)),a entrega,core_words ch13 new
+anterior,previously,Word #1216 (adverb),anteriormente,core_words ch13 cognate
+"mostra, proba",sample,Word #1217 (noun (f)),a amostra,core_words ch13 cognate
+discul,"disc, record",Word #1218 (noun (m)),o disco,core_words ch13 cognate
+a obține,to obtain,Word #1219 (verb),obter,core_words ch13 cognate
+complet,complete,Word #1220 (adjective),completo,core_words ch13 cognate
+"modelul, standardul","pattern, standard",Word #1221 (noun (m)),o padrão,core_words ch13 new
+graba,"hurry, rush",Word #1222 (noun (f)),a pressa,core_words ch13 new
+agenția,agency,Word #1223 (noun (f)),a agência,core_words ch13 cognate
+cancerul,cancer,Word #1224 (noun (m)),o cancro,core_words ch13 cognate
+a invita,to invite,Word #1225 (verb),convidar,core_words ch13 cognate
+castelul,castle,Word #1226 (noun (m)),o castelo,core_words ch13 cognate
+canalul,"channel, canal",Word #1227 (noun (m)),o canal,core_words ch13 cognate
+datoria,debt,Word #1228 (noun (f)),a dívida,core_words ch13 new
+miracolul,miracle,Word #1229 (noun (m)),o milagre,core_words ch13 cognate
+"geanta, bursa","bag, purse, scholarship",Word #1230 (noun (f)),a bolsa,core_words ch13 false_friend
+mina,mine,Word #1231 (noun (f)),a mina,core_words ch13 cognate
+celula,prison cell,Word #1232 (noun (f)),a cela,core_words ch13 cognate
+campionul,champion,Word #1233 (noun (m)),o campeão,core_words ch13 cognate
+vehiculul,vehicle,Word #1234 (noun (m)),o veículo,core_words ch13 cognate
+perfect,perfectly,Word #1235 (adverb),perfeitamente,core_words ch13 cognate
+antrenorul,"coach, trainer",Word #1236 (noun (m)),o treinador,core_words ch13 cognate
+terenul,"land, terrain",Word #1237 (noun (m)),o terreno,core_words ch13 cognate
+niciodată,never,Word #1238 (adverb),jamais,core_words ch13 new
+a include,to include,Word #1239 (verb),incluir,core_words ch13 cognate
+senatorul,senator,Word #1240 (noun (m)),o senador,core_words ch13 cognate
+ploaia,rain,Word #1241 (noun (f)),a chuva,core_words ch13 new
+sâmbăta,Saturday,Word #1242 (noun (m)),o sábado,core_words ch13 cognate
+"localizarea, locația",location,Word #1243 (noun (f)),a localização,core_words ch13 cognate
+înmormântarea,funeral,Word #1244 (noun (m)),o funeral,core_words ch13 cognate
+produsul,product,Word #1245 (noun (m)),o produto,core_words ch13 cognate
+secția de poliție,police station,Word #1246 (noun (f)),a esquadra,core_words ch13 false_friend
+războinicul,warrior,Word #1247 (noun (m)),o guerreiro,core_words ch13 new
+sclavul,slave,Word #1248 (noun (m)),o escravo,core_words ch13 cognate
+duminica,Sunday,Word #1249 (noun (m)),o domingo,core_words ch13 cognate
+acoperișul,roof,Word #1250 (noun (m)),o telhado,core_words ch13 new
+"a încerca, a experimenta","to try, to experience",Word #1251 (verb),experimentar,core_words ch13 cognate
+moneda,"coin, currency",Word #1252 (noun (f)),a moeda,core_words ch13 cognate
+grădina,garden,Word #1253 (noun (m)),o jardim,core_words ch13 new
+"butonul, nasturele",button,Word #1254 (noun (m)),o botão,core_words ch13 cognate
+zeroul,zero,Word #1255 (noun (m)),o zero,core_words ch13 cognate
+"furtul, jaful","theft, robbery",Word #1256 (noun (m)),o roubo,core_words ch13 new
+privat,private,Word #1257 (adjective),privado,core_words ch13 cognate
+calm,calm,Word #1258 (adjective),calmo,core_words ch13 cognate
+"ciudat, bizar","weird, strange",Word #1259 (adjective),esquisito,core_words ch13 false_friend
+tunelul,tunnel,Word #1260 (noun (m)),o túnel,core_words ch13 cognate
+artistul,artist,Word #1261 (noun (m)),o artista,core_words ch13 cognate
+adultul,adult,Word #1262 (noun (m)),o adulto,core_words ch13 cognate
+"elevul, studentul","student, pupil",Word #1263 (noun (m)),o aluno,core_words ch13 new
+"colțul, cântecul","corner, singing",Word #1264 (noun (m)),o canto,core_words ch13 new
+"dauna, paguba","damage, harm",Word #1265 (noun (m)),o dano,core_words ch13 cognate
+păcatul,sin,Word #1266 (noun (m)),o pecado,core_words ch13 cognate
+"actul, fapta","act, deed",Word #1267 (noun (m)),o ato,core_words ch13 cognate
+incendiul,"fire, blaze",Word #1268 (noun (m)),o incêndio,core_words ch13 cognate
+a spăla,to wash,Word #1269 (verb),lavar,core_words ch13 new
+înspăimântător,"scary, frightening",Word #1270 (adjective),assustador,core_words ch13 new
+"plimbarea, trotuarul","walk, sidewalk",Word #1271 (noun (m)),o passeio,core_words ch13 new
+"farfuria, felul de mâncare","plate, dish",Word #1272 (noun (m)),o prato,core_words ch13 new
+amantul,lover,Word #1273 (noun (m)),o amante,core_words ch13 cognate
+sarcina,"task, chore",Word #1274 (noun (f)),a tarefa,core_words ch13 new
+în ultima vreme,"lately, recently",Word #1275 (adverb),ultimamente,core_words ch13 cognate
+societatea,society,Word #1276 (noun (f)),a sociedade,core_words ch13 cognate
+comportamentul,behavior,Word #1277 (noun (m)),o comportamento,core_words ch13 cognate
+nuclear,nuclear,Word #1278 (adjective),nuclear,core_words ch13 cognate
+evenimentul,event,Word #1279 (noun (m)),o evento,core_words ch13 cognate
+"coada, rândul","line, queue, row",Word #1280 (noun (f)),a fila,core_words ch13 new
+"a marca, a programa","to mark, to score, to schedule",Word #1281 (verb),marcar,core_words ch13 cognate
+alternativa,alternative,Word #1282 (noun (f)),a alternativa,core_words ch13 cognate
+fabrica,factory,Word #1283 (noun (f)),a fábrica,core_words ch13 cognate
+"divizia, împărțirea",division,Word #1284 (noun (f)),a divisão,core_words ch13 cognate
+omul de știință,scientist,Word #1285 (noun (m)),o cientista,core_words ch13 new
+partea din spate,"rear, back",Word #1286 (noun (f)),a traseira,core_words ch13 new
+"îngrijorarea, preocuparea","worry, concern",Word #1287 (noun (f)),a preocupação,core_words ch13 cognate
+a refuza,to refuse,Word #1288 (verb),recusar,core_words ch13 cognate
+"a admite, a recunoaște",to admit,Word #1289 (verb),admitir,core_words ch13 cognate
+"suplimentar, extra",extra,Word #1290 (adjective),extra,core_words ch13 cognate
+dezgustător,disgusting,Word #1291 (adjective),nojento,core_words ch13 new
+"arhiva, fișierul","archive, file",Word #1292 (noun (m)),o arquivo,core_words ch13 cognate
+diamantul,diamond,Word #1293 (noun (m)),o diamante,core_words ch13 cognate
+prostituata,prostitute,Word #1294 (noun (f)),a prostituta,core_words ch13 cognate
+identitatea,identity,Word #1295 (noun (f)),a identidade,core_words ch13 cognate
+trăgătorul,shooter,Word #1296 (noun (m)),o atirador,core_words ch13 new
+"poșta, corespondența","mail, post office",Word #1297 (noun (m)),o correio,core_words ch13 new
+a arde,to burn,Word #1298 (verb),queimar,core_words ch13 new
+apelul telefonic,phone call,Word #1299 (noun (m)),o telefonema,core_words ch13 cognate
+"firul, cablul","wire, thread",Word #1300 (noun (m)),o fio,core_words ch13 cognate
+impresionant,impressive,Word #1301 (adjective),impressionante,core_words ch14 cognate
+liceul,high school,Word #1302 (noun (m)),o liceu,core_words ch14 cognate
+anterior,"previous, prior",Word #1303 (adjective),anterior,core_words ch14 cognate
+propunerea,proposal,Word #1304 (noun (f)),a proposta,core_words ch14 new
+roata,wheel,Word #1305 (noun (f)),a roda,core_words ch14 cognate
+gradul,"degree, grade",Word #1306 (noun (m)),o grau,core_words ch14 false_friend
+activitatea,activity,Word #1307 (noun (f)),a atividade,core_words ch14 cognate
+panica,panic,Word #1308 (noun (m)),o pânico,core_words ch14 cognate
+"supravegherea, vigilența","surveillance, vigilance",Word #1309 (noun (f)),a vigilância,core_words ch14 cognate
+a permite,"to allow, to permit",Word #1310 (verb),permitir,core_words ch14 cognate
+"vârful, capătul","tip, end",Word #1311 (noun (f)),a ponta,core_words ch14 new
+vaca,cow,Word #1312 (noun (f)),a vaca,core_words ch14 cognate
+speriat,"scared, frightened",Word #1313 (adjective),assustado,core_words ch14 new
+kilometrul,kilometer,Word #1314 (noun (m)),o quilómetro,core_words ch14 cognate
+"leacul, vindecarea","cure, healing",Word #1315 (noun (f)),a cura,core_words ch14 cognate
+mondial,"worldwide, global",Word #1316 (adjective),mundial,core_words ch14 cognate
+efortul,effort,Word #1317 (noun (m)),o esforço,core_words ch14 cognate
+"comoara, tezaurul",treasure,Word #1318 (noun (m)),o tesouro,core_words ch14 cognate
+umăr,shoulder,Word #1319 (noun (m)),o ombro,core_words ch14 cognate
+a îmbrăca,to wear; to dress,Word #1320 (verb),vestir,core_words ch14 new
+noutate,news; novelty,Word #1321 (noun (f)),a novidade,core_words ch14 cognate
+clovn,clown,Word #1322 (noun (m)),o palhaço,core_words ch14 new
+o sută,one hundred,Word #1323 (numeral),cem,core_words ch14 new
+a detesta,to detest; to hate,Word #1324 (verb),detestar,core_words ch14 cognate
+a cheltui,to spend,Word #1325 (verb),gastar,core_words ch14 new
+piesă,piece; play; part,Word #1326 (noun (f)),a peça,core_words ch14 cognate
+trupă,troop; army,Word #1327 (noun (f)),a tropa,core_words ch14 cognate
+deșert,desert,Word #1328 (noun (m)),o deserto,core_words ch14 cognate
+discuție,discussion; argument,Word #1329 (noun (f)),a discussão,core_words ch14 cognate
+resursă; recurs,resource; appeal,Word #1330 (noun (m)),o recurso,core_words ch14 cognate
+cetățean,citizen,Word #1331 (noun (m)),o cidadão,core_words ch14 cognate
+a durea,to hurt; to ache,Word #1332 (verb),doer,core_words ch14 cognate
+alarmă,alarm,Word #1333 (noun (m)),o alarme,core_words ch14 cognate
+violență,violence,Word #1334 (noun (f)),a violência,core_words ch14 cognate
+vârf,top; summit,Word #1335 (noun (m)),o topo,core_words ch14 new
+portofel,wallet,Word #1336 (noun (f)),a carteira,core_words ch14 false_friend
+mortal,mortal; deadly,Word #1337 (adjective),mortal,core_words ch14 cognate
+curs,course,Word #1338 (noun (m)),o curso,core_words ch14 cognate
+spion,spy,Word #1339 (noun (m)),o espião,core_words ch14 cognate
+sete; sediu,thirst; headquarters,Word #1340 (noun (f)),a sede,core_words ch14 cognate
+dulap,wardrobe; cupboard,Word #1341 (noun (m)),o armário,core_words ch14 new
+emoție,emotion,Word #1342 (noun (f)),a emoção,core_words ch14 cognate
+identificare,identification,Word #1343 (noun (f)),a identificação,core_words ch14 cognate
+a ghici,to guess,Word #1344 (verb),adivinhar,core_words ch14 new
+fază,phase; stage,Word #1345 (noun (f)),a fase,core_words ch14 cognate
+distracție,fun; amusement,Word #1346 (noun (f)),a diversão,core_words ch14 false_friend
+piscină,swimming pool,Word #1347 (noun (f)),a piscina,core_words ch14 cognate
+oglindă,mirror,Word #1348 (noun (m)),o espelho,core_words ch14 new
+a sparge; a rupe,to break,Word #1349 (verb),quebrar,core_words ch14 new
+umanitate,humanity,Word #1350 (noun (f)),a humanidade,core_words ch14 cognate
+a transforma,to transform,Word #1351 (verb),transformar,core_words ch14 cognate
+episod,episode,Word #1352 (noun (m)),o episódio,core_words ch14 cognate
+lift; ascensor,elevator; lift,Word #1353 (noun (m)),o elevador,core_words ch14 new
+cartof,potato,Word #1354 (noun (f)),a batata,core_words ch14 new
+conștiință,consciousness; conscience,Word #1355 (noun (f)),a consciência,core_words ch14 cognate
+poveste; povestire,tale; short story,Word #1356 (noun (m)),o conto,core_words ch14 false_friend
+tratat,treaty; treatise,Word #1357 (noun (m)),o tratado,core_words ch14 cognate
+fericire,happiness,Word #1358 (noun (f)),a felicidade,core_words ch14 cognate
+medicament,medication; medicine,Word #1359 (noun (m)),o medicamento,core_words ch14 cognate
+revizie; revizuire,revision; review; checkup,Word #1360 (noun (f)),a revisão,core_words ch14 cognate
+particular; privat,private; particular,Word #1361 (adjective),particular,core_words ch14 cognate
+obiect,object,Word #1362 (noun (m)),o objeto,core_words ch14 cognate
+minune,wonder; marvel,Word #1363 (noun (f)),a maravilha,core_words ch14 new
+în fața,before; in the face of,Word #1364 (preposition),perante,core_words ch14 new
+analiză,analysis,Word #1365 (noun (f)),a análise,core_words ch14 cognate
+a lipsi,to be missing; to lack,Word #1366 (verb),faltar,core_words ch14 new
+pastilă; comprimat,pill; tablet,Word #1367 (noun (m)),o comprimido,core_words ch14 cognate
+curajos; fioros,brave; fierce,Word #1368 (adjective),bravo,core_words ch14 cognate
+bandă; stol,gang; flock,Word #1369 (noun (m)),o bando,core_words ch14 cognate
+fier,iron,Word #1370 (noun (m)),o ferro,core_words ch14 cognate
+suficient de,sufficiently; enough,Word #1371 (adverb),suficientemente,core_words ch14 cognate
+asociat; membru,partner; member,Word #1372 (noun (m)),o sócio,core_words ch14 cognate
+brânză; cașcaval,cheese,Word #1373 (noun (m)),o queijo,core_words ch14 new
+a servi; a răspunde,to attend to; to answer,Word #1374 (verb),atender,core_words ch14 false_friend
+prostie; absurditate,nonsense; absurdity,Word #1375 (noun (m)),o disparate,core_words ch14 false_friend
+confortabil,comfortable,Word #1376 (adjective),confortável,core_words ch14 cognate
+plângere,complaint,Word #1377 (noun (f)),a queixa,core_words ch14 new
+trecere; bilet,passage; ticket,Word #1378 (noun (f)),a passagem,core_words ch14 cognate
+student,student,Word #1379 (noun (m)),o estudante,core_words ch14 cognate
+șarpe,snake,Word #1380 (noun (f)),a cobra,core_words ch14 false_friend
+șoc; ciocnire,shock; crash,Word #1381 (noun (m)),o choque,core_words ch14 cognate
+a antrena,to train,Word #1382 (verb),treinar,core_words ch14 cognate
+vânător,hunter,Word #1383 (noun (m)),o caçador,core_words ch14 new
+a da drumul; a lăsa,to let go; to drop,Word #1384 (verb),largar,core_words ch14 false_friend
+sticlă; geam,glass,Word #1385 (noun (m)),o vidro,core_words ch14 new
+a garanta,to guarantee,Word #1386 (verb),garantir,core_words ch14 cognate
+echipaj,crew,Word #1387 (noun (f)),a tripulação,core_words ch14 new
+general,general,Word #1388 (adjective),geral,core_words ch14 cognate
+frunză; foaie,leaf; sheet,Word #1389 (noun (f)),a folha,core_words ch14 cognate
+ambulanță,ambulance,Word #1390 (noun (f)),a ambulância,core_words ch14 cognate
+francez,French,Word #1391 (adjective),francês,core_words ch14 cognate
+a menționa,to mention,Word #1392 (verb),mencionar,core_words ch14 cognate
+a lansa; a arunca,to launch; to throw,Word #1393 (verb),lançar,core_words ch14 cognate
+tabără; camping,camp; campsite,Word #1394 (noun (m)),o acampamento,core_words ch14 cognate
+pâine,bread,Word #1395 (noun (m)),o pão,core_words ch14 cognate
+plantă,plant,Word #1396 (noun (f)),a planta,core_words ch14 cognate
+minim,minimum; minimal,Word #1397 (adjective),mínimo,core_words ch14 cognate
+a atinge,to reach; to hit,Word #1398 (verb),atingir,core_words ch14 cognate
+importanță,importance,Word #1399 (noun (f)),a importância,core_words ch14 cognate
+jurnal,diary; journal,Word #1400 (noun (m)),o diário,core_words ch14 new
+trădător,traitor,Word #1401 (noun (m)),o traidor,core_words ch15 cognate
+împușcătură,gunshot; shot,Word #1402 (noun (m)),o tiro,core_words ch15 new
+supărat; enervat,annoyed; upset,Word #1403 (adjective),chateado,core_words ch15 new
+găină,hen; chicken,Word #1404 (noun (f)),a galinha,core_words ch15 cognate
+șansă,chance,Word #1405 (noun (f)),a chance,core_words ch15 cognate
+întoarcere,return,Word #1406 (noun (m)),o regresso,core_words ch15 false_friend
+adorabil,adorable; lovely,Word #1407 (adjective),adorável,core_words ch15 cognate
+a apăra,to defend,Word #1408 (verb),defender,core_words ch15 cognate
+transport,transport,Word #1409 (noun (m)),o transporte,core_words ch15 cognate
+între timp,meanwhile,Word #1410 (adverb),entretanto,core_words ch15 new
+a asuma,to assume; to take on,Word #1411 (verb),assumir,core_words ch15 cognate
+muncă; lucru,work; job,Word #1412 (noun (m)),o trabalho,core_words ch15 new
+definitiv; cu siguranță,definitely,Word #1413 (adverb),definitivamente,core_words ch15 cognate
+explicație,explanation,Word #1414 (noun (f)),a explicação,core_words ch15 cognate
+comunitate,community,Word #1415 (noun (f)),a comunidade,core_words ch15 cognate
+cădere; scădere,fall; drop,Word #1416 (noun (f)),a queda,core_words ch15 cognate
+sol; pământ,soil; ground,Word #1417 (noun (m)),o solo,core_words ch15 cognate
+sinucidere,suicide,Word #1418 (noun (m)),o suicídio,core_words ch15 cognate
+satelit,satellite,Word #1419 (noun (m)),o satélite,core_words ch15 cognate
+tură; schimb,shift; turn,Word #1420 (noun (m)),o turno,core_words ch15 cognate
+zâmbet,smile,Word #1421 (noun (m)),o sorriso,core_words ch15 cognate
+recent,recently,Word #1422 (adverb),recentemente,core_words ch15 cognate
+literă; versuri,letter; lyrics,Word #1423 (noun (f)),a letra,core_words ch15 cognate
+a se ruga,to pray,Word #1424 (verb),rezar,core_words ch15 new
+gât,throat,Word #1425 (noun (f)),a garganta,core_words ch15 new
+inutil,useless,Word #1426 (adjective),inútil,core_words ch15 cognate
+stabilit; înțeles,agreed; arranged,Word #1427 (adjective),combinado,core_words ch15 false_friend
+înregistrare,recording,Word #1428 (noun (f)),a gravação,core_words ch15 new
+disponibil,available,Word #1429 (adjective),disponível,core_words ch15 cognate
+a monta; a călări,to assemble; to ride,Word #1430 (verb),montar,core_words ch15 cognate
+post; stație,post; station,Word #1431 (noun (m)),o posto,core_words ch15 cognate
+prostesc; naiv,foolish; silly,Word #1432 (adjective),tolo,core_words ch15 new
+a săruta,to kiss,Word #1433 (verb),beijar,core_words ch15 new
+a localiza,to locate,Word #1434 (verb),localizar,core_words ch15 cognate
+orb,blind,Word #1435 (adjective),cego,core_words ch15 new
+dispozitiv,device,Word #1436 (noun (m)),o dispositivo,core_words ch15 cognate
+dificultate,difficulty,Word #1437 (noun (f)),a dificuldade,core_words ch15 cognate
+mișcare; fază,move; play,Word #1438 (noun (f)),a jogada,core_words ch15 new
+a sângera,to bleed,Word #1439 (verb),sangrar,core_words ch15 cognate
+a îndepărta,to push away; to move away,Word #1440 (verb),afastar,core_words ch15 new
+negativ,negative,Word #1441 (adjective),negativo,core_words ch15 cognate
+declarație,statement; declaration,Word #1442 (noun (f)),a declaração,core_words ch15 cognate
+a judeca,to judge,Word #1443 (verb),julgar,core_words ch15 cognate
+subsol; pivniță,basement; cellar,Word #1444 (noun (f)),a cave,core_words ch15 new
+sfârșit de săptămână,weekend,Word #1445 (noun (m)),o fim de semana,core_words ch15 new
+a ține,to hold,Word #1446 (verb),segurar,core_words ch15 false_friend
+plată,payment,Word #1447 (noun (m)),o pagamento,core_words ch15 new
+sincer,sincerely; honestly,Word #1448 (adverb),sinceramente,core_words ch15 cognate
+clar; evident,clearly,Word #1449 (adverb),claramente,core_words ch15 cognate
+condamnat,condemned; doomed,Word #1450 (adjective),condenado,core_words ch15 cognate
+prietenie,friendship,Word #1451 (noun (f)),a amizade,core_words ch15 new
+panglică; bandă,ribbon; tape,Word #1452 (noun (f)),a fita,core_words ch15 false_friend
+jucărie,toy,Word #1453 (noun (m)),o brinquedo,core_words ch15 new
+sănătos,healthy,Word #1454 (adjective),saudável,core_words ch15 new
+logodnic; mire,fiancé; groom,Word #1455 (noun (m)),o noivo,core_words ch15 new
+pistol,pistol,Word #1456 (noun (f)),a pistola,core_words ch15 cognate
+câștigător; învingător,winner,Word #1457 (noun (m)),o vencedor,core_words ch15 cognate
+cizmă; gheată,boot,Word #1458 (noun (f)),a bota,core_words ch15 new
+a iniția; a începe,to initiate; to start,Word #1459 (verb),iniciar,core_words ch15 cognate
+tanc; rezervor,tank,Word #1460 (noun (m)),o tanque,core_words ch15 cognate
+magic,magical,Word #1461 (adjective),mágico,core_words ch15 cognate
+vopsea; cerneală,paint; ink,Word #1462 (noun (f)),a tinta,core_words ch15 false_friend
+ocean,ocean,Word #1463 (noun (m)),o oceano,core_words ch15 cognate
+criză,crisis,Word #1464 (noun (f)),a crise,core_words ch15 cognate
+calitate,quality,Word #1465 (noun (f)),a qualidade,core_words ch15 cognate
+curea; centură,belt,Word #1466 (noun (m)),o cinto,core_words ch15 new
+anunț; reclamă,announcement; ad,Word #1467 (noun (m)),o anúncio,core_words ch15 cognate
+confuz,confused,Word #1468 (adjective),confuso,core_words ch15 cognate
+probabil,probable; likely,Word #1469 (adjective),provável,core_words ch15 cognate
+campanie,campaign,Word #1470 (noun (f)),a campanha,core_words ch15 cognate
+cadou,gift; present,Word #1471 (noun (f)),a prenda,core_words ch15 new
+urmă,trail; trace,Word #1472 (noun (m)),o rasto,core_words ch15 new
+fum,smoke,Word #1473 (noun (m)),o fumo,core_words ch15 cognate
+aripă,wing,Word #1474 (noun (f)),a asa,core_words ch15 false_friend
+vrajă,spell; charm,Word #1475 (noun (m)),o feitiço,core_words ch15 new
+scenă,stage,Word #1476 (noun (m)),o palco,core_words ch15 new
+praf; pudră,dust; powder,Word #1477 (noun (m)),o pó,core_words ch15 new
+mister,mystery,Word #1478 (noun (m)),o mistério,core_words ch15 cognate
+versiune,version,Word #1479 (noun (f)),a versão,core_words ch15 cognate
+a identifica,to identify,Word #1480 (verb),identificar,core_words ch15 cognate
+întârziere,delay,Word #1481 (noun (f)),a demora,core_words ch15 new
+amabil; drăguț,kind; gentle,Word #1482 (adjective),gentil,core_words ch15 cognate
+otravă; venin,poison; venom,Word #1483 (noun (m)),o veneno,core_words ch15 cognate
+a împinge,to push,Word #1484 (verb),empurrar,core_words ch15 new
+săritură; toc,jump; heel,Word #1485 (noun (m)),o salto,core_words ch15 cognate
+masă,meal,Word #1486 (noun (f)),a refeição,core_words ch15 new
+reacție,reaction,Word #1487 (noun (f)),a reação,core_words ch15 cognate
+guvernator,governor,Word #1488 (noun (m)),o governador,core_words ch15 cognate
+țintă; obiectiv,goal; finish line,Word #1489 (noun (f)),a meta,core_words ch15 new
+port,port; harbor,Word #1490 (noun (m)),o porto,core_words ch15 cognate
+practic; în principiu,basically,Word #1491 (adverb),basicamente,core_words ch15 cognate
+recompensă,reward,Word #1492 (noun (f)),a recompensa,core_words ch15 cognate
+nobil,noble,Word #1493 (adjective),nobre,core_words ch15 cognate
+legendă,legend,Word #1494 (noun (f)),a lenda,core_words ch15 cognate
+permisiune,permission,Word #1495 (noun (f)),a permissão,core_words ch15 cognate
+sesiune; ședință,session,Word #1496 (noun (f)),a sessão,core_words ch15 cognate
+coincidență,coincidence,Word #1497 (noun (f)),a coincidência,core_words ch15 cognate
+alcool,alcohol,Word #1498 (noun (m)),o álcool,core_words ch15 cognate
+întârziere,delay,Word #1499 (noun (m)),o atraso,core_words ch15 false_friend
+a vâna,to hunt,Word #1500 (verb),caçar,core_words ch15 new
+întuneric,darkness,Word #1501 (noun (f)),a escuridão,core_words ch16 new
+iarnă,winter,Word #1502 (noun (m)),o inverno,core_words ch16 cognate
+a contacta,to contact,Word #1503 (verb),contactar,core_words ch16 cognate
+aventură,adventure,Word #1504 (noun (f)),a aventura,core_words ch16 cognate
+desen,drawing; design,Word #1505 (noun (m)),o desenho,core_words ch16 cognate
+teritoriu,territory,Word #1506 (noun (m)),o território,core_words ch16 cognate
+politic,political,Word #1507 (adjective),político,core_words ch16 cognate
+abilitate; îndemânare,skill; ability,Word #1508 (noun (f)),a habilidade,core_words ch16 cognate
+cutie de tablă; doză,tin; can,Word #1509 (noun (f)),a lata,core_words ch16 false_friend
+a presupune,to presume; to assume,Word #1510 (verb),presumir,core_words ch16 cognate
+suspiciune,suspicion,Word #1511 (noun (f)),a suspeita,core_words ch16 cognate
+cu ușurință,easily,Word #1512 (adverb),facilmente,core_words ch16 cognate
+generație,generation,Word #1513 (noun (f)),a geração,core_words ch16 cognate
+exercițiu,exercise,Word #1514 (noun (m)),o exercício,core_words ch16 cognate
+bucurie; veselie,joy,Word #1515 (noun (f)),a alegria,core_words ch16 new
+nisip,sand,Word #1516 (noun (f)),a areia,core_words ch16 false_friend
+titlu,title,Word #1517 (noun (m)),o título,core_words ch16 cognate
+consecință,consequence,Word #1518 (noun (f)),a consequência,core_words ch16 cognate
+cantitate,quantity; amount,Word #1519 (noun (f)),a quantidade,core_words ch16 cognate
+canapea; sofa,sofa; couch,Word #1520 (noun (m)),o sofá,core_words ch16 cognate
+specialist,specialist; expert,Word #1521 (noun (m)),o especialista,core_words ch16 cognate
+recent,recent,Word #1522 (adjective),recente,core_words ch16 cognate
+jurnalist,journalist,Word #1523 (noun (m)),o jornalista,core_words ch16 cognate
+asasinat,murdered; assassinated,Word #1524 (adjective),assassinado,core_words ch16 cognate
+încheietura mâinii; puls,wrist; pulse,Word #1525 (noun (m)),o pulso,core_words ch16 cognate
+cerc,circle,Word #1526 (noun (m)),o círculo,core_words ch16 cognate
+murdar,dirty,Word #1527 (adjective),sujo,core_words ch16 new
+mental,mental,Word #1528 (adjective),mental,core_words ch16 cognate
+a distra,to entertain; to amuse,Word #1529 (verb),divertir,core_words ch16 false_friend
+provocare,challenge,Word #1530 (noun (m)),o desafio,core_words ch16 new
+rasă,race; breed,Word #1531 (noun (f)),a raça,core_words ch16 cognate
+străin,foreign,Word #1532 (adjective),estrangeiro,core_words ch16 cognate
+a relaxa,to relax,Word #1533 (verb),relaxar,core_words ch16 cognate
+marină,navy,Word #1534 (noun (f)),a marinha,core_words ch16 cognate
+umor; dispoziție,humor; mood,Word #1535 (noun (m)),o humor,core_words ch16 cognate
+a negocia,to negotiate,Word #1536 (verb),negociar,core_words ch16 cognate
+a convinge,to convince,Word #1537 (verb),convencer,core_words ch16 cognate
+atitudine,attitude,Word #1538 (noun (f)),a atitude,core_words ch16 cognate
+avantaj,advantage,Word #1539 (noun (f)),a vantagem,core_words ch16 cognate
+curajos,brave; courageous,Word #1540 (adjective),corajoso,core_words ch16 cognate
+iepure,rabbit,Word #1541 (noun (m)),o coelho,core_words ch16 new
+exterior; străinătate,exterior; outside; abroad,Word #1542 (noun (m)),o exterior,core_words ch16 cognate
+lemn,wood,Word #1543 (noun (f)),a madeira,core_words ch16 new
+polițienesc; de poliție,police,Word #1544 (adjective),policial,core_words ch16 cognate
+ureche,ear,Word #1545 (noun (f)),a orelha,core_words ch16 cognate
+circumstanță,circumstance,Word #1546 (noun (f)),a circunstância,core_words ch16 cognate
+ministru,minister,Word #1547 (noun (m)),o ministro,core_words ch16 cognate
+adăpost,shelter,Word #1548 (noun (m)),o abrigo,core_words ch16 new
+răbdare,patience,Word #1549 (noun (f)),a paciência,core_words ch16 new
+menajeră; chelneriță,maid; waitress,Word #1550 (noun (f)),a empregada,core_words ch16 new
+garaj,garage,Word #1551 (noun (f)),a garagem,core_words ch16 cognate
+organizație,organization,Word #1552 (noun (f)),a organização,core_words ch16 cognate
+benzină,petrol; gasoline,Word #1553 (noun (f)),a gasolina,core_words ch16 new
+spectaculos,spectacular,Word #1554 (adjective),espetacular,core_words ch16 cognate
+lumânare; velă,candle; sail,Word #1555 (noun (f)),a vela,core_words ch16 cognate
+perioadă,period,Word #1556 (noun (m)),o período,core_words ch16 cognate
+zână,fairy,Word #1557 (noun (f)),a fada,core_words ch16 false_friend
+depozit,warehouse,Word #1558 (noun (m)),o armazém,core_words ch16 new
+traficant,trafficker; dealer,Word #1559 (noun (m)),o traficante,core_words ch16 cognate
+ferm; solid,firm; steady,Word #1560 (adjective),firme,core_words ch16 cognate
+suferință,suffering,Word #1561 (noun (m)),o sofrimento,core_words ch16 cognate
+bibliotecă,library,Word #1562 (noun (f)),a biblioteca,core_words ch16 cognate
+rută; traseu,route,Word #1563 (noun (f)),a rota,core_words ch16 cognate
+rază de acțiune,reach; range,Word #1564 (noun (m)),o alcance,core_words ch16 new
+fizică,physics,Word #1565 (noun (f)),a física,core_words ch16 cognate
+audiență; ședință de judecată,audience; hearing,Word #1566 (noun (f)),a audiência,core_words ch16 cognate
+a repeta,to repeat,Word #1567 (verb),repetir,core_words ch16 cognate
+pachet,package; packet,Word #1568 (noun (m)),o pacote,core_words ch16 cognate
+mediu; atmosferă,environment; atmosphere,Word #1569 (noun (m)),o ambiente,core_words ch16 cognate
+doamnă; damă,lady; dame,Word #1570 (noun (f)),a dama,core_words ch16 cognate
+stomac,stomach,Word #1571 (noun (m)),o estômago,core_words ch16 cognate
+baterie; tobe,battery; drums,Word #1572 (noun (f)),a bateria,core_words ch16 cognate
+împărat,emperor,Word #1573 (noun (m)),o imperador,core_words ch16 cognate
+a suna,to sound,Word #1574 (verb),soar,core_words ch16 cognate
+băgat; implicat; băgăcios,involved; meddlesome,Word #1575 (adjective),metido,core_words ch16 new
+întărire,reinforcement,Word #1576 (noun (m)),o reforço,core_words ch16 new
+avere; noroc,fortune,Word #1577 (noun (f)),a fortuna,core_words ch16 cognate
+milă,mile,Word #1578 (noun (f)),a milha,core_words ch16 false_friend
+"enervant, plictisitor","annoying, boring",Word #1579 (adjective),chato,core_words ch16 new
+"instrucțiune, instruire",instruction,Word #1580 (noun (f)),a instrução,core_words ch16 cognate
+bicicletă,bicycle,Word #1581 (noun (f)),a bicicleta,core_words ch16 cognate
+sacrificiu,sacrifice,Word #1582 (noun (m)),o sacrifício,core_words ch16 cognate
+"a se teme, a teme",to fear,Word #1583 (verb),temer,core_words ch16 cognate
+adolescent,"teenager, adolescent",Word #1584 (noun (m)),o adolescente,core_words ch16 cognate
+incident,incident,Word #1585 (noun (m)),o incidente,core_words ch16 cognate
+rebel,rebellious,Word #1586 (adjective),rebelde,core_words ch16 cognate
+a înota,to swim,Word #1587 (verb),nadar,core_words ch16 new
+șofer,driver,Word #1588 (noun (m)),o motorista,core_words ch16 new
+"rămas-bun, despărțire","farewell, goodbye",Word #1589 (noun (f)),a despedida,core_words ch16 new
+"obicei, tradiție","custom, habit",Word #1590 (noun (m)),o costume,core_words ch16 false_friend
+pirat,pirate,Word #1591 (noun (m)),o pirata,core_words ch16 cognate
+"alianță, verighetă","alliance, wedding ring",Word #1592 (noun (f)),a aliança,core_words ch16 cognate
+curățenie,cleaning,Word #1593 (noun (f)),a limpeza,core_words ch16 new
+"favorit, preferat",favorite,Word #1594 (adjective),favorito,core_words ch16 cognate
+"bătrânel, moșneag","old man, old chap",Word #1595 (noun (m)),o velhote,core_words ch16 new
+internațional,international,Word #1596 (adjective),internacional,core_words ch16 cognate
+casetă,"cassette, tape",Word #1597 (noun (f)),a cassete,core_words ch16 cognate
+curios,curious,Word #1598 (adjective),curioso,core_words ch16 cognate
+pizza,pizza,Word #1599 (noun (f)),a pizza,core_words ch16 cognate
+teatru,theater,Word #1600 (noun (m)),o teatro,core_words ch16 cognate
+inteligență,intelligence,Word #1601 (noun (f)),a inteligência,core_words ch17 cognate
+a observa,to observe,Word #1602 (verb),observar,core_words ch17 cognate
+"secție, secțiune","section, department",Word #1603 (noun (f)),a secção,core_words ch17 cognate
+combustibil,fuel,Word #1604 (noun (m)),o combustível,core_words ch17 cognate
+"bandit, răufăcător","bandit, outlaw",Word #1605 (noun (m)),o bandido,core_words ch17 cognate
+invitație,invitation,Word #1606 (noun (m)),o convite,core_words ch17 new
+"bestie, fiară",beast,Word #1607 (noun (f)),a besta,core_words ch17 cognate
+buză,lip,Word #1608 (noun (m)),o lábio,core_words ch17 new
+"a returna, a înapoia","to return, to give back",Word #1609 (verb),devolver,core_words ch17 new
+patrulă,patrol,Word #1610 (noun (f)),a patrulha,core_words ch17 cognate
+"individ, subiect","guy, subject",Word #1611 (noun (m)),o sujeito,core_words ch17 cognate
+scut,shield,Word #1612 (noun (m)),o escudo,core_words ch17 cognate
+muzeu,museum,Word #1613 (noun (m)),o museu,core_words ch17 cognate
+sălbatic,"wild, savage",Word #1614 (adjective),selvagem,core_words ch17 cognate
+greu,heavy,Word #1615 (adjective),pesado,core_words ch17 new
+"mulțumit, satisfăcut",satisfied,Word #1616 (adjective),satisfeito,core_words ch17 cognate
+a participa,to participate,Word #1617 (verb),participar,core_words ch17 cognate
+"a stinge, a șterge","to turn off, to erase",Word #1618 (verb),apagar,core_words ch17 new
+urât,ugly,Word #1619 (adjective),feio,core_words ch17 new
+"practic, aproape",practically,Word #1620 (adverb),praticamente,core_words ch17 cognate
+secetă,drought,Word #1621 (noun (f)),a seca,core_words ch17 cognate
+lansare,"launch, release",Word #1622 (noun (m)),o lançamento,core_words ch17 cognate
+a costa,to cost,Word #1623 (verb),custar,core_words ch17 cognate
+"a arăta, a ținti, a nota","to point, to aim, to note down",Word #1624 (verb),apontar,core_words ch17 new
+"a apuca, a prinde","to grab, to hold",Word #1625 (verb),agarrar,core_words ch17 new
+a întrerupe,to interrupt,Word #1626 (verb),interromper,core_words ch17 cognate
+"băț, lemn","stick, wood",Word #1627 (noun (m)),o pau,core_words ch17 new
+colț de stradă,street corner,Word #1628 (noun (f)),a esquina,core_words ch17 new
+modă,fashion,Word #1629 (noun (f)),a moda,core_words ch17 cognate
+tehnică,technique,Word #1630 (noun (f)),a técnica,core_words ch17 cognate
+"prostie, tâmpenie","nonsense, blunder",Word #1631 (noun (f)),a asneira,core_words ch17 new
+metal,metal,Word #1632 (noun (m)),o metal,core_words ch17 cognate
+"mesaj, comision","message, errand",Word #1633 (noun (m)),o recado,core_words ch17 new
+"a combate, a lupta","to combat, to fight",Word #1634 (verb),combater,core_words ch17 cognate
+spațial,"spatial, space",Word #1635 (adjective),espacial,core_words ch17 cognate
+simbol,symbol,Word #1636 (noun (m)),o símbolo,core_words ch17 cognate
+a dura,to last,Word #1637 (verb),durar,core_words ch17 cognate
+comercial,commercial,Word #1638 (adjective),comercial,core_words ch17 cognate
+"nerăbdător, anxios","anxious, eager",Word #1639 (adjective),ansioso,core_words ch17 cognate
+supraviețuitor,survivor,Word #1640 (noun (m)),o sobrevivente,core_words ch17 cognate
+a găti,to cook,Word #1641 (verb),cozinhar,core_words ch17 new
+aerian,"aerial, air",Word #1642 (adjective),aéreo,core_words ch17 cognate
+"încurcat, dificil, nașpa","screwed, tough, annoyed",Word #1643 (adjective),lixado,core_words ch17 new
+"comisie, comision","commission, committee",Word #1644 (noun (f)),a comissão,core_words ch17 cognate
+"a hrăni, a alimenta","to feed, to supply",Word #1645 (verb),alimentar,core_words ch17 cognate
+a speria,"to scare, to frighten",Word #1646 (verb),assustar,core_words ch17 new
+dezastru,disaster,Word #1647 (noun (m)),o desastre,core_words ch17 cognate
+"fantezie, costum","fantasy, costume",Word #1648 (noun (f)),a fantasia,core_words ch17 cognate
+producție,production,Word #1649 (noun (f)),a produção,core_words ch17 cognate
+"dar, talent","gift, talent",Word #1650 (noun (m)),o dom,core_words ch17 false_friend
+palat,palace,Word #1651 (noun (m)),o palácio,core_words ch17 cognate
+kilogram,"kilogram, kilo",Word #1652 (noun (m)),o quilo,core_words ch17 cognate
+instinct,instinct,Word #1653 (noun (m)),o instinto,core_words ch17 cognate
+"a înregistra, a grava","to record, to engrave",Word #1654 (verb),gravar,core_words ch17 cognate
+"angajament, întâlnire","commitment, appointment",Word #1655 (noun (m)),o compromisso,core_words ch17 false_friend
+conferință,conference,Word #1656 (noun (f)),a conferência,core_words ch17 cognate
+"a merge pe jos, a umbla",to walk,Word #1657 (verb),caminhar,core_words ch17 new
+"numai, doar","only, solely",Word #1658 (adverb),somente,core_words ch17 new
+incredibil,unbelievable,Word #1659 (adjective),inacreditável,core_words ch17 new
+clinică,clinic,Word #1660 (noun (f)),a clínica,core_words ch17 cognate
+pas,step,Word #1661 (noun (m)),o passo,core_words ch17 cognate
+sincer,sincere,Word #1662 (adjective),sincero,core_words ch17 cognate
+somn,"sleep, sleepiness",Word #1663 (noun (m)),o sono,core_words ch17 cognate
+a lua prânzul,to have lunch,Word #1664 (verb),almoçar,core_words ch17 new
+"greșeală, eroare","mistake, deception",Word #1665 (noun (m)),o engano,core_words ch17 new
+"unealtă, instrument",tool,Word #1666 (noun (f)),a ferramenta,core_words ch17 new
+"acuzat, inculpat","accused, defendant",Word #1667 (noun (m)),o acusado,core_words ch17 cognate
+"crud, nemilos",cruel,Word #1668 (adjective),cruel,core_words ch17 cognate
+a arde,to burn,Word #1669 (verb),arder,core_words ch17 cognate
+divorț,divorce,Word #1670 (noun (m)),o divórcio,core_words ch17 cognate
+cruce,cross,Word #1671 (noun (f)),a cruz,core_words ch17 cognate
+"depozit, rezervor","deposit, warehouse, tank",Word #1672 (noun (m)),o depósito,core_words ch17 cognate
+reputație,reputation,Word #1673 (noun (f)),a reputação,core_words ch17 cognate
+rechin,shark,Word #1674 (noun (m)),o tubarão,core_words ch17 new
+"proaspăt, răcoros","fresh, cool",Word #1675 (adjective),fresco,core_words ch17 new
+pauză,"pause, break",Word #1676 (noun (f)),a pausa,core_words ch17 cognate
+a filma,to film,Word #1677 (verb),filmar,core_words ch17 cognate
+"asasinat, omor","murder, assassination",Word #1678 (noun (m)),o assassínio,core_words ch17 cognate
+studio,studio,Word #1679 (noun (m)),o estúdio,core_words ch17 cognate
+cardiac,cardiac,Word #1680 (adjective),cardíaco,core_words ch17 cognate
+popular,popular,Word #1681 (adjective),popular,core_words ch17 cognate
+din spate,"rear, back",Word #1682 (adjective),traseiro,core_words ch17 new
+educație,"education, politeness",Word #1683 (noun (f)),a educação,core_words ch17 cognate
+exploziv,explosive,Word #1684 (noun (m)),o explosivo,core_words ch17 cognate
+a sugera,to suggest,Word #1685 (verb),sugerir,core_words ch17 cognate
+pasager,passenger,Word #1686 (noun (m)),o passageiro,core_words ch17 cognate
+progres,progress,Word #1687 (noun (m)),o progresso,core_words ch17 cognate
+"instalație, facilitate","installation, facility",Word #1688 (noun (f)),a instalação,core_words ch17 cognate
+pasiune,passion,Word #1689 (noun (f)),a paixão,core_words ch17 cognate
+frecvență,frequency,Word #1690 (noun (f)),a frequência,core_words ch17 cognate
+leu,lion,Word #1691 (noun (m)),o leão,core_words ch17 cognate
+miere,honey,Word #1692 (noun (m)),o mel,core_words ch17 cognate
+temperatură,temperature,Word #1693 (noun (f)),a temperatura,core_words ch17 cognate
+protocol,protocol,Word #1694 (noun (m)),o protocolo,core_words ch17 cognate
+"frază, propoziție","sentence, phrase",Word #1695 (noun (f)),a frase,core_words ch17 cognate
+funcție,"function, role",Word #1696 (noun (f)),a função,core_words ch17 cognate
+"țipăt, strigăt","scream, shout",Word #1697 (noun (m)),o grito,core_words ch17 new
+"tub, țeavă","tube, pipe",Word #1698 (noun (m)),o tubo,core_words ch17 cognate
+păpușă,doll,Word #1699 (noun (f)),a boneca,core_words ch17 new
+necunoscut,unknown,Word #1700 (adjective),desconhecido,core_words ch17 cognate
+"a exploda, a sparge","to burst, to explode",Word #1701 (verb),rebentar,core_words ch18 new
+a vomita,to vomit,Word #1702 (verb),vomitar,core_words ch18 cognate
+trădare,"betrayal, treason",Word #1703 (noun (f)),a traição,core_words ch18 cognate
+gelozie,jealousy,Word #1704 (noun (m)),o ciúme,core_words ch18 new
+dublu,double,Word #1705 (adjective),duplo,core_words ch18 cognate
+laș,cowardly,Word #1706 (adjective),cobarde,core_words ch18 new
+"medicament, remediu","medicine, remedy",Word #1707 (noun (m)),o remédio,core_words ch18 cognate
+bijuterie,jewel,Word #1708 (noun (f)),a joia,core_words ch18 new
+"acoperire, acoperiș","coverage, roof, topping",Word #1709 (noun (f)),a cobertura,core_words ch18 cognate
+"fan, admirator",fan,Word #1710 (noun (m)),o fã,core_words ch18 cognate
+"funcție, post","position, office, post",Word #1711 (noun (m)),o cargo,core_words ch18 false_friend
+papă,pope,Word #1712 (noun (m)),o papa,core_words ch18 cognate
+"viol, încălcare","rape, violation",Word #1713 (noun (f)),a violação,core_words ch18 cognate
+celulă,cell,Word #1714 (noun (f)),a célula,core_words ch18 cognate
+muniție,ammunition,Word #1715 (noun (f)),a munição,core_words ch18 cognate
+a deveni,to become,Word #1716 (verb),tornar-se,core_words ch18 new
+nefericit,unhappy,Word #1717 (adjective),infeliz,core_words ch18 new
+miezul nopții,midnight,Word #1718 (noun (f)),a meia-noite,core_words ch18 new
+"stâncă, rocă",rock,Word #1719 (noun (f)),a rocha,core_words ch18 cognate
+"impozit, taxă",tax,Word #1720 (noun (m)),o imposto,core_words ch18 cognate
+uniformă,uniform,Word #1721 (noun (m)),o uniforme,core_words ch18 cognate
+"a urmări, a asista la","to watch, to attend",Word #1722 (verb),assistir,core_words ch18 false_friend
+metodă,method,Word #1723 (noun (m)),o método,core_words ch18 cognate
+rană,"injury, wound",Word #1724 (noun (m)),o ferimento,core_words ch18 new
+imperiu,empire,Word #1725 (noun (m)),o império,core_words ch18 cognate
+"a mărturisi, a confesa",to confess,Word #1726 (verb),confessar,core_words ch18 cognate
+indian,Indian,Word #1727 (noun (m)),o índio,core_words ch18 cognate
+parcare,"parking, parking lot",Word #1728 (noun (m)),o estacionamento,core_words ch18 new
+suprafață,surface,Word #1729 (noun (f)),a superfície,core_words ch18 cognate
+extrem de,extremely,Word #1730 (adverb),extremamente,core_words ch18 cognate
+"cvartal, bloc de clădiri",city block,Word #1731 (noun (m)),o quarteirão,core_words ch18 new
+"paradis, rai",paradise,Word #1732 (noun (m)),o paraíso,core_words ch18 cognate
+juriu,jury,Word #1733 (noun (m)),o júri,core_words ch18 cognate
+glorie,glory,Word #1734 (noun (f)),a glória,core_words ch18 cognate
+rezistență,resistance,Word #1735 (noun (f)),a resistência,core_words ch18 cognate
+"a dezvălui, a revela",to reveal,Word #1736 (verb),revelar,core_words ch18 cognate
+șampanie,champagne,Word #1737 (noun (m)),o champanhe,core_words ch18 cognate
+robot,robot,Word #1738 (noun (m)),o robô,core_words ch18 cognate
+sare,salt,Word #1739 (noun (m)),o sal,core_words ch18 cognate
+flotă,fleet,Word #1740 (noun (f)),a frota,core_words ch18 cognate
+a anula,to cancel,Word #1741 (verb),cancelar,core_words ch18 new
+a informa,to inform,Word #1742 (verb),informar,core_words ch18 cognate
+supă,soup,Word #1743 (noun (f)),a sopa,core_words ch18 cognate
+a ateriza,to land,Word #1744 (verb),aterrar,core_words ch18 cognate
+barbă,beard,Word #1745 (noun (f)),a barba,core_words ch18 cognate
+"a coborî, a descărca","to lower, to download",Word #1746 (verb),baixar,core_words ch18 new
+lacrimă,tear,Word #1747 (noun (f)),a lágrima,core_words ch18 cognate
+loialitate,loyalty,Word #1748 (noun (f)),a lealdade,core_words ch18 cognate
+burtă,"belly, stomach",Word #1749 (noun (f)),a barriga,core_words ch18 new
+"a culege, a strânge","to collect, to gather",Word #1750 (verb),recolher,core_words ch18 cognate
+zvon,rumor,Word #1751 (noun (m)),o rumor,core_words ch18 new
+pedeapsă,punishment,Word #1752 (noun (m)),o castigo,core_words ch18 new
+zahăr,sugar,Word #1753 (noun (m)),o açúcar,core_words ch18 cognate
+distrugere,destruction,Word #1754 (noun (f)),a destruição,core_words ch18 cognate
+"semnificație, înțeles","meaning, significance",Word #1755 (noun (m)),o significado,core_words ch18 cognate
+mulțime,crowd,Word #1756 (noun (f)),a multidão,core_words ch18 cognate
+"detaliu, amănunt",detail,Word #1757 (noun (m)),o pormenor,core_words ch18 new
+pur,pure,Word #1758 (adjective),puro,core_words ch18 cognate
+bloc,block,Word #1759 (noun (m)),o bloco,core_words ch18 cognate
+element,element,Word #1760 (noun (m)),o elemento,core_words ch18 cognate
+ură,hatred,Word #1761 (noun (m)),o ódio,core_words ch18 new
+duzină,dozen,Word #1762 (noun (f)),a dúzia,core_words ch18 cognate
+procedură,procedure,Word #1763 (noun (m)),o procedimento,core_words ch18 cognate
+cățel,puppy,Word #1764 (noun (m)),o cachorro,core_words ch18 new
+"mai ales, îndeosebi","above all, especially",Word #1765 (adverb),sobretudo,core_words ch18 new
+medicină,medicine,Word #1766 (noun (f)),a medicina,core_words ch18 cognate
+ideal,ideal,Word #1767 (adjective),ideal,core_words ch18 cognate
+cerebral,"cerebral, brain",Word #1768 (adjective),cerebral,core_words ch18 cognate
+potențial,potential,Word #1769 (noun (m)),o potencial,core_words ch18 cognate
+"groaznic, foarte prost","terrible, awful",Word #1770 (adjective),péssimo,core_words ch18 new
+argint,silver,Word #1771 (noun (f)),a prata,core_words ch18 new
+"a scăpa, a elibera","to free, to rid",Word #1772 (verb),livrar,core_words ch18 false_friend
+sensibil,sensitive,Word #1773 (adjective),sensível,core_words ch18 cognate
+a concedia,"to fire, to dismiss",Word #1774 (verb),despedir,core_words ch18 new
+"răscumpărare, salvare","ransom, rescue",Word #1775 (noun (m)),o resgate,core_words ch18 new
+figură,figure,Word #1776 (noun (f)),a figura,core_words ch18 cognate
+"a supraveghea, a veghea","to watch over, to guard",Word #1777 (verb),vigiar,core_words ch18 cognate
+a apropia,"to bring closer, to approach",Word #1778 (verb),aproximar,core_words ch18 cognate
+"de altfel, apropo","besides, by the way",Word #1779 (adverb),aliás,core_words ch18 new
+"liră, livră",pound,Word #1780 (noun (f)),a libra,core_words ch18 cognate
+coroană,crown,Word #1781 (noun (f)),a coroa,core_words ch18 cognate
+mănușă,glove,Word #1782 (noun (f)),a luva,core_words ch18 new
+sosire,arrival,Word #1783 (noun (f)),a chegada,core_words ch18 new
+muncitor,worker,Word #1784 (noun (m)),o trabalhador,core_words ch18 new
+a analiza,to analyze,Word #1785 (verb),analisar,core_words ch18 cognate
+ghid,guide,Word #1786 (noun (m)),o guia,core_words ch18 cognate
+roman,Roman,Word #1787 (adjective),romano,core_words ch18 cognate
+sos,sauce,Word #1788 (noun (m)),o molho,core_words ch18 new
+"funcționar, angajat","employee, official",Word #1789 (noun (m)),o funcionário,core_words ch18 cognate
+a profita de,"to take advantage of, to enjoy",Word #1790 (verb),aproveitar,core_words ch18 new
+posesie,possession,Word #1791 (noun (f)),a posse,core_words ch18 cognate
+anormal,abnormal,Word #1792 (adjective),anormal,core_words ch18 cognate
+italian,Italian,Word #1793 (adjective),italiano,core_words ch18 cognate
+profit,profit,Word #1794 (noun (m)),o lucro,core_words ch18 new
+plămân,lung,Word #1795 (noun (m)),o pulmão,core_words ch18 cognate
+"reper, piatră de hotar","milestone, landmark",Word #1796 (noun (m)),o marco,core_words ch18 new
+a depăși,"to overtake, to overcome",Word #1797 (verb),ultrapassar,core_words ch18 new
+scriitor,writer,Word #1798 (noun (m)),o escritor,core_words ch18 cognate
+"morală, moral","moral, morale",Word #1799 (noun (f)),a moral,core_words ch18 cognate
+"ansamblu, set","set, ensemble, group",Word #1800 (noun (m)),o conjunto,core_words ch18 new
+"a deranja, a incomoda","to bother, to disturb",Word #1801 (verb),incomodar,core_words ch19 cognate
+"ramură, creangă",branch,Word #1802 (noun (m)),o ramo,core_words ch19 cognate
+"orășel, târg","town, small town",Word #1803 (noun (f)),a vila,core_words ch19 false_friend
+chilot,"underwear, briefs",Word #1804 (noun (f)),a cueca,core_words ch19 new
+argument,argument,Word #1805 (noun (m)),o argumento,core_words ch19 cognate
+"tipă, fată","chick, girl",Word #1806 (noun (f)),a gaja,core_words ch19 new
+treizeci,thirty,Word #1807 (numeral),trinta,core_words ch19 cognate
+"pulover, tricou","sweater, jumper",Word #1808 (noun (f)),a camisola,core_words ch19 false_friend
+atrăgător,attractive,Word #1809 (adjective),atraente,core_words ch19 cognate
+pui de găină,chicken,Word #1810 (noun (m)),o frango,core_words ch19 new
+"roman, poveste de dragoste","novel, romance",Word #1811 (noun (m)),o romance,core_words ch19 cognate
+decent,decent,Word #1812 (adjective),decente,core_words ch19 cognate
+"camarad, tovarăș",comrade,Word #1813 (noun (m)),o camarada,core_words ch19 cognate
+"fecioară, virgină",virgin,Word #1814 (noun (f)),a virgem,core_words ch19 cognate
+"de asemenea, la fel","equally, likewise",Word #1815 (adverb),igualmente,core_words ch19 cognate
+pasăre,bird,Word #1816 (noun (f)),a ave,core_words ch19 new
+suc,juice,Word #1817 (noun (m)),o sumo,core_words ch19 new
+ritm,rhythm,Word #1818 (noun (m)),o ritmo,core_words ch19 cognate
+"a observa, a nota",to notice,Word #1819 (verb),notar,core_words ch19 cognate
+"a smulge, a porni","to pull out, to start",Word #1820 (verb),arrancar,core_words ch19 new
+deghizare,disguise,Word #1821 (noun (m)),o disfarce,core_words ch19 new
+sport,sport,Word #1822 (noun (m)),o desporto,core_words ch19 cognate
+expresie,expression,Word #1823 (noun (f)),a expressão,core_words ch19 cognate
+templu,temple,Word #1824 (noun (m)),o templo,core_words ch19 cognate
+a amenința,to threaten,Word #1825 (verb),ameaçar,core_words ch19 cognate
+romantic,romantic,Word #1826 (adjective),romântico,core_words ch19 cognate
+urgent,urgent,Word #1827 (adjective),urgente,core_words ch19 cognate
+"transmisie, transmisiune","transmission, broadcast",Word #1828 (noun (f)),a transmissão,core_words ch19 cognate
+"trafic, circulație",traffic,Word #1829 (noun (m)),o trânsito,core_words ch19 cognate
+concert,concert,Word #1830 (noun (m)),o concerto,core_words ch19 cognate
+"a viola, a încălca","to violate, to rape",Word #1831 (verb),violar,core_words ch19 cognate
+a zâmbi,to smile,Word #1832 (verb),sorrir,core_words ch19 new
+"steag, drapel",flag,Word #1833 (noun (f)),a bandeira,core_words ch19 new
+îmbrățișare,"hug, embrace",Word #1834 (noun (m)),o abraço,core_words ch19 new
+"aparat, dispozitiv","device, apparatus, braces",Word #1835 (noun (m)),o aparelho,core_words ch19 cognate
+prioritate,priority,Word #1836 (noun (f)),a prioridade,core_words ch19 cognate
+"rețetă, prescripție, venit","recipe, prescription, revenue",Word #1837 (noun (f)),a receita,core_words ch19 cognate
+britanic,British,Word #1838 (adjective),britânico,core_words ch19 cognate
+a mirosi,to smell,Word #1839 (verb),cheirar,core_words ch19 new
+"a calma, a liniști",to calm down,Word #1840 (verb),acalmar,core_words ch19 cognate
+"țesătură, țesut","fabric, tissue",Word #1841 (noun (m)),o tecido,core_words ch19 cognate
+inspector,inspector,Word #1842 (noun (m)),o inspetor,core_words ch19 cognate
+actor,actor,Word #1843 (noun (m)),o ator,core_words ch19 cognate
+"a urmări, a persecuta","to chase, pursue",Word #1844 (verb),perseguir,core_words ch19 cognate
+a testa,to test,Word #1845 (verb),testar,core_words ch19 cognate
+"în sfârșit, în fine","finally, in short, anyway",Word #1846 (adverb),enfim,core_words ch19 cognate
+"termen, termen limită","deadline, term",Word #1847 (noun (m)),o prazo,core_words ch19 new
+alegere,election,Word #1848 (noun (f)),a eleição,core_words ch19 cognate
+"dosar, geantă, pastă","folder, briefcase, paste",Word #1849 (noun (f)),a pasta,core_words ch19 false_friend
+a ierta,to forgive,Word #1850 (verb),perdoar,core_words ch19 cognate
+"a se înrăutăți, a agrava","to worsen, get worse",Word #1851 (verb),piorar,core_words ch19 new
+stâng,left,Word #1852 (adjective),esquerdo,core_words ch19 new
+pașaport,passport,Word #1853 (noun (m)),o passaporte,core_words ch19 cognate
+doisprezece,twelve,Word #1854 (numeral),doze,core_words ch19 cognate
+"șofer, conducător","driver, conductor",Word #1855 (noun (m)),o condutor,core_words ch19 cognate
+"zi liberă, pauză","day off, break, slack",Word #1856 (noun (f)),a folga,core_words ch19 new
+vineri,Friday,Word #1857 (noun (f)),a sexta-feira,core_words ch19 new
+"sincronizare, sincronie","synchrony, synchronization",Word #1858 (noun (f)),a sincronia,core_words ch19 cognate
+"a picta, a vopsi",to paint,Word #1859 (verb),pintar,core_words ch19 cognate
+al șaselea,sixth,Word #1860 (numeral),sexto,core_words ch19 new
+"judecată, minte, bun-simț","judgment, good sense",Word #1861 (noun (m)),o juízo,core_words ch19 new
+"față, obraz, latură","face, cheek, side",Word #1862 (noun (f)),a face,core_words ch19 cognate
+a provoca,"to provoke, cause",Word #1863 (verb),provocar,core_words ch19 cognate
+"profund, adânc","deep, profound",Word #1864 (adjective),profundo,core_words ch19 cognate
+"stație, oprire","stop, bus stop",Word #1865 (noun (f)),a paragem,core_words ch19 new
+"cabană, colibă","cabin, hut",Word #1866 (noun (f)),a cabana,core_words ch19 cognate
+pozitiv,positive,Word #1867 (adjective),positivo,core_words ch19 cognate
+"uimitor, extraordinar","amazing, astonishing",Word #1868 (adjective),espantoso,core_words ch19 new
+"fișă, jeton, priză","form, token, electrical plug",Word #1869 (noun (f)),a ficha,core_words ch19 cognate
+tradiție,tradition,Word #1870 (noun (f)),a tradição,core_words ch19 cognate
+eroină,"heroine, heroin",Word #1871 (noun (f)),a heroína,core_words ch19 cognate
+"sacru, sfânt","sacred, holy",Word #1872 (adjective),sagrado,core_words ch19 cognate
+"a depune mărturie, a fi martor","to witness, testify",Word #1873 (verb),testemunhar,core_words ch19 new
+"salon, sală","hall, salon, lounge",Word #1874 (noun (m)),o salão,core_words ch19 cognate
+surprins,surprised,Word #1875 (adjective),surpreendido,core_words ch19 cognate
+construcție,"construction, building",Word #1876 (noun (f)),a construção,core_words ch19 cognate
+"manager, director, administrator",manager,Word #1877 (noun (m)),o gerente,core_words ch19 new
+"orar, program","schedule, timetable",Word #1878 (noun (m)),o horário,core_words ch19 cognate
+dispărut,"missing, disappeared",Word #1879 (adjective),desaparecido,core_words ch19 cognate
+obicei,habit,Word #1880 (noun (m)),o hábito,core_words ch19 cognate
+"peșteră, cavernă","cave, cavern",Word #1881 (noun (f)),a caverna,core_words ch19 cognate
+"lectură, citire",reading,Word #1882 (noun (f)),a leitura,core_words ch19 cognate
+"a celebra, a sărbători",to celebrate,Word #1883 (verb),celebrar,core_words ch19 cognate
+ghinion,"bad luck, misfortune",Word #1884 (noun (m)),o azar,core_words ch19 false_friend
+"pix, stilou",pen,Word #1885 (noun (f)),a caneta,core_words ch19 new
+"copertă, pelerină, capă","cover, cape, cloak",Word #1886 (noun (f)),a capa,core_words ch19 cognate
+a ruina,to ruin,Word #1887 (verb),arruinar,core_words ch19 cognate
+descoperire,discovery,Word #1888 (noun (f)),a descoberta,core_words ch19 cognate
+febră,fever,Word #1889 (noun (f)),a febre,core_words ch19 cognate
+"salut, îndeplinire","greeting, fulfillment",Word #1890 (noun (m)),o cumprimento,core_words ch19 new
+cultură,culture,Word #1891 (noun (f)),a cultura,core_words ch19 cognate
+concurs,"contest, competition",Word #1892 (noun (m)),o concurso,core_words ch19 cognate
+"portal, poartă","portal, gate",Word #1893 (noun (m)),o portal,core_words ch19 cognate
+sută,hundred,Word #1894 (noun (m)),o cento,core_words ch19 cognate
+a separa,to separate,Word #1895 (verb),separar,core_words ch19 cognate
+"chinez, chinezesc",Chinese,Word #1896 (adjective),chinês,core_words ch19 cognate
+detectiv,detective,Word #1897 (noun (m)),o detetive,core_words ch19 cognate
+regiune,region,Word #1898 (noun (f)),a região,core_words ch19 cognate
+cost,cost,Word #1899 (noun (m)),o custo,core_words ch19 cognate
+psihiatru,psychiatrist,Word #1900 (noun (m)),o psiquiatra,core_words ch19 cognate
+origine,origin,Word #1901 (noun (f)),a origem,core_words ch20 cognate
+"plictisit, supărat, enervant","bored, annoyed, annoying",Word #1902 (adjective),aborrecido,core_words ch20 new
+"gust, aromă, savoare","flavor, taste",Word #1903 (noun (m)),o sabor,core_words ch20 cognate
+"anvelopă, cauciuc",tire,Word #1904 (noun (m)),o pneu,core_words ch20 cognate
+tehnic,technical,Word #1905 (adjective),técnico,core_words ch20 cognate
+profil,profile,Word #1906 (noun (m)),o perfil,core_words ch20 cognate
+"a intenționa, a avea de gând","to intend, plan",Word #1907 (verb),pretender,core_words ch20 false_friend
+terapie,therapy,Word #1908 (noun (f)),a terapia,core_words ch20 cognate
+violent,violent,Word #1909 (adjective),violento,core_words ch20 cognate
+cenușă,"ash, gray",Word #1910 (noun (f)),a cinza,core_words ch20 cognate
+tragedie,tragedy,Word #1911 (noun (f)),a tragédia,core_words ch20 cognate
+"semnătură, abonament","signature, subscription",Word #1912 (noun (f)),a assinatura,core_words ch20 new
+penis,penis,Word #1913 (noun (m)),o pénis,core_words ch20 cognate
+ceremonie,ceremony,Word #1914 (noun (f)),a cerimónia,core_words ch20 cognate
+scurt,short,Word #1915 (adjective),curto,core_words ch20 cognate
+intern,internal,Word #1916 (adjective),interno,core_words ch20 cognate
+unghie,"nail, fingernail",Word #1917 (noun (f)),a unha,core_words ch20 cognate
+"a sprijini, a susține","to support, back",Word #1918 (verb),apoiar,core_words ch20 new
+"repetiție, eseu, probă","rehearsal, essay, trial",Word #1919 (noun (m)),o ensaio,core_words ch20 cognate
+"scriere, scris","writing, handwriting",Word #1920 (noun (f)),a escrita,core_words ch20 cognate
+schimb de focuri,"shootout, gunfire",Word #1921 (noun (m)),o tiroteio,core_words ch20 new
+"temă, subiect","theme, topic",Word #1922 (noun (m)),o tema,core_words ch20 cognate
+adaptare,adaptation,Word #1923 (noun (f)),a adaptação,core_words ch20 cognate
+medie,"average, mean",Word #1924 (noun (f)),a média,core_words ch20 cognate
+pompier,firefighter,Word #1925 (noun (m)),o bombeiro,core_words ch20 new
+salariu,"salary, wage",Word #1926 (noun (m)),o salário,core_words ch20 cognate
+rest de bani,change,Word #1927 (noun (m)),o troco,core_words ch20 new
+ieftin,cheap,Word #1928 (adjective),barato,core_words ch20 new
+loial,loyal,Word #1929 (adjective),leal,core_words ch20 cognate
+din fericire,"fortunately, luckily",Word #1930 (adverb),felizmente,core_words ch20 cognate
+"toast, închinare, mic cadou","toast, small gift",Word #1931 (noun (m)),o brinde,core_words ch20 new
+individ,individual,Word #1932 (noun (m)),o indivíduo,core_words ch20 cognate
+sector,sector,Word #1933 (noun (m)),o setor,core_words ch20 cognate
+oficial,officially,Word #1934 (adverb),oficialmente,core_words ch20 cognate
+"lovitură de picior, șut",kick,Word #1935 (noun (m)),o pontapé,core_words ch20 new
+transfer,transfer,Word #1936 (noun (f)),a transferência,core_words ch20 cognate
+"gol, nud","naked, nude",Word #1937 (adjective),nu,core_words ch20 cognate
+trăgaci,trigger,Word #1938 (noun (m)),o gatilho,core_words ch20 new
+"interval, pauză, recreație","interval, break",Word #1939 (noun (m)),o intervalo,core_words ch20 cognate
+"fântână, puț","well, pit, shaft",Word #1940 (noun (m)),o poço,core_words ch20 cognate
+"fundătură, alee îngustă","alley, dead end",Word #1941 (noun (m)),o beco,core_words ch20 new
+insectă,insect,Word #1942 (noun (m)),o inseto,core_words ch20 cognate
+egoist,selfish,Word #1943 (adjective),egoísta,core_words ch20 cognate
+zid,wall,Word #1944 (noun (m)),o muro,core_words ch20 new
+extraterestru,extraterrestrial,Word #1945 (adjective),extraterrestre,core_words ch20 cognate
+"pădure, crâng","woods, forest",Word #1946 (noun (m)),o bosque,core_words ch20 new
+copilărie,childhood,Word #1947 (noun (f)),a infância,core_words ch20 new
+cazinou,casino,Word #1948 (noun (m)),o casino,core_words ch20 cognate
+ostatic,hostage,Word #1949 (noun (m)),o refém,core_words ch20 new
+"marină militară, flotă","navy, fleet",Word #1950 (noun (f)),a armada,core_words ch20 cognate
+alteță,highness,Word #1951 (noun (f)),a alteza,core_words ch20 cognate
+delicios,delicious,Word #1952 (adjective),delicioso,core_words ch20 cognate
+matematică,mathematics,Word #1953 (noun (f)),a matemática,core_words ch20 cognate
+"cent, sutime",cent,Word #1954 (noun (m)),o cêntimo,core_words ch20 cognate
+tron,throne,Word #1955 (noun (m)),o trono,core_words ch20 cognate
+nepot de bunic,grandson,Word #1956 (noun (m)),o neto,core_words ch20 cognate
+capitală,capital city,Word #1957 (noun (f)),a capital,core_words ch20 cognate
+a se plimba,"to stroll, take a walk",Word #1958 (verb),passear,core_words ch20 new
+cicatrice,scar,Word #1959 (noun (f)),a cicatriz,core_words ch20 cognate
+adresă,address,Word #1960 (noun (m)),o endereço,core_words ch20 new
+tensiune,"tension, blood pressure",Word #1961 (noun (f)),a tensão,core_words ch20 cognate
+furios,furious,Word #1962 (adjective),furioso,core_words ch20 cognate
+a organiza,to organize,Word #1963 (verb),organizar,core_words ch20 cognate
+tigru,tiger,Word #1964 (noun (m)),o tigre,core_words ch20 cognate
+"foarte, la nivel înalt","highly, awesome",Word #1965 (adverb),altamente,core_words ch20 new
+ocazie,occasion,Word #1966 (noun (f)),a ocasião,core_words ch20 cognate
+ulei,oil,Word #1967 (noun (m)),o óleo,core_words ch20 cognate
+oxigen,oxygen,Word #1968 (noun (m)),o oxigénio,core_words ch20 cognate
+plastic,plastic,Word #1969 (noun (m)),o plástico,core_words ch20 cognate
+"pictură, vopsea","painting, paint",Word #1970 (noun (f)),a pintura,core_words ch20 cognate
+rudă,relative,Word #1971 (noun (m)),o parente,core_words ch20 false_friend
+"mizerabil, nenorocit","miserable, wretched",Word #1972 (adjective),miserável,core_words ch20 cognate
+invazie,invasion,Word #1973 (noun (f)),a invasão,core_words ch20 cognate
+"placă, indicator, tăbliță","sign, plaque, plate",Word #1974 (noun (f)),a placa,core_words ch20 cognate
+"tufiș, desiș, pădure sălbatică","bush, scrubland, woods",Word #1975 (noun (m)),o mato,core_words ch20 new
+"amintire, suvenir","memory, souvenir",Word #1976 (noun (f)),a recordação,core_words ch20 cognate
+informat,informed,Word #1977 (adjective),informado,core_words ch20 cognate
+"mărturisire, confesiune",confession,Word #1978 (noun (f)),a confissão,core_words ch20 cognate
+existență,existence,Word #1979 (noun (f)),a existência,core_words ch20 cognate
+imediat,immediate,Word #1980 (adjective),imediato,core_words ch20 cognate
+primăvară,spring,Word #1981 (noun (f)),a primavera,core_words ch20 cognate
+"literalmente, la propriu",literally,Word #1982 (adverb),literalmente,core_words ch20 cognate
+junglă,jungle,Word #1983 (noun (f)),a selva,core_words ch20 new
+de acolo,from there,Word #1984 (adverb),dali,core_words ch20 new
+"uniune, unire",union,Word #1985 (noun (f)),a união,core_words ch20 cognate
+nepot de unchi sau mătușă,nephew,Word #1986 (noun (m)),o sobrinho,core_words ch20 new
+"aparență, aspect",appearance,Word #1987 (noun (f)),a aparência,core_words ch20 cognate
+custodie,custody,Word #1988 (noun (f)),a custódia,core_words ch20 cognate
+"totuși, cu toate acestea","however, nevertheless",Word #1989 (conjunction),contudo,core_words ch20 new
+"în principal, mai ales","mainly, principally",Word #1990 (adverb),principalmente,core_words ch20 cognate
+slăbiciune,weakness,Word #1991 (noun (f)),a fraqueza,core_words ch20 new
+"necăsătorit, celibatar","single, unmarried",Word #1992 (adjective),solteiro,core_words ch20 new
+"în spate, în urmă",behind,Word #1993 (adverb),detrás,core_words ch20 new
+a îngropa,to bury,Word #1994 (verb),enterrar,core_words ch20 cognate
+a acoperi,to cover,Word #1995 (verb),cobrir,core_words ch20 cognate
+"a fi într-o relație, a curta","to date, court",Word #1996 (verb),namorar,core_words ch20 new
+concluzie,conclusion,Word #1997 (noun (f)),a conclusão,core_words ch20 cognate
+"a reține, a opri, a deține","to detain, stop, hold",Word #1998 (verb),deter,core_words ch20 cognate
+strategie,strategy,Word #1999 (noun (f)),a estratégia,core_words ch20 cognate
+"a reuni, a aduna","to gather, reunite",Word #2000 (verb),reunir,core_words ch20 cognate
+"a forma, a absolvi","to form, graduate",Word #2001 (verb),formar,core_words ch21 cognate
+"aranjament, reparație","arrangement, repair",Word #2002 (noun (m)),o arranjo,core_words ch21 cognate
+coloană,"column, spine",Word #2003 (noun (f)),a coluna,core_words ch21 cognate
+măr,apple,Word #2004 (noun (f)),a maçã,core_words ch21 new
+urgență,"urgency, emergency room",Word #2005 (noun (f)),a urgência,core_words ch21 cognate
+a lipi,"to glue, stick",Word #2006 (verb),colar,core_words ch21 new
+"exact, precis","precisely, exactly",Word #2007 (adverb),precisamente,core_words ch21 cognate
+"aripă de clădire, flanc","wing, flank",Word #2008 (noun (f)),a ala,core_words ch21 new
+"schemă, plan, combinație","scheme, diagram, plan",Word #2009 (noun (m)),o esquema,core_words ch21 cognate
+candidat,candidate,Word #2010 (noun (m)),o candidato,core_words ch21 cognate
+"tac de biliard, bâtă, toc","cue stick, bat, heel",Word #2011 (noun (m)),o taco,core_words ch21 new
+"prosop, față de masă","towel, tablecloth",Word #2012 (noun (f)),a toalha,core_words ch21 new
+conte,count,Word #2013 (noun (m)),o conde,core_words ch21 cognate
+competiție,competition,Word #2014 (noun (f)),a competição,core_words ch21 cognate
+imaginație,imagination,Word #2015 (noun (f)),a imaginação,core_words ch21 cognate
+"mutare, ofertă, fază","bid, move, play",Word #2016 (noun (m)),o lance,core_words ch21 false_friend
+"actual, prezent","current, present",Word #2017 (adjective),atual,core_words ch21 cognate
+"însă, totuși","however, yet",Word #2018 (conjunction),porém,core_words ch21 new
+"tartă, plăcintă","pie, tart",Word #2019 (noun (f)),a tarte,core_words ch21 cognate
+perimetru,perimeter,Word #2020 (noun (m)),o perímetro,core_words ch21 cognate
+"clasă de elevi, gașcă","class, group, crew",Word #2021 (noun (f)),a turma,core_words ch21 false_friend
+confidențial,confidential,Word #2022 (adjective),confidencial,core_words ch21 cognate
+fraudă,fraud,Word #2023 (noun (f)),a fraude,core_words ch21 cognate
+duș,shower,Word #2024 (noun (m)),o duche,core_words ch21 cognate
+comentariu,comment,Word #2025 (noun (m)),o comentário,core_words ch21 cognate
+industrie,industry,Word #2026 (noun (f)),a indústria,core_words ch21 cognate
+vrăjitor,"wizard, sorcerer",Word #2027 (noun (m)),o feiticeiro,core_words ch21 new
+"a împărți, a diviza","to divide, share",Word #2028 (verb),dividir,core_words ch21 cognate
+"a învinge, a înfrânge",to defeat,Word #2029 (verb),derrotar,core_words ch21 new
+asemănător,"similar, alike",Word #2030 (adjective),parecido,core_words ch21 new
+invizibil,invisible,Word #2031 (adjective),invisível,core_words ch21 cognate
+golf,golf,Word #2032 (noun (m)),o golfe,core_words ch21 cognate
+galben,yellow,Word #2033 (adjective),amarelo,core_words ch21 new
+probabilitate,probability,Word #2034 (noun (f)),a probabilidade,core_words ch21 cognate
+a binecuvânta,to bless,Word #2035 (verb),abençoar,core_words ch21 new
+aliat,ally,Word #2036 (noun (m)),o aliado,core_words ch21 cognate
+a ignora,to ignore,Word #2037 (verb),ignorar,core_words ch21 cognate
+"împușcătură, foc de armă","shot, gunshot",Word #2038 (noun (m)),o disparo,core_words ch21 new
+atent,"attentive, alert",Word #2039 (adjective),atento,core_words ch21 cognate
+structură,structure,Word #2040 (noun (f)),a estrutura,core_words ch21 cognate
+"ofensă, jignire","offense, insult",Word #2041 (noun (f)),a ofensa,core_words ch21 cognate
+"chirie, venit, dantelă","rent, income, lace",Word #2042 (noun (f)),a renda,core_words ch21 new
+simptom,symptom,Word #2043 (noun (m)),o sintoma,core_words ch21 cognate
+"a modifica, a schimba","to alter, change",Word #2044 (verb),alterar,core_words ch21 cognate
+pușcă,"rifle, shotgun",Word #2045 (noun (f)),a espingarda,core_words ch21 new
+a sincroniza,to synchronize,Word #2046 (verb),sincronizar,core_words ch21 cognate
+impact,impact,Word #2047 (noun (m)),o impacto,core_words ch21 cognate
+influență,influence,Word #2048 (noun (f)),a influência,core_words ch21 cognate
+"convins, îngâmfat","convinced, conceited",Word #2049 (adjective),convencido,core_words ch21 cognate
+a rezista,to resist,Word #2050 (verb),resistir,core_words ch21 cognate
+bazat,based,Word #2051 (adjective),baseado,core_words ch21 cognate
+tehnic,technically,Word #2052 (adverb),tecnicamente,core_words ch21 cognate
+naștere,"childbirth, delivery",Word #2053 (noun (m)),o parto,core_words ch21 false_friend
+sezon,season,Word #2054 (noun (f)),a temporada,core_words ch21 new
+republică,republic,Word #2055 (noun (f)),a república,core_words ch21 cognate
+a elimina,to eliminate,Word #2056 (verb),eliminar,core_words ch21 cognate
+păianjen,spider,Word #2057 (noun (f)),a aranha,core_words ch21 new
+covor,"rug, carpet",Word #2058 (noun (m)),o tapete,core_words ch21 false_friend
+whisky,whiskey,Word #2059 (noun (m)),o uísque,core_words ch21 cognate
+verișoară,female cousin,Word #2060 (noun (f)),a prima,core_words ch21 false_friend
+conspirație,conspiracy,Word #2061 (noun (f)),a conspiração,core_words ch21 cognate
+rar,rare,Word #2062 (adjective),raro,core_words ch21 cognate
+"târg, piață","fair, market",Word #2063 (noun (f)),a feira,core_words ch21 new
+"a desena, a proiecta","to draw, design",Word #2064 (verb),desenhar,core_words ch21 cognate
+a asasina,"to murder, assassinate",Word #2065 (verb),assassinar,core_words ch21 cognate
+gândac de bucătărie,cockroach,Word #2066 (noun (f)),a barata,core_words ch21 new
+medalie,medal,Word #2067 (noun (f)),a medalha,core_words ch21 cognate
+combinație,combination,Word #2068 (noun (f)),a combinação,core_words ch21 cognate
+ac,needle,Word #2069 (noun (f)),a agulha,core_words ch21 new
+a invada,to invade,Word #2070 (verb),invadir,core_words ch21 cognate
+stabil,stable,Word #2071 (adjective),estável,core_words ch21 cognate
+planificat,planned,Word #2072 (adjective),planeado,core_words ch21 cognate
+"deceniu, decadă",decade,Word #2073 (noun (f)),a década,core_words ch21 cognate
+religie,religion,Word #2074 (noun (f)),a religião,core_words ch21 cognate
+"relație, legătură",relationship,Word #2075 (noun (m)),o relacionamento,core_words ch21 cognate
+"propriu-zis, chiar","properly, strictly",Word #2076 (adverb),propriamente,core_words ch21 cognate
+"friptură, biftec",steak,Word #2077 (noun (m)),o bife,core_words ch21 cognate
+personalitate,personality,Word #2078 (noun (f)),a personalidade,core_words ch21 cognate
+"fruct, fructe",fruit,Word #2079 (noun (f)),a fruta,core_words ch21 cognate
+inconștient,unconscious,Word #2080 (adjective),inconsciente,core_words ch21 cognate
+"păstor, pastor","shepherd, pastor",Word #2081 (noun (m)),o pastor,core_words ch21 cognate
+"tavan, acoperiș","ceiling, roof",Word #2082 (noun (m)),o teto,core_words ch21 new
+"eveniment, întâmplare","event, happening",Word #2083 (noun (m)),o acontecimento,core_words ch21 new
+vizual,visual,Word #2084 (adjective),visual,core_words ch21 cognate
+"a însoți, a acompania",to accompany,Word #2085 (verb),acompanhar,core_words ch21 cognate
+septembrie,September,Word #2086 (noun (m)),o setembro,core_words ch21 cognate
+"lance, suliță","spear, lance",Word #2087 (noun (f)),a lança,core_words ch21 cognate
+unt,butter,Word #2088 (noun (f)),a manteiga,core_words ch21 new
+"administrație, conducere","administration, management",Word #2089 (noun (f)),a administração,core_words ch21 cognate
+"grozav, extraordinar","awesome, great",Word #2090 (adjective),bestial,core_words ch21 false_friend
+"etaj, podea","floor, storey",Word #2091 (noun (m)),o piso,core_words ch21 new
+"posibil, eventual",possibly,Word #2092 (adverb),possivelmente,core_words ch21 cognate
+interogatoriu,interrogation,Word #2093 (noun (m)),o interrogatório,core_words ch21 cognate
+portocală,orange,Word #2094 (noun (f)),a laranja,core_words ch21 new
+"greață, scârbă","disgust, nausea",Word #2095 (noun (m)),o nojo,core_words ch21 new
+"firmă, companie","firm, company",Word #2096 (noun (f)),a firma,core_words ch21 cognate
+a vota,to vote,Word #2097 (verb),votar,core_words ch21 cognate
+"obișnuit, uzual","usual, habitual",Word #2098 (adjective),habitual,core_words ch21 cognate
+fizic,physical,Word #2099 (adjective),físico,core_words ch21 cognate
+"paznic, veghe","watchman, lookout",Word #2100 (noun (m)),o vigia,core_words ch21 cognate
+"noțiune, idee","notion, idea",Word #2101 (noun (f)),a noção,core_words ch22 cognate
+"expoziție, expunere","exhibition, exposure",Word #2102 (noun (f)),a exposição,core_words ch22 cognate
+"a vindeca, a trata","to cure, to heal",Word #2103 (verb),curar,core_words ch22 new
+"a obliga, a forța","to force, to oblige",Word #2104 (verb),obrigar,core_words ch22 cognate
+"amabil, drăguț","kind, amiable",Word #2105 (adjective),amável,core_words ch22 cognate
+"expert, specialist","expert, specialist",Word #2106 (noun (m)),o perito,core_words ch22 new
+a nega,to deny,Word #2107 (verb),negar,core_words ch22 cognate
+"culcat, întins",lying down,Word #2108 (adjective),deitado,core_words ch22 new
+"limbaj, limbă","language, speech",Word #2109 (noun (f)),a linguagem,core_words ch22 cognate
+ritual,ritual,Word #2110 (noun (m)),o ritual,core_words ch22 cognate
+tun,cannon,Word #2111 (noun (m)),o canhão,core_words ch22 new
+cocaină,cocaine,Word #2112 (noun (f)),a cocaína,core_words ch22 cognate
+"a ghida, a conduce","to guide, to drive",Word #2113 (verb),guiar,core_words ch22 cognate
+"detenție, reținere","detention, arrest",Word #2114 (noun (f)),a detenção,core_words ch22 cognate
+"mărturie, declarație","testimony, statement",Word #2115 (noun (m)),o depoimento,core_words ch22 new
+"a învinovăți, a da vina",to blame,Word #2116 (verb),culpar,core_words ch22 cognate
+"leziune, rană","injury, lesion",Word #2117 (noun (f)),a lesão,core_words ch22 cognate
+rucsac,backpack,Word #2118 (noun (f)),a mochila,core_words ch22 new
+"colet, comandă","parcel, order",Word #2119 (noun (f)),a encomenda,core_words ch22 cognate
+prezentare,"presentation, introduction",Word #2120 (noun (f)),a apresentação,core_words ch22 cognate
+"noroi, nămol",mud,Word #2121 (noun (f)),a lama,core_words ch22 false_friend
+radiație,radiation,Word #2122 (noun (f)),a radiação,core_words ch22 cognate
+"extraterestru, străin",alien,Word #2123 (adjective),alienígena,core_words ch22 new
+"franc, sincer","frank, candid",Word #2124 (adjective),franco,core_words ch22 cognate
+complex,complex,Word #2125 (adjective),complexo,core_words ch22 cognate
+cimitir,cemetery,Word #2126 (noun (m)),o cemitério,core_words ch22 cognate
+"formare, pregătire","training, formation",Word #2127 (noun (f)),a formação,core_words ch22 cognate
+organ,organ,Word #2128 (noun (m)),o órgão,core_words ch22 cognate
+"colină, deal",hill,Word #2129 (noun (f)),a colina,core_words ch22 cognate
+ambasador,ambassador,Word #2130 (noun (m)),o embaixador,core_words ch22 cognate
+drogat,"drugged, high",Word #2131 (adjective),drogado,core_words ch22 cognate
+vânzător,"seller, salesperson",Word #2132 (noun (m)),o vendedor,core_words ch22 cognate
+"îndepărtat, distant","distant, far",Word #2133 (adjective),distante,core_words ch22 cognate
+"privire scurtă, aruncătură de ochi","glance, quick look",Word #2134 (noun (f)),a olhadela,core_words ch22 new
+baseball,baseball,Word #2135 (noun (m)),o basebol,core_words ch22 cognate
+"a aranja, a face ordine","to tidy up, to arrange",Word #2136 (verb),arrumar,core_words ch22 new
+fascinant,fascinating,Word #2137 (adjective),fascinante,core_words ch22 cognate
+a recunoaște,to recognize,Word #2138 (verb),reconhecer,core_words ch22 cognate
+vicepreședinte,vice president,Word #2139 (noun (m)),o vice-presidente,core_words ch22 cognate
+condiționat,conditional,Word #2140 (adjective),condicional,core_words ch22 cognate
+"considerat, stimat","considered, esteemed",Word #2141 (adjective),considerado,core_words ch22 cognate
+vital,vital,Word #2142 (adjective),vital,core_words ch22 cognate
+"direcție, curs","course, direction",Word #2143 (noun (m)),o rumo,core_words ch22 new
+"a atinge, a ajunge la","to reach, to achieve",Word #2144 (verb),alcançar,core_words ch22 new
+beat,drunk,Word #2145 (adjective),bêbedo,core_words ch22 new
+motel,motel,Word #2146 (noun (m)),o motel,core_words ch22 cognate
+albină,bee,Word #2147 (noun (f)),a abelha,core_words ch22 new
+"recunoaștere, recunoștință","recognition, gratitude",Word #2148 (noun (m)),o reconhecimento,core_words ch22 cognate
+"scenariu, decor","scenario, scenery",Word #2149 (noun (m)),o cenário,core_words ch22 cognate
+recunoscător,grateful,Word #2150 (adjective),grato,core_words ch22 new
+"amintire, suvenir","memory, souvenir",Word #2151 (noun (f)),a lembrança,core_words ch22 new
+"teroare, groază",terror,Word #2152 (noun (m)),o terror,core_words ch22 cognate
+sicriu,coffin,Word #2153 (noun (m)),o caixão,core_words ch22 new
+spaniol,Spanish,Word #2154 (adjective),espanhol,core_words ch22 cognate
+răpire,"kidnapping, abduction",Word #2155 (noun (m)),o rapto,core_words ch22 cognate
+al cărui,whose,Word #2156 (pronoun),cujo,core_words ch22 new
+împrumut,loan,Word #2157 (noun (m)),o empréstimo,core_words ch22 cognate
+revoluție,revolution,Word #2158 (noun (f)),a revolução,core_words ch22 cognate
+trib,tribe,Word #2159 (noun (f)),a tribo,core_words ch22 cognate
+solar,solar,Word #2160 (adjective),solar,core_words ch22 cognate
+naștere,birth,Word #2161 (noun (m)),o nascimento,core_words ch22 cognate
+ars,"burned, burnt",Word #2162 (adjective),queimado,core_words ch22 new
+caritate,charity,Word #2163 (noun (f)),a caridade,core_words ch22 cognate
+"bară, baton",bar,Word #2164 (noun (f)),a barra,core_words ch22 cognate
+"solitar, singuratic","solitary, lonely",Word #2165 (adjective),solitário,core_words ch22 cognate
+"audiție, auz","hearing, audition",Word #2166 (noun (f)),a audição,core_words ch22 cognate
+colecție,collection,Word #2167 (noun (f)),a coleção,core_words ch22 cognate
+abandonat,abandoned,Word #2168 (adjective),abandonado,core_words ch22 cognate
+comisar,commissioner,Word #2169 (noun (m)),o comissário,core_words ch22 cognate
+respirație,"breathing, respiration",Word #2170 (noun (f)),a respiração,core_words ch22 cognate
+genial,"brilliant, genius",Word #2171 (adjective),genial,core_words ch22 cognate
+conflict,conflict,Word #2172 (noun (m)),o conflito,core_words ch22 cognate
+amiral,admiral,Word #2173 (noun (m)),o almirante,core_words ch22 cognate
+infecție,infection,Word #2174 (noun (f)),a infeção,core_words ch22 cognate
+"loc vacant, val","vacancy, wave",Word #2175 (noun (f)),a vaga,core_words ch22 false_friend
+"manual, ghid","manual, handbook",Word #2176 (noun (m)),o manual,core_words ch22 cognate
+lamă,blade,Word #2177 (noun (f)),a lâmina,core_words ch22 cognate
+supraviețuire,survival,Word #2178 (noun (f)),a sobrevivência,core_words ch22 cognate
+"gravitație, gravitate","gravity, seriousness",Word #2179 (noun (f)),a gravidade,core_words ch22 cognate
+petrol,"oil, petroleum",Word #2180 (noun (m)),o petróleo,core_words ch22 cognate
+practică,practice,Word #2181 (noun (f)),a prática,core_words ch22 cognate
+psihopat,psychopath,Word #2182 (noun (m)),o psicopata,core_words ch22 cognate
+coordonată,coordinate,Word #2183 (noun (f)),a coordenada,core_words ch22 cognate
+"presimțire, bănuială","hunch, guess",Word #2184 (noun (m)),o palpite,core_words ch22 new
+"captivant, incitant",exciting,Word #2185 (adjective),excitante,core_words ch22 cognate
+academie,academy,Word #2186 (noun (f)),a academia,core_words ch22 cognate
+recepție,reception,Word #2187 (noun (f)),a receção,core_words ch22 cognate
+lux,luxury,Word #2188 (noun (m)),o luxo,core_words ch22 cognate
+chimie,chemistry,Word #2189 (noun (f)),a química,core_words ch22 cognate
+biscuit,"biscuit, cookie",Word #2190 (noun (m)),o biscoito,core_words ch22 cognate
+"de obicei, în general","usually, generally",Word #2191 (adverb),geralmente,core_words ch22 cognate
+mușchi,muscle,Word #2192 (noun (m)),o músculo,core_words ch22 cognate
+senzual,sensual,Word #2193 (adjective),sensual,core_words ch22 cognate
+submarin,submarine,Word #2194 (noun (m)),o submarino,core_words ch22 cognate
+cravată,necktie,Word #2195 (noun (f)),a gravata,core_words ch22 cognate
+"infantil, de copii","childish, children's",Word #2196 (adjective),infantil,core_words ch22 cognate
+rugăciune,prayer,Word #2197 (noun (f)),a oração,core_words ch22 new
+"diavol, drac","devil, demon",Word #2198 (noun (m)),o demo,core_words ch22 cognate
+inițial,initial,Word #2199 (adjective),inicial,core_words ch22 cognate
+secundar,secondary,Word #2200 (adjective),secundário,core_words ch22 cognate
+"a expedia, a rezolva repede","to dispatch, to hurry",Word #2201 (verb),despachar,core_words ch23 new
+disperat,desperate,Word #2202 (adjective),desesperado,core_words ch23 cognate
+oțel,steel,Word #2203 (noun (m)),o aço,core_words ch23 new
+"escadron, echipă","squad, squadron",Word #2204 (noun (m)),o esquadrão,core_words ch23 cognate
+"neplăcut, dezagreabil",unpleasant,Word #2205 (adjective),desagradável,core_words ch23 cognate
+protejat,protected,Word #2206 (adjective),protegido,core_words ch23 cognate
+"odihnă, repaus",rest,Word #2207 (noun (m)),o descanso,core_words ch23 new
+doză,dose,Word #2208 (noun (f)),a dose,core_words ch23 cognate
+elegant,elegant,Word #2209 (adjective),elegante,core_words ch23 cognate
+luptător,"fighter, wrestler",Word #2210 (noun (m)),o lutador,core_words ch23 cognate
+"jalnic, patetic","pathetic, pitiful",Word #2211 (adjective),patético,core_words ch23 false_friend
+hemoragie,"hemorrhage, bleeding",Word #2212 (noun (f)),a hemorragia,core_words ch23 cognate
+craniu,skull,Word #2213 (noun (m)),o crânio,core_words ch23 cognate
+mormânt,"tomb, grave",Word #2214 (noun (m)),o túmulo,core_words ch23 new
+sală de fitness,gym,Word #2215 (noun (m)),o ginásio,core_words ch23 false_friend
+ascunzătoare,hiding place,Word #2216 (noun (m)),o esconderijo,core_words ch23 new
+excelență,excellence,Word #2217 (noun (f)),a excelência,core_words ch23 cognate
+picătură,drop,Word #2218 (noun (f)),a gota,core_words ch23 new
+pată,"stain, spot",Word #2219 (noun (f)),a mancha,core_words ch23 new
+vierme,worm,Word #2220 (noun (m)),o verme,core_words ch23 cognate
+numărătoare,"count, countdown",Word #2221 (noun (f)),a contagem,core_words ch23 new
+senzor,sensor,Word #2222 (noun (m)),o sensor,core_words ch23 cognate
+"materie, subiect","matter, subject",Word #2223 (noun (f)),a matéria,core_words ch23 cognate
+"sincer, onest",honestly,Word #2224 (adverb),honestamente,core_words ch23 cognate
+"mânie, furie","wrath, anger",Word #2225 (noun (f)),a ira,core_words ch23 new
+cort,tent,Word #2226 (noun (f)),a tenda,core_words ch23 new
+extraordinar,extraordinary,Word #2227 (adjective),extraordinário,core_words ch23 cognate
+emoțional,emotional,Word #2228 (adjective),emocional,core_words ch23 cognate
+"pierdut, rătăcit",lost,Word #2229 (adjective),perdido,core_words ch23 cognate
+rezonabil,reasonable,Word #2230 (adjective),razoável,core_words ch23 cognate
+"taxă, rată","fee, rate, tax",Word #2231 (noun (f)),a taxa,core_words ch23 cognate
+"cupă, trofeu","cup, goblet, trophy",Word #2232 (noun (f)),a taça,core_words ch23 new
+garanție,"guarantee, warranty",Word #2233 (noun (f)),a garantia,core_words ch23 cognate
+"proprietară, stăpână","owner, mistress",Word #2234 (noun (f)),a dona,core_words ch23 cognate
+"gardian, păzitor",guardian,Word #2235 (noun (m)),o guardião,core_words ch23 cognate
+frigider,"refrigerator, fridge",Word #2236 (noun (m)),o frigorífico,core_words ch23 cognate
+"uscat, sec",dry,Word #2237 (adjective),seco,core_words ch23 cognate
+a comunica,to communicate,Word #2238 (verb),comunicar,core_words ch23 cognate
+a se distra,to have fun,Word #2239 (verb),divertir-se,core_words ch23 new
+controlat,controlled,Word #2240 (adjective),controlado,core_words ch23 cognate
+tatuaj,tattoo,Word #2241 (noun (f)),a tatuagem,core_words ch23 cognate
+consultație,"consultation, appointment",Word #2242 (noun (f)),a consulta,core_words ch23 cognate
+pușcaș marin,"marine, fusilier",Word #2243 (noun (m)),o fuzileiro,core_words ch23 cognate
+"a practica, a exersa",to practice,Word #2244 (verb),praticar,core_words ch23 cognate
+"împrejurime, jur","surroundings, around",Word #2245 (noun (m)),o redor,core_words ch23 new
+cu adevărat,truly,Word #2246 (adverb),verdadeiramente,core_words ch23 cognate
+instrument,instrument,Word #2247 (noun (m)),o instrumento,core_words ch23 cognate
+secretar,secretary,Word #2248 (noun (m)),o secretário,core_words ch23 cognate
+doliu,mourning,Word #2249 (noun (m)),o luto,core_words ch23 false_friend
+capitol,chapter,Word #2250 (noun (m)),o capítulo,core_words ch23 cognate
+cristal,crystal,Word #2251 (noun (m)),o cristal,core_words ch23 cognate
+"onorată instanță, judecător",your honor,Word #2252 (noun (m)),o meritíssimo,core_words ch23 cognate
+personaj,character,Word #2253 (noun (f)),a personagem,core_words ch23 cognate
+"a avea chef, a pofti","to feel like, to crave",Word #2254 (verb),apetecer,core_words ch23 new
+iulie,July,Word #2255 (noun (m)),o julho,core_words ch23 cognate
+investiție,investment,Word #2256 (noun (m)),o investimento,core_words ch23 cognate
+"a urzi, a pune la cale","to plot, to scheme",Word #2257 (verb),tramar,core_words ch23 new
+"a suporta, a îndura","to bear, to endure",Word #2258 (verb),suportar,core_words ch23 cognate
+"criminal, penal",criminal,Word #2259 (adjective),criminal,core_words ch23 cognate
+populație,population,Word #2260 (noun (f)),a população,core_words ch23 cognate
+"fundă, legătură, laț","bow, tie, bond",Word #2261 (noun (m)),o laço,core_words ch23 cognate
+"a implica, a înfășura","to involve, to wrap",Word #2262 (verb),envolver,core_words ch23 cognate
+district,district,Word #2263 (noun (m)),o distrito,core_words ch23 cognate
+"preferat, favorit","favorite, preferred",Word #2264 (adjective),preferido,core_words ch23 cognate
+circ,circus,Word #2265 (noun (m)),o circo,core_words ch23 cognate
+eliberat,"freed, released",Word #2266 (adjective),libertado,core_words ch23 cognate
+congres,congress,Word #2267 (noun (m)),o congresso,core_words ch23 cognate
+pian,piano,Word #2268 (noun (m)),o piano,core_words ch23 cognate
+"a înlocui, a substitui","to replace, to substitute",Word #2269 (verb),substituir,core_words ch23 cognate
+pitic,dwarf,Word #2270 (noun (m)),o anão,core_words ch23 new
+a leșina,to faint,Word #2271 (verb),desmaiar,core_words ch23 new
+"a se întâmpla, a avea loc","to occur, to happen",Word #2272 (verb),ocorrer,core_words ch23 new
+genă,gene,Word #2273 (noun (m)),o gene,core_words ch23 cognate
+a tremura,"to tremble, to shake",Word #2274 (verb),tremer,core_words ch23 cognate
+"agendă, program","agenda, planner",Word #2275 (noun (f)),a agenda,core_words ch23 cognate
+"zid, meterez","wall, rampart",Word #2276 (noun (f)),a muralha,core_words ch23 new
+colonie,colony,Word #2277 (noun (f)),a colónia,core_words ch23 cognate
+rutină,routine,Word #2278 (noun (f)),a rotina,core_words ch23 cognate
+palmă,palm,Word #2279 (noun (f)),a palma,core_words ch23 cognate
+"intimitate, confidențialitate",privacy,Word #2280 (noun (f)),a privacidade,core_words ch23 new
+a merita,to deserve,Word #2281 (verb),merecer,core_words ch23 cognate
+"antrenat, instruit",trained,Word #2282 (adjective),treinado,core_words ch23 new
+a reprezenta,to represent,Word #2283 (verb),representar,core_words ch23 cognate
+a se apropia,to approach,Word #2284 (verb),aproximar-se,core_words ch23 cognate
+a răpi,to kidnap,Word #2285 (verb),raptar,core_words ch23 cognate
+născut,born,Word #2286 (adjective),nascido,core_words ch23 cognate
+dublu,double,Word #2287 (noun (m)),o dobro,core_words ch23 cognate
+radar,radar,Word #2288 (noun (m)),o radar,core_words ch23 cognate
+"milă, îndurare",mercy,Word #2289 (noun (f)),a misericórdia,core_words ch23 new
+"a risipi, a irosi",to waste,Word #2290 (verb),desperdiçar,core_words ch23 new
+chirurg,surgeon,Word #2291 (noun (m)),o cirurgião,core_words ch23 cognate
+alegere,choice,Word #2292 (noun (f)),a escolha,core_words ch23 new
+motocicletă,"motorcycle, motorbike",Word #2293 (noun (f)),a mota,core_words ch23 new
+"scară, escală","scale, stopover",Word #2294 (noun (f)),a escala,core_words ch23 cognate
+ficat,liver,Word #2295 (noun (m)),o fígado,core_words ch23 cognate
+rață,duck,Word #2296 (noun (m)),o pato,core_words ch23 false_friend
+fustă,skirt,Word #2297 (noun (f)),a saia,core_words ch23 new
+clasic,"classic, classical",Word #2298 (adjective),clássico,core_words ch23 cognate
+"țintă, cătare","aim, sight",Word #2299 (noun (f)),a mira,core_words ch23 false_friend
+"aliment, hrană","food, nourishment",Word #2300 (noun (m)),o alimento,core_words ch23 cognate
+"conducere, condus","driving, conduct",Word #2301 (noun (f)),a condução,core_words ch24 cognate
+economie,"economy, savings",Word #2302 (noun (f)),a economia,core_words ch24 cognate
+inginer,engineer,Word #2303 (noun (m)),o engenheiro,core_words ch24 cognate
+ambasadă,embassy,Word #2304 (noun (f)),a embaixada,core_words ch24 cognate
+voluntar,"voluntary, volunteer",Word #2305 (adjective),voluntário,core_words ch24 cognate
+a îndrăzni,to dare,Word #2306 (verb),atrever-se,core_words ch24 new
+"oroare, groază",horror,Word #2307 (noun (m)),o horror,core_words ch24 cognate
+"a utiliza, a folosi","to use, to utilize",Word #2308 (verb),utilizar,core_words ch24 cognate
+"creștere, mărire","increase, raise",Word #2309 (noun (m)),o aumento,core_words ch24 new
+labă,paw,Word #2310 (noun (f)),a pata,core_words ch24 false_friend
+elefant,elephant,Word #2311 (noun (m)),o elefante,core_words ch24 cognate
+unghi,angle,Word #2312 (noun (m)),o ângulo,core_words ch24 cognate
+salată,salad,Word #2313 (noun (f)),a salada,core_words ch24 cognate
+văduvă,widow,Word #2314 (noun (f)),a viúva,core_words ch24 cognate
+rachetă militară,missile,Word #2315 (noun (m)),o míssil,core_words ch24 new
+profesie,profession,Word #2316 (noun (f)),a profissão,core_words ch24 cognate
+tortură,torture,Word #2317 (noun (f)),a tortura,core_words ch24 cognate
+țeavă,"pipe, gun barrel",Word #2318 (noun (m)),o cano,core_words ch24 false_friend
+obligație,obligation,Word #2319 (noun (f)),a obrigação,core_words ch24 cognate
+fugar,fugitive,Word #2320 (noun (m)),o fugitivo,core_words ch24 cognate
+sugestie,suggestion,Word #2321 (noun (f)),a sugestão,core_words ch24 cognate
+"ușor, blând","light, mild",Word #2322 (adjective),leve,core_words ch24 new
+execuție,execution,Word #2323 (noun (f)),a execução,core_words ch24 cognate
+chimic,chemical,Word #2324 (adjective),químico,core_words ch24 cognate
+"suav, fin","smooth, soft, gentle",Word #2325 (adjective),suave,core_words ch24 cognate
+iluzie,illusion,Word #2326 (noun (f)),a ilusão,core_words ch24 cognate
+"margine, mal","edge, brink, shore",Word #2327 (noun (f)),a beira,core_words ch24 false_friend
+"rănit sufletește, supărat","hurt, offended",Word #2328 (adjective),magoado,core_words ch24 new
+poem,poem,Word #2329 (noun (m)),o poema,core_words ch24 cognate
+sămânță,seed,Word #2330 (noun (f)),a semente,core_words ch24 cognate
+tumoare,tumor,Word #2331 (noun (m)),o tumor,core_words ch24 cognate
+curbă,"curve, bend",Word #2332 (noun (f)),a curva,core_words ch24 cognate
+senat,senate,Word #2333 (noun (m)),o senado,core_words ch24 cognate
+descriere,description,Word #2334 (noun (f)),a descrição,core_words ch24 cognate
+cincisprezece,fifteen,Word #2335 (numeral),quinze,core_words ch24 cognate
+"conduită, comportament","conduct, behavior",Word #2336 (noun (f)),a conduta,core_words ch24 cognate
+a înarma,to arm,Word #2337 (verb),armar,core_words ch24 cognate
+"a realiza, a îndeplini","to carry out, achieve",Word #2338 (verb),realizar,core_words ch24 cognate
+"vestigiu, urmă","trace, vestige",Word #2339 (noun (m)),o vestígio,core_words ch24 cognate
+mexican,Mexican,Word #2340 (adjective),mexicano,core_words ch24 cognate
+interzis,"forbidden, prohibited",Word #2341 (adjective),proibido,core_words ch24 new
+insignă,badge,Word #2342 (noun (m)),o distintivo,core_words ch24 false_friend
+"succes, reușită",success,Word #2343 (noun (m)),o êxito,core_words ch24 new
+global,global,Word #2344 (adjective),global,core_words ch24 cognate
+campionat,championship,Word #2345 (noun (m)),o campeonato,core_words ch24 cognate
+cadă,bathtub,Word #2346 (noun (f)),a banheira,core_words ch24 new
+"a economisi, a cruța","to save, spare",Word #2347 (verb),poupar,core_words ch24 new
+"a răspândi, a împrăștia","to spread, scatter",Word #2348 (verb),espalhar,core_words ch24 new
+"a depăși, a învinge","to overcome, surpass",Word #2349 (verb),superar,core_words ch24 cognate
+"tont, amețit","silly, dizzy",Word #2350 (adjective),tonto,core_words ch24 cognate
+"oprit, nemișcat","stopped, still",Word #2351 (adjective),parado,core_words ch24 new
+"a doborî, a dărâma","to knock down, overthrow",Word #2352 (verb),derrubar,core_words ch24 new
+"dependent, obsedat","addicted, hooked",Word #2353 (adjective),viciado,core_words ch24 false_friend
+cuib,nest,Word #2354 (noun (m)),o ninho,core_words ch24 new
+"gheară, determinare","claw, grit",Word #2355 (noun (f)),a garra,core_words ch24 new
+publicitate,"advertising, publicity",Word #2356 (noun (f)),a publicidade,core_words ch24 cognate
+"pumn, manșetă","fist, cuff",Word #2357 (noun (m)),o punho,core_words ch24 cognate
+"lent, încet",slow,Word #2358 (adjective),lento,core_words ch24 cognate
+a cuceri,"to conquer, win over",Word #2359 (verb),conquistar,core_words ch24 cognate
+"rămas, restant",remaining,Word #2360 (adjective),restante,core_words ch24 cognate
+"sincer, deschis",frankly,Word #2361 (adverb),francamente,core_words ch24 cognate
+geamăn,twin,Word #2362 (adjective),gémeo,core_words ch24 cognate
+reverend,reverend,Word #2363 (noun (m)),o reverendo,core_words ch24 cognate
+sentință,"sentence, verdict",Word #2364 (noun (f)),a sentença,core_words ch24 cognate
+lovitură de pumn,punch,Word #2365 (noun (m)),o murro,core_words ch24 new
+circuit,circuit,Word #2366 (noun (m)),o circuito,core_words ch24 cognate
+a examina,to examine,Word #2367 (verb),examinar,core_words ch24 cognate
+"borcan, flacon","jar, bottle, vial",Word #2368 (noun (m)),o frasco,core_words ch24 new
+"desigur, în mod natural",naturally,Word #2369 (adverb),naturalmente,core_words ch24 cognate
+curiozitate,curiosity,Word #2370 (noun (f)),a curiosidade,core_words ch24 cognate
+"a enerva, a deranja","to annoy, bother",Word #2371 (verb),chatear,core_words ch24 new
+"legat de, asociat",related,Word #2372 (adjective),relacionado,core_words ch24 cognate
+luni,Monday,Word #2373 (noun (f)),a segunda-feira,core_words ch24 new
+avocată,female lawyer,Word #2374 (noun (f)),a advogada,core_words ch24 cognate
+"număr de înmatriculare, înscriere","license plate, enrollment",Word #2375 (noun (f)),a matrícula,core_words ch24 cognate
+curcan,turkey,Word #2376 (noun (m)),o peru,core_words ch24 new
+"păpușă, figurină","doll, puppet, figure",Word #2377 (noun (m)),o boneco,core_words ch24 new
+jurământ,oath,Word #2378 (noun (m)),o juramento,core_words ch24 cognate
+asemănător,similar,Word #2379 (adjective),semelhante,core_words ch24 cognate
+impresionat,impressed,Word #2380 (adjective),impressionado,core_words ch24 cognate
+inferior,"inferior, lower",Word #2381 (adjective),inferior,core_words ch24 cognate
+sincronizare,"synchronization, timing",Word #2382 (noun (f)),a sincronização,core_words ch24 cognate
+treaz,awake,Word #2383 (adjective),acordado,core_words ch24 new
+a anunța,to announce,Word #2384 (verb),anunciar,core_words ch24 cognate
+tristețe,sadness,Word #2385 (noun (f)),a tristeza,core_words ch24 cognate
+a captura,to capture,Word #2386 (verb),capturar,core_words ch24 cognate
+tornadă,tornado,Word #2387 (noun (m)),o tornado,core_words ch24 cognate
+"a mișca, a muta",to move,Word #2388 (verb),mover,core_words ch24 new
+a ordona,"to order, command",Word #2389 (verb),ordenar,core_words ch24 cognate
+"secvență, continuare","sequence, sequel",Word #2390 (noun (f)),a sequência,core_words ch24 cognate
+impuls,impulse,Word #2391 (noun (m)),o impulso,core_words ch24 cognate
+grenadă,grenade,Word #2392 (noun (f)),a granada,core_words ch24 cognate
+muscă,fly,Word #2393 (noun (f)),a mosca,core_words ch24 cognate
+"elogiu, laudă","compliment, praise",Word #2394 (noun (m)),o elogio,core_words ch24 cognate
+minister,ministry,Word #2395 (noun (m)),o ministério,core_words ch24 cognate
+duce,duke,Word #2396 (noun (m)),o duque,core_words ch24 cognate
+"iubit, drag",beloved,Word #2397 (adjective),amado,core_words ch24 new
+presimțire,"premonition, hunch",Word #2398 (noun (m)),o pressentimento,core_words ch24 cognate
+"strâmt, strâns","tight, narrow",Word #2399 (adjective),apertado,core_words ch24 new
+consilier,"adviser, counselor",Word #2400 (noun (m)),o conselheiro,core_words ch24 cognate
+a umple,to fill,Word #2401 (verb),encher,core_words ch25 cognate
+biscuit,"biscuit, cookie",Word #2402 (noun (f)),a bolacha,core_words ch25 new
+prețios,precious,Word #2403 (adjective),precioso,core_words ch25 cognate
+istoric,"historical, historic",Word #2404 (adjective),histórico,core_words ch25 cognate
+evaluare,"evaluation, assessment",Word #2405 (noun (f)),a avaliação,core_words ch25 cognate
+a rămâne,"to remain, stay",Word #2406 (verb),permanecer,core_words ch25 new
+"răsărit, zori","dawn, daybreak",Word #2407 (noun (m)),o amanhecer,core_words ch25 new
+magnific,magnificent,Word #2408 (adjective),magnífico,core_words ch25 cognate
+nerv,nerve,Word #2409 (noun (m)),o nervo,core_words ch25 cognate
+actriță,actress,Word #2410 (noun (f)),a atriz,core_words ch25 cognate
+eternitate,eternity,Word #2411 (noun (f)),a eternidade,core_words ch25 cognate
+invidie,envy,Word #2412 (noun (f)),a inveja,core_words ch25 cognate
+vite,"cattle, livestock",Word #2413 (noun (m)),o gado,core_words ch25 new
+"grecesc, grec",Greek,Word #2414 (adjective),grego,core_words ch25 cognate
+"hârțogărie, acte",paperwork,Word #2415 (noun (f)),a papelada,core_words ch25 new
+"urmărire, persecuție","chase, pursuit, persecution",Word #2416 (noun (f)),a perseguição,core_words ch25 cognate
+"încântător, fermecător",charming,Word #2417 (adjective),encantador,core_words ch25 cognate
+înainte,"ahead, forward",Word #2418 (adverb),adiante,core_words ch25 new
+amiază,"noon, midday",Word #2419 (noun (m)),o meio-dia,core_words ch25 cognate
+retragere,"retreat, withdrawal",Word #2420 (noun (f)),a retirada,core_words ch25 cognate
+balenă,whale,Word #2421 (noun (f)),a baleia,core_words ch25 cognate
+închis,closed,Word #2422 (adjective),fechado,core_words ch25 new
+platformă,platform,Word #2423 (noun (f)),a plataforma,core_words ch25 cognate
+"creație, creștere","creation, breeding",Word #2424 (noun (f)),a criação,core_words ch25 cognate
+permis,"allowed, permitted",Word #2425 (adjective),permitido,core_words ch25 cognate
+activ,active,Word #2426 (adjective),ativo,core_words ch25 cognate
+"a clarifica, a lămuri","to clarify, clear up",Word #2427 (verb),esclarecer,core_words ch25 new
+"a elibera, a da drumul","to release, let go",Word #2428 (verb),soltar,core_words ch25 new
+pernă,"pillow, cushion",Word #2429 (noun (f)),a almofada,core_words ch25 new
+agresiune,"assault, aggression",Word #2430 (noun (f)),a agressão,core_words ch25 cognate
+sandviș,sandwich,Word #2431 (noun (f)),a sandes,core_words ch25 new
+generos,generous,Word #2432 (adjective),generoso,core_words ch25 cognate
+reporter,reporter,Word #2433 (noun (m)),o repórter,core_words ch25 cognate
+"marcat, programat","marked, scheduled",Word #2434 (adjective),marcado,core_words ch25 cognate
+oaspete,guest,Word #2435 (noun (m)),o hóspede,core_words ch25 cognate
+lanternă,flashlight,Word #2436 (noun (f)),a lanterna,core_words ch25 cognate
+"a da înapoi, a se retrage","to step back, retreat",Word #2437 (verb),recuar,core_words ch25 new
+"a băga, a înfige","to stick into, thread",Word #2438 (verb),enfiar,core_words ch25 new
+a ploua,to rain,Word #2439 (verb),chover,core_words ch25 new
+galaxie,galaxy,Word #2440 (noun (f)),a galáxia,core_words ch25 cognate
+amestec,"mixture, mix",Word #2441 (noun (f)),a mistura,core_words ch25 cognate
+"nenorocire, dezastru","misfortune, disgrace",Word #2442 (noun (f)),a desgraça,core_words ch25 cognate
+cască de protecție,helmet,Word #2443 (noun (m)),o capacete,core_words ch25 new
+"încuietoare, broască",lock,Word #2444 (noun (f)),a fechadura,core_words ch25 new
+"oprit, deconectat","turned off, disconnected",Word #2445 (adjective),desligado,core_words ch25 new
+"a dirija, a conduce","to direct, manage",Word #2446 (verb),dirigir,core_words ch25 cognate
+complice,accomplice,Word #2447 (noun (m)),o cúmplice,core_words ch25 cognate
+"gratuit, gratis",free of charge,Word #2448 (adverb),grátis,core_words ch25 cognate
+a revedea,"to see again, review",Word #2449 (verb),rever,core_words ch25 cognate
+întâlnire,"meeting, encounter",Word #2450 (noun (m)),o encontro,core_words ch25 new
+"încet, lent",slowly,Word #2451 (adverb),lentamente,core_words ch25 cognate
+vulnerabil,vulnerable,Word #2452 (adjective),vulnerável,core_words ch25 cognate
+autorizat,authorized,Word #2453 (adjective),autorizado,core_words ch25 cognate
+dramă,drama,Word #2454 (noun (m)),o drama,core_words ch25 cognate
+logică,logic,Word #2455 (noun (f)),a lógica,core_words ch25 cognate
+absurd,absurd,Word #2456 (adjective),absurdo,core_words ch25 cognate
+pescuit,fishing,Word #2457 (noun (f)),a pesca,core_words ch25 cognate
+statuie,statue,Word #2458 (noun (f)),a estátua,core_words ch25 cognate
+"vultur, acvilă",eagle,Word #2459 (noun (f)),a águia,core_words ch25 cognate
+hamburger,hamburger,Word #2460 (noun (m)),o hambúrguer,core_words ch25 cognate
+mascul,male,Word #2461 (noun (m)),o macho,core_words ch25 cognate
+referință,reference,Word #2462 (noun (f)),a referência,core_words ch25 cognate
+a forța,to force,Word #2463 (verb),forçar,core_words ch25 cognate
+"plagă, blestem","plague, curse, pest",Word #2464 (noun (f)),a praga,core_words ch25 cognate
+dispoziție,"mood, disposal, willingness",Word #2465 (noun (f)),a disposição,core_words ch25 cognate
+excepție,exception,Word #2466 (noun (f)),a exceção,core_words ch25 cognate
+electricitate,electricity,Word #2467 (noun (f)),a eletricidade,core_words ch25 cognate
+record,record,Word #2468 (noun (m)),o recorde,core_words ch25 cognate
+"bătut, uzat","beaten, worn out",Word #2469 (adjective),batido,core_words ch25 cognate
+desert,dessert,Word #2470 (noun (f)),a sobremesa,core_words ch25 new
+a indica,"to indicate, point out",Word #2471 (verb),indicar,core_words ch25 cognate
+"milă, îndurare","pity, mercy",Word #2472 (noun (f)),a piedade,core_words ch25 false_friend
+a aștepta,"to wait for, await",Word #2473 (verb),aguardar,core_words ch25 new
+permanent,permanent,Word #2474 (adjective),permanente,core_words ch25 cognate
+electric,electric,Word #2475 (adjective),elétrico,core_words ch25 cognate
+"eventual, probabil","possibly, perhaps",Word #2476 (adverb),eventualmente,core_words ch25 cognate
+prăjit,fried,Word #2477 (adjective),frito,core_words ch25 cognate
+banană,banana,Word #2478 (noun (f)),a banana,core_words ch25 cognate
+"pensie, reformă","retirement, reform",Word #2479 (noun (f)),a reforma,core_words ch25 false_friend
+a implora,"to implore, beg",Word #2480 (verb),implorar,core_words ch25 cognate
+generator,generator,Word #2481 (noun (m)),o gerador,core_words ch25 cognate
+furat,stolen,Word #2482 (adjective),roubado,core_words ch25 new
+muzical,musical,Word #2483 (adjective),musical,core_words ch25 cognate
+negociere,negotiation,Word #2484 (noun (f)),a negociação,core_words ch25 cognate
+laser,laser,Word #2485 (noun (m)),o laser,core_words ch25 cognate
+"a strânge, a apăsa","to squeeze, tighten, press",Word #2486 (verb),apertar,core_words ch25 new
+"a explora, a exploata","to explore, exploit",Word #2487 (verb),explorar,core_words ch25 cognate
+pastilă,"pill, tablet",Word #2488 (noun (f)),a pastilha,core_words ch25 cognate
+informator,informant,Word #2489 (noun (m)),o informador,core_words ch25 cognate
+creștin,Christian,Word #2490 (adjective),cristão,core_words ch25 cognate
+profund,deeply,Word #2491 (adverb),profundamente,core_words ch25 cognate
+independent,independent,Word #2492 (adjective),independente,core_words ch25 cognate
+a admira,to admire,Word #2493 (verb),admirar,core_words ch25 cognate
+a conduce,to lead,Word #2494 (verb),liderar,core_words ch25 new
+deschidere,opening,Word #2495 (noun (f)),a abertura,core_words ch25 new
+protest,protest,Word #2496 (noun (m)),o protesto,core_words ch25 cognate
+beneficiu,benefit,Word #2497 (noun (m)),o benefício,core_words ch25 cognate
+"aberație, ciudățenie","aberration, freak",Word #2498 (noun (f)),a aberração,core_words ch25 cognate
+nor,cloud,Word #2499 (noun (f)),a nuvem,core_words ch25 new
+cheltuială,expense,Word #2500 (noun (f)),a despesa,core_words ch25 new

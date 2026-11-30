@@ -1,0 +1,29 @@
+{
+  "name": "Patrick's European Portuguese (pt-PT) Studio",
+  "short_name": "PT-PT Hub",
+  "description": "Complete European Portuguese (Portugal) accelerated learning hub with 2,511 FSRS flashcards, 2,724 Lisbon clips, and 128 audio tracks.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#1B4980",
+  "icons": [
+    {
+      "src": "hub/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "hub/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "hub/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
