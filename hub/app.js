@@ -405,6 +405,14 @@
   const gpAudio = document.getElementById("gp-audio");
   const gpTitle = document.getElementById("gp-title");
   const gpSub = document.getElementById("gp-sub");
+  const gpTime = document.getElementById("gp-time");
+  const gpPlay = document.getElementById("gp-play");
+  const gpSeek = document.getElementById("gp-seek");
+  const gpProgressFill = document.getElementById("gp-progress-fill");
+  const gpExpand = document.getElementById("gp-expand");
+  const gpMetaToggle = document.getElementById("gp-meta-toggle");
+  const gpBack10 = document.getElementById("gp-back-10");
+  const gpFwd10 = document.getElementById("gp-fwd-10");
   const gpSpeed = document.getElementById("gp-speed");
   const gpPrev = document.getElementById("gp-prev");
   const gpNext = document.getElementById("gp-next");
@@ -412,6 +420,31 @@
 
   let activePlayBtn = null;
   let trackPlaylist = { active: false, items: [], idx: 0, setTitle: "" };
+
+  function formatAudioTime(sec) {
+    if (!Number.isFinite(sec) || sec < 0) return "0:00";
+    const total = Math.floor(sec);
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    return `${m}:${String(s).padStart(2, "0")}`;
+  }
+
+  function syncPlayerPlayState() {
+    if (!gpPlay || !gpAudio) return;
+    const isPaused = gpAudio.paused !== false;
+    gpPlay.textContent = isPaused ? "▶" : "⏸";
+    gpPlay.setAttribute("aria-label", isPaused ? "Play track" : "Pause track");
+  }
+
+  function syncPlayerProgress() {
+    if (!gpAudio) return;
+    const cur = Number.isFinite(gpAudio.currentTime) ? gpAudio.currentTime : 0;
+    const dur = Number.isFinite(gpAudio.duration) && gpAudio.duration > 0 ? gpAudio.duration : 0;
+    const pct = dur > 0 ? Math.min(100, Math.max(0, (cur / dur) * 100)) : 0;
+    if (gpProgressFill) gpProgressFill.style.width = `${pct.toFixed(2)}%`;
+    if (gpSeek) gpSeek.value = String(pct.toFixed(1));
+    if (gpTime) gpTime.textContent = dur > 0 ? `${formatAudioTime(cur)} / ${formatAudioTime(dur)}` : `${formatAudioTime(cur)} / 0:00`;
+  }
 
   function syncPlaylistControls() {
     const show = trackPlaylist.active && trackPlaylist.items.length > 1;
@@ -474,11 +507,15 @@
     syncPlaylistControls();
     gpTitle.textContent = title || "Audio Track";
     gpSub.textContent = sub || "Lisbon Neural Voice · pt-PT";
+    if (gpProgressFill) gpProgressFill.style.width = "0%";
+    if (gpSeek) gpSeek.value = "0";
+    if (gpTime) gpTime.textContent = "0:00 / 0:00";
     gpBar.classList.add("visible");
     gpAudio.src = src;
     gpAudio.playbackRate = parseFloat(gpSpeed.value) || 1.0;
     const p = gpAudio.play();
-    if (p && p.catch) p.catch(() => {});
+    if (gpPlay) gpPlay.textContent = "⏸";
+    if (p && p.catch) p.catch(() => { syncPlayerPlayState(); });
   }
 
   function playChapterPlaylist(audioSet, startIdx) {
@@ -494,24 +531,31 @@
     playTrack(
       item.file,
       `${trackPlaylist.setTitle} · ${item.label}`,
-      `Chapter ${idx + 1} of ${trackPlaylist.items.length} (Auto-Next ON)`,
+      `Chapter ${idx + 1} of ${trackPlaylist.items.length} · Auto-Next`,
       true
     );
   }
 
   if (gpAudio) {
     gpAudio.onended = () => {
+      syncPlayerPlayState();
       if (trackPlaylist.active && trackPlaylist.idx + 1 < trackPlaylist.items.length) {
         trackPlaylist.idx += 1;
         const nextItem = trackPlaylist.items[trackPlaylist.idx];
         playTrack(
           nextItem.file,
           `${trackPlaylist.setTitle} · ${nextItem.label}`,
-          `Chapter ${trackPlaylist.idx + 1} of ${trackPlaylist.items.length} (Auto-Next ON)`,
+          `Chapter ${trackPlaylist.idx + 1} of ${trackPlaylist.items.length} · Auto-Next`,
           true
         );
       }
     };
+    if (gpAudio.addEventListener) {
+      gpAudio.addEventListener("play", syncPlayerPlayState);
+      gpAudio.addEventListener("pause", syncPlayerPlayState);
+      gpAudio.addEventListener("timeupdate", syncPlayerProgress);
+      gpAudio.addEventListener("loadedmetadata", syncPlayerProgress);
+    }
   }
 
   // ===== Sequential Shadowing Auto-Looper =====
@@ -828,37 +872,69 @@
     const checks = state.dailyChecks[tk] || {};
     const blocks = state.busyFloor ? meta.routine_blocks.filter((b) => b.busy_floor) : meta.routine_blocks;
     const doneCount = blocks.filter((b) => checks[b.id]).length;
+    const pctDone = blocks.length ? Math.round((doneCount / blocks.length) * 100) : 0;
     const streak = computeStreak();
     const todayDow = new Date().getDay();
+    const todayRhythm = meta.weekly_rhythm.find((w) => w.day_idx === todayDow) || meta.weekly_rhythm[0];
     const activePhaseObj = meta.roadmap.find((r) => r.phase === state.phase) || meta.roadmap[0];
+    const isDesktopWide = typeof window !== "undefined" && typeof window.innerWidth === "number" ? window.innerWidth >= 960 : true;
+
+    let fcReadyCount = 0;
+    try {
+      const fcStats = getDeckQueueStats(buildAllFlashcards(), loadFsrsStore(), "all", state.fcExtraNew);
+      fcReadyCount = fcStats.orderedQueue.length;
+    } catch (e) {}
 
     root.innerHTML = `
       <section class="hero-banner">
-        <div style="font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;opacity:0.85">Patrick's European Portuguese (pt-PT) System</div>
-        <h1>Olá Patrick — Ready for Today's ${state.busyFloor ? "20-Min Floor" : "50-Min Focus Loop"}?</h1>
-        <p>Everything in one calm, logically ordered studio: Week-1 Lisbon sounds, your 10 personal Language Islands, Top 200 Verbs, Unlabeled Grammar, False-Friends Shield, Numbers Loop, 2,500 Core Library, and Anki FSRS decks.</p>
-        <div class="hero-stats">
-          <div class="hero-stat"><span>Today's Progress</span><strong>${doneCount} / ${blocks.length} blocks</strong></div>
-          <div class="hero-stat"><span>Active Streak</span><strong>${streak} ${streak === 1 ? "day" : "days"}</strong></div>
-          <div class="hero-stat"><span>Current Phase</span><strong>Phase ${state.phase} (${esc(activePhaseObj.timeline)})</strong></div>
-          <div class="hero-stat"><span>Ready Material</span><strong>2,511 Anki + 5,000 Core</strong></div>
+        <div class="wada-ribbon" aria-hidden="true">
+          <span class="wr-lincoln"></span>
+          <span class="wr-lake"></span>
+          <span class="wr-lemon"></span>
+          <span class="wr-cobalt"></span>
         </div>
-        <div class="hero-actions" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
-          <button class="btn btn-sm" id="btn-today-flashcards" style="background:#fff;border-color:#fff;color:#143966;font-weight:700">🃏 Start Today's Flashcards (FSRS)</button>
-          <button class="btn btn-sm hero-guide-btn" id="btn-today-guides">📖 System Method &amp; Guides</button>
+        <div class="hero-inner">
+          <div class="hero-eyebrow">
+            <span>Patrick's European Portuguese (pt-PT) Studio</span>
+            <span class="hero-phase-chip">Phase ${state.phase} · ${esc(activePhaseObj.timeline)}</span>
+          </div>
+          <h1>Olá Patrick — Ready for Today's ${state.busyFloor ? "20-Min Floor" : "50-Min Focus Loop"}?</h1>
+          <p>Lisbon sounds, 10 personal Islands, verbs, grammar, and 2,511 FSRS flashcards — strictly pt-PT.</p>
+
+          <div class="hero-progress-wrap">
+            <div class="hero-progress-meta">
+              <span>Daily Progress · ${doneCount} of ${blocks.length} blocks complete</span>
+              <span>${pctDone}%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="${pctDone}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's study completion">
+              <div class="progress-fill" style="width:${pctDone}%"></div>
+            </div>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat"><span>Flashcards Ready</span><strong>${fcReadyCount} due / new</strong></div>
+            <div class="hero-stat"><span>Active Streak</span><strong>${streak} ${streak === 1 ? "day" : "days"}</strong></div>
+            <div class="hero-stat"><span>Today's Twist</span><strong>${esc(todayRhythm.day)}</strong></div>
+            <div class="hero-stat"><span>Library</span><strong>2,511 + 5k Core</strong></div>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-lemon hero-cta-primary" id="btn-today-flashcards">Start Today's Flashcards (${fcReadyCount} ready)</button>
+            <button class="btn hero-guide-btn" id="btn-today-guides">System Method &amp; Guides</button>
+          </div>
         </div>
       </section>
 
-      <div class="grid-2" style="align-items:start">
+      <div class="today-grid">
         <!-- Daily Checklist Card -->
         <div class="card">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
             <div>
               <h2 class="card-title" style="margin:0">Today's Study Checklist</h2>
-              <div style="font-size:13px;color:var(--text-muted)">${state.busyFloor ? "Busy-Day Floor active (20 min focused + 15 min passive — never miss twice!)" : "Standard 50-min focused loop + 30–60 min dead-time passive audio"}</div>
+              <div style="font-size:13px;color:var(--text-muted)">${state.busyFloor ? "Busy-Day Floor active (20 min focused + 15 min passive — never miss twice)" : "Standard 50-min focused loop + 30–60 min dead-time passive audio"}</div>
             </div>
             <button class="btn btn-sm ${state.busyFloor ? "btn-warm" : "btn-soft"}" id="toggle-busy-floor">
-              ${state.busyFloor ? "⚡ Busy-Day Floor ON" : "⚡ Switch to 20-Min Floor"}
+              ${state.busyFloor ? "Busy-Day Floor ON" : "Switch to 20-Min Floor"}
             </button>
           </div>
 
@@ -877,26 +953,26 @@
                     </div>
                     <p class="routine-desc">${esc(b.desc)}</p>
                   </div>
-                  <button class="btn btn-sm" data-start-timer="${timerSec}" data-timer-label="${esc(b.title)} (${esc(timeDisp)})" title="Load into live timer">⏱</button>
+                  <button class="btn btn-sm routine-timer-btn" data-start-timer="${timerSec}" data-timer-label="${esc(b.title)} (${esc(timeDisp)})" title="Load into live timer" aria-label="Load ${esc(b.title)} into timer">⏱</button>
                 </div>
               `;
             }).join("")}
           </div>
         </div>
 
-        <!-- Live Session Timers Card -->
+        <!-- Live Session Timers & Active Phase Card -->
         <div class="card">
-          <h2 class="card-title">Live Focus &amp; Fluency Timers</h2>
-          <p class="card-sub">Built-in Huberman focus lock, 15-sec micro-break replay, and Paul Nation's Wednesday 4/3/2 Speaking Sprint.</p>
+          <h2 class="card-title">Focus &amp; Fluency Timer</h2>
+          <p class="card-sub">Huberman 60s focus lock, 15s micro-break replay, and Wednesday 4/3/2 Speaking Sprint.</p>
           <div class="timer-box">
             <div class="timer-label" id="timer-label">${esc(timerState.label)}</div>
             <div class="timer-display" id="timer-display">${formatSec(timerState.remaining)}</div>
             <div class="timer-presets">
               <button class="btn btn-sm" data-preset="60" data-plabel="Huberman 60s Focus Lock (breathe &amp; fixate)">1m Focus</button>
-              <button class="btn btn-sm" data-preset="15" data-plabel="15s Eyes-Closed Micro-Break (replay!)">15s Micro-Break</button>
+              <button class="btn btn-sm" data-preset="15" data-plabel="15s Eyes-Closed Micro-Break (replay!)">15s Break</button>
               <button class="btn btn-sm" data-preset="900" data-plabel="15-Min Active Recall / Shadowing">15m Block</button>
               <button class="btn btn-sm" data-preset="600" data-plabel="10-Min New Lines / Output Push">10m Block</button>
-              <button class="btn btn-sm btn-warm" id="btn-432-sprint">🔥 4/3/2 Fluency Sprint</button>
+              <button class="btn btn-sm btn-warm" id="btn-432-sprint">4/3/2 Sprint</button>
             </div>
             <div style="display:flex;gap:8px;justify-content:center;margin-top:10px">
               <button class="btn btn-primary" id="timer-toggle">${timerState.running ? "⏸ Pause" : "▶ Start Timer"}</button>
@@ -904,50 +980,64 @@
             </div>
           </div>
 
-          <div style="margin-top:16px">
-            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-soft);margin-bottom:8px">Your Active Phase (Tap to switch)</div>
+          <div class="phase-box">
+            <div style="font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:var(--text-soft);margin-bottom:8px">Active Phase · Tap to switch</div>
             <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">
               ${meta.roadmap.map((r) => `<button class="tab-btn ${state.phase === r.phase ? "active" : ""}" data-set-phase="${r.phase}">Phase ${r.phase}</button>`).join("")}
             </div>
-            <div style="background:var(--bg-subtle);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 14px;font-size:13.5px">
-              <div style="font-weight:700;margin-bottom:4px">${esc(activePhaseObj.title)} (${esc(activePhaseObj.timeline)})</div>
-              <div style="color:var(--text-muted);margin-bottom:6px">${esc(activePhaseObj.focus)}</div>
-              <div style="color:var(--success);font-weight:600">🎯 ${esc(activePhaseObj.checkpoint)}</div>
+            <div class="phase-detail">
+              <div style="font-weight:700;margin-bottom:3px">${esc(activePhaseObj.title)} (${esc(activePhaseObj.timeline)})</div>
+              <div style="color:var(--text-muted);margin-bottom:5px">${esc(activePhaseObj.focus)}</div>
+              <div style="color:var(--success);font-weight:600">Checkpoint: ${esc(activePhaseObj.checkpoint)}</div>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Weekly Rhythm Strip -->
-      <div class="card">
-        <h2 class="card-title">Weekly Rhythm (Monday – Sunday)</h2>
-        <p class="card-sub">Today is highlighted automatically so you always know the day's special twist.</p>
-        <div class="week-grid">
-          ${meta.weekly_rhythm.map((w) => `
-            <div class="week-day ${w.day_idx === todayDow ? "today" : ""}">
-              <div class="week-day-name"><span>${esc(w.day)}</span>${w.day_idx === todayDow ? "<span>TODAY</span>" : ""}</div>
-              <div style="color:var(--text-muted);margin-bottom:5px">${esc(w.twist)}</div>
-              <div style="font-size:11.5px;color:var(--accent);font-weight:600">🎯 ${esc(w.goal)}</div>
-            </div>
-          `).join("")}
+      <!-- Weekly Rhythm (Progressive Disclosure — collapsed by default on mobile) -->
+      <details class="fold-card" ${isDesktopWide ? "open" : ""}>
+        <summary class="fold-summary">
+          <div class="fold-summary-main">
+            <span class="fold-summary-title">Weekly Rhythm · Today: ${esc(todayRhythm.day)}</span>
+            <span class="fold-summary-sub">${esc(todayRhythm.twist)} — Goal: ${esc(todayRhythm.goal)}</span>
+          </div>
+          <span class="fold-chevron" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="fold-body">
+          <div class="week-grid">
+            ${meta.weekly_rhythm.map((w) => `
+              <div class="week-day ${w.day_idx === todayDow ? "today" : ""}">
+                <div class="week-day-name"><span>${esc(w.day)}</span>${w.day_idx === todayDow ? `<span class="week-today-tag">TODAY</span>` : ""}</div>
+                <div style="color:var(--text-muted);margin-bottom:5px">${esc(w.twist)}</div>
+                <div style="font-size:11.5px;color:var(--accent);font-weight:600">${esc(w.goal)}</div>
+              </div>
+            `).join("")}
+          </div>
         </div>
-      </div>
+      </details>
 
-      <!-- Logical Study Path Cards -->
-      <div class="card">
-        <h2 class="card-title">Your Complete Study System — Ordered Logically (Steps 1 → 7)</h2>
-        <p class="card-sub">Work top-to-bottom. Start with Step 1 during Week 1, then stack Steps 2–6 naturally over Months 1–6.</p>
-        <div class="grid-4">
-          <button class="step-card" data-jump="sounds"><span class="step-card-num">Step 1 · Week 1</span><span class="step-card-title">Sound Trainer &amp; Bridge</span><span class="step-card-desc">Only 5 new sounds, 75 minimal pairs, 20 Lisbon twisters, ear quiz &amp; printable one-pager.</span></button>
-          <button class="step-card" data-jump="islands"><span class="step-card-num">Step 2 · Weeks 1–6</span><span class="step-card-title">10 Language Islands</span><span class="step-card-desc">600 bespoke lines about your life, AI, design, classical music, via ferrata &amp; 3 mini-speeches.</span></button>
-          <button class="step-card" data-jump="verbs"><span class="step-card-num">Step 3 · Weeks 3–12</span><span class="step-card-title">Verbs &amp; Grammar</span><span class="step-card-desc">Top 200 verbs (800 lines), Core 15 all tenses (120), &amp; Unlabeled A1–B2 Grammar (400).</span></button>
-          <button class="step-card" data-jump="shield"><span class="step-card-num">Step 4 · Ongoing</span><span class="step-card-title">False-Friends Shield</span><span class="step-card-desc">24 false friends, 120 vivid Campayo mnemonics, 20 Portugal-vs-Brazil traps &amp; quizzes.</span></button>
-          <button class="step-card" data-jump="numbers"><span class="step-card-num">Step 5 · Week 1 Blitz</span><span class="step-card-title">Numbers, Prices &amp; Time</span><span class="step-card-desc">300 sequential entries (0–100M, euros, Lisbon time, days) + ~14.5-min loop (12.5 min at 1.25×) &amp; ear quiz.</span></button>
-          <button class="step-card" data-jump="core"><span class="step-card-num">Step 6 · Months 2–6</span><span class="step-card-title">Core 2,500 &amp; Audio Vault</span><span class="step-card-desc">Searchable Top 2,500 Words &amp; Sentences + all 104 Lisbon &amp; RO→PT .m4a tracks.</span></button>
-          <button class="step-card" data-jump="resources"><span class="step-card-num">Step 7 · Daily Tools</span><span class="step-card-title">Anki FSRS &amp; Resources</span><span class="step-card-desc">1-click Master .apkg deck, 6 built-in System Guides, Portugal podcasts, &amp; copy-ready AI prompts.</span></button>
-          <button class="step-card" id="jump-phone-modal"><span class="step-card-num">Anywhere · Mobile</span><span class="step-card-title">Open on Your Phone</span><span class="step-card-desc">Scan a local Wi-Fi QR code to study, shadow, and drill flashcards on iPhone or Android.</span></button>
+      <!-- Logical Study Path Cards (Progressive Disclosure — collapsed by default on mobile) -->
+      <details class="fold-card" ${isDesktopWide ? "open" : ""}>
+        <summary class="fold-summary">
+          <div class="fold-summary-main">
+            <span class="fold-summary-title">Complete Study System · Steps 1 → 7</span>
+            <span class="fold-summary-sub">Work top-to-bottom: Sound Lock (Week 1), Language Islands, Verbs &amp; Grammar, Shield, Numbers, Core 2,500 &amp; Anki.</span>
+          </div>
+          <span class="fold-chevron" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="fold-body">
+          <div class="grid-4" style="margin-top:12px">
+            <button class="step-card" data-jump="sounds"><span class="step-card-num">Step 1 · Week 1</span><span class="step-card-title">Sound Trainer &amp; Bridge</span><span class="step-card-desc">Only 5 new sounds, 75 minimal pairs, 20 Lisbon twisters, ear quiz &amp; printable one-pager.</span></button>
+            <button class="step-card" data-jump="islands"><span class="step-card-num">Step 2 · Weeks 1–6</span><span class="step-card-title">10 Language Islands</span><span class="step-card-desc">600 bespoke lines about your life, AI, design, classical music, via ferrata &amp; 3 mini-speeches.</span></button>
+            <button class="step-card" data-jump="verbs"><span class="step-card-num">Step 3 · Weeks 3–12</span><span class="step-card-title">Verbs &amp; Grammar</span><span class="step-card-desc">Top 200 verbs (800 lines), Core 15 all tenses (120), &amp; Unlabeled A1–B2 Grammar (400).</span></button>
+            <button class="step-card" data-jump="shield"><span class="step-card-num">Step 4 · Ongoing</span><span class="step-card-title">False-Friends Shield</span><span class="step-card-desc">24 false friends, 120 vivid Campayo mnemonics, 20 Portugal-vs-Brazil traps &amp; quizzes.</span></button>
+            <button class="step-card" data-jump="numbers"><span class="step-card-num">Step 5 · Week 1 Blitz</span><span class="step-card-title">Numbers, Prices &amp; Time</span><span class="step-card-desc">300 sequential entries (0–100M, euros, Lisbon time, days) + ~14.5-min loop &amp; ear quiz.</span></button>
+            <button class="step-card" data-jump="core"><span class="step-card-num">Step 6 · Months 2–6</span><span class="step-card-title">Core 2,500 &amp; Audio Vault</span><span class="step-card-desc">Searchable Top 2,500 Words &amp; Sentences + all 104 Lisbon &amp; RO→PT .m4a tracks.</span></button>
+            <button class="step-card" data-jump="resources"><span class="step-card-num">Step 7 · Daily Tools</span><span class="step-card-title">Anki FSRS &amp; Resources</span><span class="step-card-desc">1-click Master .apkg deck, 6 built-in System Guides, Portugal podcasts, &amp; copy-ready AI prompts.</span></button>
+            <button class="step-card" id="jump-phone-modal"><span class="step-card-num">Anywhere · Mobile</span><span class="step-card-title">Open on Your Phone</span><span class="step-card-desc">Scan a QR code to study, shadow, and drill flashcards offline on Android or iPhone.</span></button>
+          </div>
         </div>
-      </div>
+      </details>
     `;
 
     // Bindings
@@ -1047,8 +1137,10 @@
             ${p1.days.map((d) => `<button class="tab-btn ${state.soundsDay === d.day ? "active" : ""}" data-sday="${d.day}">Day ${d.day}: ${esc(d.short_title)}</button>`).join("")}
           </div>
           <h2 class="card-title">${esc(dayObj.title)}</h2>
-          <div class="mnemonic-box"><strong>Mouth Position:</strong> ${esc(dayObj.mouth_cue)}</div>
-          <div class="sentence-note" style="margin-bottom:14px"><strong>Romanian Shortcut:</strong> ${esc(dayObj.ro_tip)}</div>
+          <div class="grid-2" style="margin-bottom:14px">
+            <div class="mnemonic-box" style="margin:0"><strong>Mouth Position:</strong> ${esc(dayObj.mouth_cue)}</div>
+            <div class="sentence-note" style="margin:0"><strong>Romanian Shortcut:</strong> ${esc(dayObj.ro_tip)}</div>
+          </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
             ${p1.audio_tracks.slice(0, 2).map((t) => `<button class="btn btn-sm btn-soft" data-track="${esc(t.file)}" data-ttitle="${esc(t.title)}">▶ ${esc(t.title)}</button>`).join("")}
           </div>
@@ -1097,16 +1189,16 @@
       ` : ""}
 
       ${state.soundsTab === "twisters" ? `
-        <div class="toolbar">
+        <div class="loop-bar">
           <button class="btn btn-primary btn-sm" id="btn-loop-toggle">▶ Start Auto-Loop</button>
-          <select id="tw-loop-mode" class="select-input" style="min-width:160px">
-            <option value="lr">Listen &amp; Repeat (2.5s pause)</option>
+          <select id="tw-loop-mode" class="select-input" style="min-width:155px">
+            <option value="lr">Listen &amp; Repeat (2.5s)</option>
             <option value="walk">2-Rep Walk Shadowing</option>
             <option value="continuous">Continuous Loop</option>
           </select>
-          <button class="btn btn-sm ${state.blurPt ? "btn-warm" : ""}" id="btn-blur-pt">${state.blurPt ? "🙈 Eyes-Off-Text ON" : "👁 Eyes-Off-Text Blur"}</button>
+          <button class="btn btn-sm ${state.blurPt ? "btn-warm" : ""}" id="btn-blur-pt">${state.blurPt ? "Eyes-Off ON" : "Blur PT"}</button>
           <button class="btn btn-sm ${state.soundsShowHints ? "btn-soft" : ""}" id="btn-ear-hints">${state.soundsShowHints ? "Ear Hints: ON" : "Ear Hints: OFF"}</button>
-          <span id="loop-status-text" style="font-size:13px;color:var(--text-muted);margin-left:auto">Ready</span>
+          <span id="loop-status-text" style="font-size:12.5px;color:var(--text-muted);margin-left:auto">Ready</span>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
           ${p1.audio_tracks.slice(2).map((t) => `<button class="btn btn-sm btn-soft" data-track="${esc(t.file)}" data-ttitle="${esc(t.title)}">▶ ${esc(t.title)}</button>`).join("")}
@@ -1117,9 +1209,9 @@
               <div class="sentence-idx">#${t.index}</div>
               <div class="sentence-main">
                 <div class="sentence-pt">${esc(t.pt_pt)}</div>
-                ${state.soundsShowHints ? `<div style="font-family:monospace;font-size:13px;color:var(--warm);margin:2px 0">Ear: ${esc(t.ro_ear_hint)}</div>` : ""}
-                <div class="sentence-ro">${esc(t.romanian)}</div>
-                <div class="sentence-en">${esc(t.english)}</div>
+                ${state.soundsShowHints ? `<div class="ear-hint-line">Ear: ${esc(t.ro_ear_hint)}</div>` : ""}
+                <div class="sentence-ro"><span class="lang-tag lang-tag-ro">RO</span>${esc(t.romanian)}</div>
+                <div class="sentence-en"><span class="lang-tag lang-tag-en">EN</span>${esc(t.english)}</div>
                 <div class="sentence-note">${esc(t.note)}</div>
               </div>
               <div style="display:flex;gap:6px;flex-shrink:0">
@@ -1319,15 +1411,15 @@
       ` : ""}
 
       ${state.islandsMode === "browse" ? `
-        <div class="toolbar" style="background:var(--surface)">
+        <div class="loop-bar">
           <button class="btn btn-primary btn-sm" id="btn-loop-toggle">▶ Start Auto-Loop</button>
-          <select id="isl-loop-mode" class="select-input" style="min-width:170px">
-            <option value="lr">Listen &amp; Repeat (2.2s pause)</option>
+          <select id="isl-loop-mode" class="select-input" style="min-width:160px">
+            <option value="lr">Listen &amp; Repeat (2.2s)</option>
             <option value="walk">2-Rep Walk Shadowing</option>
             <option value="continuous">Continuous Loop</option>
           </select>
-          <button class="btn btn-sm ${state.blurPt ? "btn-warm" : ""}" id="btn-blur-pt">${state.blurPt ? "🙈 Eyes-Off-Text ON" : "👁 Eyes-Off-Text Blur"}</button>
-          <span id="loop-status-text" style="font-size:13px;color:var(--text-muted);margin-left:auto">Tap any ▶ button or run hands-free loop</span>
+          <button class="btn btn-sm ${state.blurPt ? "btn-warm" : ""}" id="btn-blur-pt">${state.blurPt ? "Eyes-Off ON" : "Blur PT"}</button>
+          <span id="loop-status-text" style="font-size:12.5px;color:var(--text-muted);margin-left:auto">Tap ▶ or run hands-free loop</span>
         </div>
 
         <div id="isl-list-wrap" class="sentence-list ${state.blurPt ? "blur-pt" : ""}"></div>
@@ -1393,8 +1485,8 @@
                 ${s.qa_role ? `<span class="pill pill-warm">${s.qa_role === "question" ? "Question (Raquel)" : "Answer (Duarte)"}</span>` : ""}
               </div>
               <div class="sentence-pt">${esc(s.pt_pt)}</div>
-              <div class="sentence-ro">${esc(s.romanian)}</div>
-              <div class="sentence-en">${esc(s.english)}</div>
+              <div class="sentence-ro"><span class="lang-tag lang-tag-ro">RO</span>${esc(s.romanian)}</div>
+              <div class="sentence-en"><span class="lang-tag lang-tag-en">EN</span>${esc(s.english)}</div>
             </div>
             <button class="play-btn" data-clip="${esc(s.clip)}" aria-label="Play Portuguese sentence ${s.index}">▶</button>
           </div>
@@ -1562,15 +1654,15 @@
       ` : state.verbsMode === "recall" ? `
         <div id="verbs-recall-box"></div>
       ` : `
-        <div class="toolbar" style="background:var(--surface)">
+        <div class="loop-bar">
           <button class="btn btn-primary btn-sm" id="btn-loop-toggle">▶ Start Auto-Loop</button>
-          <select id="v-loop-mode" class="select-input" style="min-width:170px">
-            <option value="lr">Listen &amp; Repeat (2.0s pause)</option>
+          <select id="v-loop-mode" class="select-input" style="min-width:160px">
+            <option value="lr">Listen &amp; Repeat (2.0s)</option>
             <option value="walk">2-Rep Walk Shadowing</option>
             <option value="continuous">Continuous Loop</option>
           </select>
-          <button class="btn btn-sm ${state.blurPt ? "btn-warm" : ""}" id="btn-blur-pt">${state.blurPt ? "🙈 Eyes-Off-Text ON" : "👁 Eyes-Off-Text Blur"}</button>
-          <span id="loop-status-text" style="font-size:13px;color:var(--text-muted);margin-left:auto">Ready</span>
+          <button class="btn btn-sm ${state.blurPt ? "btn-warm" : ""}" id="btn-blur-pt">${state.blurPt ? "Eyes-Off ON" : "Blur PT"}</button>
+          <span id="loop-status-text" style="font-size:12.5px;color:var(--text-muted);margin-left:auto">Ready</span>
         </div>
         <div id="v-list-wrap" class="sentence-list ${state.blurPt ? "blur-pt" : ""}"></div>
       `}
@@ -1604,8 +1696,8 @@
                 ${state.verbsTab === "grammar" ? `<span class="pill pill-accent">${esc(s.level)} · Set ${String(s.set_num).padStart(2, "0")}</span>` : ""}
               </div>
               <div class="sentence-pt">${esc(s.pt_pt)}</div>
-              <div class="sentence-ro">${esc(s.romanian)}</div>
-              <div class="sentence-en">${esc(s.english)}</div>
+              <div class="sentence-ro"><span class="lang-tag lang-tag-ro">RO</span>${esc(s.romanian)}</div>
+              <div class="sentence-en"><span class="lang-tag lang-tag-en">EN</span>${esc(s.english)}</div>
             </div>
             <button class="play-btn" data-clip="${esc(s.clip)}">▶</button>
           </div>
@@ -1753,16 +1845,16 @@
       ` : ""}
 
       ${state.shieldTab === "br" ? `
-        <div class="table-wrap"><table class="data-table">
+        <div class="table-wrap cards-on-mobile"><table class="data-table">
           <thead><tr><th>Meaning</th><th>Always Use in Portugal (pt-PT)</th><th>Avoid (Brazil Trap)</th><th>Portugal Example</th><th>Audio</th></tr></thead>
           <tbody>
             ${p4.pt_vs_br.map((b) => `
               <tr>
-                <td><strong>${esc(b.meaning)}</strong><br><span class="pill">${esc(b.category)}</span></td>
-                <td><strong style="color:var(--success);font-size:15.5px">${esc(b.pt_pt)}</strong></td>
-                <td><span style="color:var(--danger);text-decoration:line-through">${esc(b.pt_br_trap)}</span></td>
-                <td>${esc(b.example_pt)}</td>
-                <td><button class="play-btn" data-clip="${esc(b.clip)}">▶</button></td>
+                <td data-label="Meaning"><strong>${esc(b.meaning)}</strong> <span class="pill" style="margin-left:4px">${esc(b.category)}</span></td>
+                <td class="cell-hero" data-label="Portugal (pt-PT)"><strong style="color:var(--success);font-size:16.5px">${esc(b.pt_pt)}</strong></td>
+                <td data-label="Avoid (BR)"><span style="color:var(--danger);text-decoration:line-through">${esc(b.pt_br_trap)}</span></td>
+                <td data-label="Example">${esc(b.example_pt)}</td>
+                <td data-label="Audio"><button class="play-btn" data-clip="${esc(b.clip)}" aria-label="Play ${esc(b.pt_pt)}">▶</button></td>
               </tr>
             `).join("")}
           </tbody>
@@ -1963,13 +2055,14 @@
       if (wrap) {
         wrap.innerHTML = items.length ? items.map((e) => `
           <div class="sentence-row" data-loop-id="${esc(e.id)}">
-            <div class="sentence-idx" style="min-width:68px;color:var(--warm);font-size:13.5px">${esc(e.cue)}</div>
+            <div class="num-cue-badge">${esc(e.cue)}</div>
             <div class="sentence-main">
               <div class="sentence-pt">${esc(e.pt_pt)}</div>
-              <div class="sentence-ro">${esc(e.romanian)} · <span style="color:var(--text-muted)">${esc(e.english)}</span></div>
-              ${e.note ? `<div class="sentence-note">💡 ${esc(e.note)}</div>` : ""}
+              <div class="sentence-ro"><span class="lang-tag lang-tag-ro">RO</span>${esc(e.romanian)}</div>
+              <div class="sentence-en"><span class="lang-tag lang-tag-en">EN</span>${esc(e.english)}</div>
+              ${e.note ? `<div class="sentence-note">${esc(e.note)}</div>` : ""}
             </div>
-            <button class="play-btn" data-clip="${esc(e.clip)}">▶</button>
+            <button class="play-btn" data-clip="${esc(e.clip)}" aria-label="Play ${esc(e.pt_pt)}">▶</button>
           </div>
         `).join("") : `<div class="card">No matching entries found.</div>`;
         bindAudioButtons(wrap);
@@ -2122,9 +2215,9 @@
           ${core.audio_sets.map((s) => `<button class="tab-btn ${state.coreAudioSet === s.id ? "active" : ""}" data-aset="${esc(s.id)}">${esc(s.title.replace("Top 2,500 ", ""))}</button>`).join("")}
         </div>
         <div class="card">
-          <div class="track-card" style="border-color:var(--accent);background:var(--accent-soft)">
+          <div class="track-card track-card-featured">
             <div class="track-info">
-              <div class="track-title">🎵 Continuous 25-Chapter Playlist — ${esc(activeAudioSet.title)}</div>
+              <div class="track-title">Continuous 25-Chapter Playlist — ${esc(activeAudioSet.title)}</div>
               <div class="track-meta">Plays all 25 chapters back-to-back automatically with ⏮ / ⏭ controls (mobile-friendly streaming)</div>
             </div>
             <button class="btn btn-primary btn-sm" id="btn-play-all-chapters">▶ Play All 25 Chapters</button>
@@ -2133,7 +2226,7 @@
             ${activeAudioSet.chapters.map((c, cIdx) => `
               <div class="track-card" style="margin-bottom:0">
                 <div class="track-info"><div class="track-title">${esc(c.label)}</div></div>
-                <button class="play-btn" data-ch-idx="${cIdx}" title="Play from ${esc(c.label)} (Auto-Next)">▶</button>
+                <button class="play-btn" data-ch-idx="${cIdx}" title="Play from ${esc(c.label)} (Auto-Next)" aria-label="Play ${esc(c.label)}">▶</button>
               </div>
             `).join("")}
           </div>
@@ -2162,7 +2255,7 @@
       const wrap = document.getElementById("core-table-wrap");
       if (!wrap) return;
       wrap.innerHTML = `
-        <div class="table-wrap"><table class="data-table">
+        <div class="table-wrap cards-on-mobile"><table class="data-table">
           <thead>
             ${state.coreTab === "words"
               ? `<tr><th>#</th><th>Portuguese (pt-PT)</th><th>POS</th><th>Romanian</th><th>English</th><th>Tag</th></tr>`
@@ -2170,9 +2263,9 @@
           </thead>
           <tbody>
             ${pRows.length ? pRows.map((r) => state.coreTab === "words"
-              ? `<tr><td>${r[0]}</td><td><strong style="color:var(--accent)">${esc(r[2])}</strong></td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td><td><span class="pill ${r[6] === "false_friend" ? "pill-danger" : r[6] === "new" ? "pill-warm" : "pill-success"}">${esc(r[6])}</span></td></tr>`
-              : `<tr><td>${r[0]}</td><td><strong style="color:var(--accent)">${esc(r[2])}</strong></td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td><span class="pill ${r[5] === "corpus_spoken" ? "pill-accent" : "pill-warm"}">${esc(CORE_DOMAIN_LABELS[r[5]] || r[5])}</span></td><td style="white-space:nowrap">Ch ${String(r[1]).padStart(2, "0")}</td></tr>`
-            ).join("") : `<tr><td colspan="6" style="text-align:center;color:var(--text-muted);padding:18px">No matches found.</td></tr>`}
+              ? `<tr><td data-label="#">${r[0]}</td><td class="cell-hero" data-label="Portuguese"><strong style="color:var(--text)">${esc(r[2])}</strong></td><td data-label="POS">${esc(r[3])}</td><td data-label="RO" style="color:var(--lake)">${esc(r[4])}</td><td data-label="EN">${esc(r[5])}</td><td data-label="Tag"><span class="pill ${r[6] === "false_friend" ? "pill-danger" : r[6] === "new" ? "pill-lemon" : "pill-success"}">${esc(r[6])}</span></td></tr>`
+              : `<tr><td data-label="#">${r[0]}</td><td class="cell-hero" data-label="Portuguese"><strong style="color:var(--text)">${esc(r[2])}</strong></td><td data-label="RO" style="color:var(--lake)">${esc(r[3])}</td><td data-label="EN">${esc(r[4])}</td><td data-label="Category"><span class="pill ${r[5] === "corpus_spoken" ? "pill-accent" : "pill-lemon"}">${esc(CORE_DOMAIN_LABELS[r[5]] || r[5])}</span></td><td data-label="Chapter" style="white-space:nowrap">Ch ${String(r[1]).padStart(2, "0")}</td></tr>`
+            ).join("") : `<tr><td colspan="6" class="cell-empty" style="text-align:center;color:var(--text-muted);padding:18px">No matches found.</td></tr>`}
           </tbody>
         </table></div>
         <div class="pager">
@@ -2544,17 +2637,20 @@
       const cardState = store.cards[card.id] || FSRS.createCard(Date.now());
       const previews = FSRS.previewIntervals(cardState, Date.now(), store.settings.retention);
       const rev = !!fcSession.revealed;
+      const doneSession = qStats.reviewedToday + qStats.learnedToday;
+      const totalSession = doneSession + qStats.orderedQueue.length;
+      const pctSession = totalSession > 0 ? Math.min(100, Math.round((doneSession / totalSession) * 100)) : 0;
 
       let frontHtml = "";
       let backHtml = "";
       if (card.kind === "minimal_pair") {
         frontHtml = `
-          <div class="arena-cue" style="font-size:20px">Listen &amp; Speak Both Sounds Aloud</div>
+          <div class="arena-cue" style="font-size:21px">Listen &amp; Speak Both Sounds Aloud</div>
           <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0">
-            <button class="play-btn" id="fc-mp-a">▶ Sound A (Lisbon)</button>
-            <button class="play-btn" id="fc-mp-b">▶ Sound B (Lisbon)</button>
+            <button class="play-btn play-btn-lg" id="fc-mp-a">▶ Sound A (Lisbon)</button>
+            <button class="play-btn play-btn-lg" id="fc-mp-b">▶ Sound B (Lisbon)</button>
           </div>
-          <div style="font-size:13px;color:var(--text-soft);font-style:italic">Distinguish which is which out loud before revealing</div>
+          <div class="arena-prompt-hint">Distinguish which is which out loud before revealing</div>
         `;
         backHtml = `
           <div class="mp-pair-row" style="text-align:left;margin-top:10px">
@@ -2573,11 +2669,11 @@
         frontHtml = `
           <div class="arena-cue" style="color:var(--accent)">${esc(card.pt_q)}</div>
           <div class="arena-sub">Answer directly OUT LOUD in European Portuguese</div>
-          <button class="play-btn" id="fc-play-front">▶ Replay Question (Lisbon)</button>
+          <button class="play-btn play-btn-lg" id="fc-play-front">▶ Replay Question (Lisbon)</button>
         `;
         backHtml = `
           <div class="arena-pt">${esc(card.pt_a)}</div>
-          <button class="play-btn" id="fc-play-back">▶ Replay Lisbon Answer</button>
+          <button class="play-btn play-btn-lg" id="fc-play-back">▶ Replay Lisbon Answer</button>
           <div class="sentence-note" style="margin-top:12px;text-align:left"><strong>RO:</strong> ${esc(card.ro_a)}<br><strong>EN:</strong> ${esc(card.en_a)}</div>
         `;
       } else if (card.kind === "shield") {
@@ -2585,48 +2681,51 @@
           <div class="arena-cue">${esc(card.cue_ro)}</div>
           <div class="arena-sub">${esc(card.cue_en)}</div>
           ${card.trap ? `<div class="trap-banner">⚠️ ${esc(card.trap)}</div>` : ""}
-          <div style="font-size:13px;color:var(--text-soft);font-style:italic">Say the exact Portugal (pt-PT) word &amp; sentence aloud before revealing</div>
+          <div class="arena-prompt-hint">Say the exact Portugal (pt-PT) word &amp; sentence aloud before revealing</div>
         `;
         backHtml = `
           <div class="arena-pt">${esc(card.pt)}</div>
-          <div style="font-size:16px;font-weight:600;margin-bottom:10px">${esc(card.example_pt)}</div>
-          <button class="play-btn" id="fc-play-back">▶ Replay Lisbon Audio</button>
+          <div style="font-size:16px;font-weight:600;margin-bottom:12px">${esc(card.example_pt)}</div>
+          <button class="play-btn play-btn-lg" id="fc-play-back">▶ Replay Lisbon Audio</button>
           ${card.note ? `<div class="mnemonic-box" style="text-align:left;margin-top:12px">${esc(card.note)}</div>` : ""}
         `;
       } else {
         frontHtml = `
           <div class="arena-cue">${esc(card.cue_ro)}</div>
           <div class="arena-sub">${esc(card.cue_en)}</div>
-          <div style="font-size:13px;color:var(--text-soft);font-style:italic">Speak the European Portuguese (pt-PT) line OUT LOUD before revealing</div>
+          <div class="arena-prompt-hint">Speak the European Portuguese (pt-PT) line OUT LOUD — tap card or button to reveal</div>
         `;
         backHtml = `
           <div class="arena-pt">${esc(card.pt)}</div>
-          <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
-            <button class="play-btn" id="fc-play-back">▶ Replay 1.0×</button>
-            <button class="play-btn" id="fc-play-slow">0.85× Slow</button>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+            <button class="play-btn play-btn-lg" id="fc-play-back">▶ Replay 1.0×</button>
+            <button class="play-btn play-btn-lg" id="fc-play-slow">0.85× Slow</button>
           </div>
           ${card.note ? `<div class="sentence-note" style="margin-top:12px;text-align:left">${esc(card.note)}</div>` : ""}
         `;
       }
 
       root.innerHTML = `
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+        <div class="fc-study-bar">
           <button class="btn btn-sm" id="fc-back-decks">← All Decks</button>
           <div class="pill pill-accent">${esc(activeDeckMeta.title)}</div>
-          <div style="font-size:13px;font-weight:700;color:var(--text-muted)">
+          <div class="fc-study-counts">
             <span style="color:var(--accent)">${qStats.newTodayCount} new</span> ·
-            <span style="color:var(--warm)">${qStats.dueLearningCount} learn</span> ·
+            <span style="color:var(--lake)">${qStats.dueLearningCount} learn</span> ·
             <span style="color:var(--success)">${qStats.dueReviewCount} due</span>
           </div>
         </div>
+        <div class="fc-study-progress" role="progressbar" aria-valuenow="${pctSession}" aria-valuemin="0" aria-valuemax="100" aria-label="Flashcard session progress">
+          <div class="fc-study-progress-fill" style="width:${pctSession}%"></div>
+        </div>
 
-        <div class="arena-card">
-          <div class="arena-progress">Card State: ${["New", "Learning", "Review", "Relearning"][cardState.state] || "New"} · Reps: ${cardState.reps}</div>
-          <div class="pill pill-accent" style="margin-bottom:10px">${esc(card.badge)}</div>
+        <div class="arena-card ${!rev ? "tap-to-reveal" : ""}" id="fc-arena-card">
+          <div class="arena-progress">${["New", "Learning", "Review", "Relearning"][cardState.state] || "New"} · Reps: ${cardState.reps} · ${qStats.orderedQueue.length} left today</div>
+          <div class="pill pill-lemon" style="margin-bottom:10px">${esc(card.badge)}</div>
           ${frontHtml}
           ${!rev ? `
             <div class="arena-actions">
-              <button class="btn btn-primary" id="fc-show-answer" style="min-width:210px">Show Answer &amp; Hear Audio</button>
+              <button class="btn btn-primary arena-reveal-btn" id="fc-show-answer">Show Answer &amp; Hear Audio</button>
             </div>
           ` : `
             <div class="arena-answer">
@@ -2640,6 +2739,7 @@
             </div>
           `}
         </div>
+        <div class="kbd-hint">Shortcuts: <kbd>Space</kbd> Reveal · <kbd>1</kbd>–<kbd>4</kbd> Rate · <kbd>R</kbd> Replay Audio</div>
       `;
 
       document.getElementById("fc-back-decks").onclick = () => {
@@ -2650,7 +2750,7 @@
 
       const bindPlay = (id, clipSrc, speedOv) => {
         const el = document.getElementById(id);
-        if (el && clipSrc) el.onclick = () => playClip(clipSrc, el, speedOv || state.clipSpeed);
+        if (el && clipSrc) el.onclick = (ev) => { if (ev && ev.stopPropagation) ev.stopPropagation(); playClip(clipSrc, el, speedOv || state.clipSpeed); };
       };
       bindPlay("fc-mp-a", card.clip_a);
       bindPlay("fc-mp-b", card.clip_b);
@@ -2660,15 +2760,27 @@
       bindPlay("fc-play-back", card.kind === "qa_reflex" ? card.clip_a : card.clip);
       bindPlay("fc-play-slow", card.kind === "qa_reflex" ? card.clip_a : card.clip, 0.85);
 
+      const revealNow = () => {
+        fcSession.revealed = true;
+        renderCurrent();
+        if (store.settings.autoPlay) {
+          const clip = card.kind === "qa_reflex" ? card.clip_a : card.kind === "minimal_pair" ? card.clip_a : card.clip;
+          if (clip) playClip(clip, document.getElementById("fc-play-back") || document.getElementById("fc-ans-a"));
+        }
+      };
+
       const sa = document.getElementById("fc-show-answer");
       if (sa) {
-        sa.onclick = () => {
-          fcSession.revealed = true;
-          renderCurrent();
-          if (store.settings.autoPlay) {
-            const clip = card.kind === "qa_reflex" ? card.clip_a : card.kind === "minimal_pair" ? card.clip_a : card.clip;
-            if (clip) playClip(clip, document.getElementById("fc-play-back") || document.getElementById("fc-ans-a"));
-          }
+        sa.onclick = (ev) => {
+          if (ev && ev.stopPropagation) ev.stopPropagation();
+          revealNow();
+        };
+      }
+      const arenaCardEl = document.getElementById("fc-arena-card");
+      if (arenaCardEl && !rev) {
+        arenaCardEl.onclick = (ev) => {
+          if (ev && ev.target && ev.target.closest && ev.target.closest("button, a, input, select")) return;
+          revealNow();
         };
       }
 
@@ -2706,47 +2818,58 @@
     root.innerHTML = `
       <div class="page-header">
         <div class="page-eyebrow">Built-In Spaced Repetition · Free Offline FSRS Engine</div>
-        <h1 class="page-title">🃏 All 2,511 Flashcards (FSRS + Lisbon Audio)</h1>
-        <p class="page-desc">Every single card from your Anki Master deck runs natively right here on your phone and computer—with real FSRS scheduling (0.90 target retention), zero setup, and offline caching.</p>
+        <h1 class="page-title">All 2,511 Flashcards (FSRS + Lisbon Audio)</h1>
+        <p class="page-desc">Every single card from your Anki Master deck runs natively right here on your phone and computer—with real FSRS-5 scheduling (0.90 target retention), zero setup, and offline caching.</p>
       </div>
 
       <div class="fc-stats-strip">
-        <div class="fc-stat-box"><div class="fc-stat-num">${totalStats.dueCount}</div><div class="fc-stat-lbl">Due Reviews Now</div></div>
+        <div class="fc-stat-box stat-due"><div class="fc-stat-num">${totalStats.dueCount}</div><div class="fc-stat-lbl">Due Reviews Now</div></div>
         <div class="fc-stat-box"><div class="fc-stat-num">${totalStats.newTodayCount}</div><div class="fc-stat-lbl">New Ready Today</div></div>
         <div class="fc-stat-box"><div class="fc-stat-num">${totalStats.reviewedToday + totalStats.learnedToday}</div><div class="fc-stat-lbl">Studied Today</div></div>
-        <div class="fc-stat-box"><div class="fc-stat-num">${totalStats.masteredCount} / ${allCards.length}</div><div class="fc-stat-lbl">Mastered (≥7d)</div></div>
+        <div class="fc-stat-box stat-mastered"><div class="fc-stat-num">${totalStats.masteredCount} / ${allCards.length}</div><div class="fc-stat-lbl">Mastered (≥7d)</div></div>
       </div>
 
       <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
           <div>
-            <h2 class="card-title" style="margin:0">Study Queue &amp; FSRS Settings</h2>
-            <div style="font-size:13.5px;color:var(--text-muted)">Say every Portuguese answer <strong>OUT LOUD</strong> before tapping Show Answer.</div>
+            <h2 class="card-title" style="margin:0">Today's FSRS Study Queue</h2>
+            <div style="font-size:13.5px;color:var(--text-muted)">Say every European Portuguese answer <strong>OUT LOUD</strong> before tapping Show Answer.</div>
           </div>
-          <button class="btn btn-primary" id="fc-start-recommended">▶ Study Recommended Queue</button>
-        </div>
-
-        <div class="toolbar fc-settings-row" style="margin-bottom:0">
-          <label class="fc-setting-item">New/day:
-            <select id="fc-set-new" class="select-input" style="min-width:84px;min-height:36px">
-              ${[10, 20, 30, 50].map((v) => `<option value="${v}" ${store.settings.dailyNew === v ? "selected" : ""}>${v}</option>`).join("")}
-            </select>
-          </label>
-          <label class="fc-setting-item">Retention:
-            <select id="fc-set-ret" class="select-input" style="min-width:96px;min-height:36px">
-              ${[0.85, 0.9, 0.95].map((r) => `<option value="${r}" ${Math.abs(store.settings.retention - r) < 0.01 ? "selected" : ""}>${r.toFixed(2)}</option>`).join("")}
-            </select>
-          </label>
-          <label class="fc-setting-item" style="cursor:pointer">
-            <input type="checkbox" id="fc-set-autoplay" ${store.settings.autoPlay ? "checked" : ""} /> Auto-play Lisbon audio
-          </label>
-          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-left:auto">
-            <button class="btn btn-sm" id="fc-export-btn" title="Download backup JSON of your FSRS progress">⬇ Export Backup</button>
-            <button class="btn btn-sm" id="fc-import-btn" title="Restore FSRS progress from JSON backup">⬆ Restore Backup</button>
-            <input type="file" id="fc-import-file" accept=".json,application/json" style="display:none" />
-          </div>
+          <button class="btn btn-primary" id="fc-start-recommended">▶ Study Recommended Queue (${totalStats.orderedQueue.length})</button>
         </div>
       </div>
+
+      <details class="fold-card fold-compact">
+        <summary class="fold-summary">
+          <div class="fold-summary-main">
+            <span class="fold-summary-title" style="font-size:15.5px">FSRS Settings &amp; Progress Backup</span>
+            <span class="fold-summary-sub">${store.settings.dailyNew} new/day · Retention ${store.settings.retention.toFixed(2)} · Auto-play ${store.settings.autoPlay ? "ON" : "OFF"}</span>
+          </div>
+          <span class="fold-chevron" aria-hidden="true">⌄</span>
+        </summary>
+        <div class="fold-body">
+          <div class="fc-settings-row">
+            <label class="fc-setting-item">New/day:
+              <select id="fc-set-new" class="select-input" style="min-width:84px;min-height:38px">
+                ${[10, 20, 30, 50].map((v) => `<option value="${v}" ${store.settings.dailyNew === v ? "selected" : ""}>${v}</option>`).join("")}
+              </select>
+            </label>
+            <label class="fc-setting-item">Retention:
+              <select id="fc-set-ret" class="select-input" style="min-width:96px;min-height:38px">
+                ${[0.85, 0.9, 0.95].map((r) => `<option value="${r}" ${Math.abs(store.settings.retention - r) < 0.01 ? "selected" : ""}>${r.toFixed(2)}</option>`).join("")}
+              </select>
+            </label>
+            <label class="fc-setting-item" style="cursor:pointer">
+              <input type="checkbox" id="fc-set-autoplay" ${store.settings.autoPlay ? "checked" : ""} /> Auto-play Lisbon audio
+            </label>
+            <div style="display:flex;gap:7px;flex-wrap:wrap;margin-left:auto">
+              <button class="btn btn-sm" id="fc-export-btn" title="Download backup JSON of your FSRS progress">⬇ Export Backup</button>
+              <button class="btn btn-sm" id="fc-import-btn" title="Restore FSRS progress from JSON backup">⬆ Restore Backup</button>
+              <input type="file" id="fc-import-file" accept=".json,application/json" style="display:none" />
+            </div>
+          </div>
+        </div>
+      </details>
 
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px">
@@ -2756,6 +2879,7 @@
 
         ${FC_DECK_DEFS.map((d) => {
           const ds = getDeckQueueStats(allCards, store, d.id, state.fcExtraNew);
+          const mPct = ds.total > 0 ? Math.min(100, Math.round((ds.masteredCount / ds.total) * 100)) : 0;
           return `
             <div class="fc-deck-row">
               <div class="fc-deck-info">
@@ -2766,6 +2890,9 @@
                   <span class="pill pill-accent">${ds.newTodayCount} new ready</span>
                   <span class="pill ${ds.dueCount > 0 ? "pill-warm" : ""}">${ds.dueCount} due</span>
                   <span class="pill pill-success">${ds.masteredCount} mastered</span>
+                </div>
+                <div class="fc-deck-bar">
+                  <div class="progress-track progress-track-light"><div class="progress-fill" style="width:${mPct}%"></div></div>
                 </div>
               </div>
               <button class="btn btn-sm ${ds.orderedQueue.length > 0 ? "btn-primary" : "btn-soft"}" data-study-deck="${esc(d.id)}">
@@ -2879,9 +3006,9 @@
         ${meta.anki_decks.map((d) => {
           const href = cloud && d.release_url ? d.release_url : d.file;
           return `
-            <div class="track-card" style="${d.recommended ? "border:2px solid var(--accent);background:var(--accent-soft)" : ""}">
+            <div class="track-card ${d.recommended ? "track-card-featured" : ""}">
               <div class="track-info">
-                <div class="track-title">${d.recommended ? "⭐ " : ""}${esc(d.title)}</div>
+                <div class="track-title">${d.recommended ? "★ " : ""}${esc(d.title)}</div>
                 <div class="track-meta">${esc(d.desc)} · <strong>${d.cards.toLocaleString()} cards</strong>${d.size_mb ? ` · ${d.size_mb} MB` : ""}</div>
               </div>
               <a class="btn btn-sm ${d.recommended ? "btn-primary" : "btn-soft"}" href="${esc(href)}" download="${esc(d.filename)}" ${cloud && d.release_url ? 'target="_blank" rel="noopener noreferrer"' : ""}>⬇ .apkg</a>
@@ -3014,6 +3141,18 @@
 
   // ===== Routing & Shell Chrome =====
   const VALID_ROUTES = ["today", "flashcards", "sounds", "islands", "verbs", "shield", "numbers", "core", "resources"];
+  const MORE_SHEET_ROUTES = ["verbs", "shield", "numbers", "core", "resources"];
+  const ROUTE_META = {
+    today: { stage: "Daily", title: "Today" },
+    flashcards: { stage: "Daily", title: "Flashcards" },
+    sounds: { stage: "Step 1", title: "Sound Trainer" },
+    islands: { stage: "Step 2", title: "Language Islands" },
+    verbs: { stage: "Step 3", title: "Verbs & Grammar" },
+    shield: { stage: "Step 4", title: "False-Friends Shield" },
+    numbers: { stage: "Step 5", title: "Numbers & Time" },
+    core: { stage: "Step 6", title: "Core 2,500 & Audio" },
+    resources: { stage: "Step 7", title: "Anki & Resources" },
+  };
 
   function navigate(route) {
     if (!VALID_ROUTES.includes(route)) route = "today";
@@ -3031,6 +3170,30 @@
     document.querySelectorAll("[data-route]").forEach((el) => {
       el.classList.toggle("active", el.dataset.route === state.route);
     });
+    const moreBtn = document.getElementById("btn-mobile-more");
+    if (moreBtn) {
+      moreBtn.classList.toggle("active", MORE_SHEET_ROUTES.includes(state.route));
+    }
+    const rm = ROUTE_META[state.route] || ROUTE_META.today;
+    const stageEl = document.getElementById("topbar-stage");
+    const titleEl = document.getElementById("topbar-title");
+    if (stageEl) stageEl.textContent = rm.stage;
+    if (titleEl) titleEl.textContent = rm.title;
+
+    // Live due badge on desktop sidebar Flashcards link
+    const dueEl = document.getElementById("nav-fc-due");
+    if (dueEl) {
+      try {
+        const fcStats = getDeckQueueStats(buildAllFlashcards(), loadFsrsStore(), "all", state.fcExtraNew);
+        const ready = fcStats.orderedQueue.length;
+        if (ready > 0) {
+          dueEl.textContent = String(ready);
+          dueEl.hidden = false;
+        } else {
+          dueEl.hidden = true;
+        }
+      } catch (e) {}
+    }
   }
 
   function renderCurrent() {
@@ -3056,6 +3219,8 @@
     const tBtn = document.getElementById("btn-theme-top");
     if (sBtn) sBtn.textContent = label;
     if (tBtn) tBtn.textContent = state.theme === "dark" ? "☀️" : "🌙";
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute("content", state.theme === "dark" ? "#151510" : "#3D3B23");
   }
 
   function toggleTheme() {
@@ -3126,19 +3291,19 @@
     const statusBox = document.getElementById("phone-status-box");
     const clean = (urlStr || "").trim();
     if (!clean || clean.startsWith("file://")) {
-      statusBox.innerHTML = `<div class="trap-banner" style="background:var(--warm-soft);color:var(--warm)">Opened directly as a local file. For zero-Mac mobile use, open your live GitHub Pages link on Android Chrome, OR double-click <code>Start_Hub_For_PC_and_Phone.command</code> on Mac!</div>`;
-      qrBox.innerHTML = `<div style="padding:18px;text-align:center;color:#5a6778;font-size:13.5px">Paste your live URL below to render a live QR code.</div>`;
+      statusBox.innerHTML = `<div class="trap-banner">Opened directly as a local file. For zero-Mac mobile use, open your live GitHub Pages link on Android Chrome, OR double-click <code>Start_Hub_For_PC_and_Phone.command</code> on Mac!</div>`;
+      qrBox.innerHTML = `<div class="qr-placeholder">Paste your live URL below to render a live QR code.</div>`;
       return;
     }
     if (isLoopbackUrl(clean)) {
       statusBox.innerHTML = `<div class="trap-banner">⚠️ <code>localhost</code> / <code>127.0.0.1</code> only works on this Mac — a phone cannot open it! Connect your Mac to Wi-Fi and enter your Mac's local Wi-Fi link (e.g. <code>http://192.168.1.25:8765/</code>) below.</div>`;
-      qrBox.innerHTML = `<div style="padding:18px;text-align:center;color:#5a6778;font-size:13.5px">Waiting for your Mac's Wi-Fi IP address (shown in the Terminal window when you run <code>Start_Hub_For_PC_and_Phone.command</code>).</div>`;
+      qrBox.innerHTML = `<div class="qr-placeholder">Waiting for your Mac's Wi-Fi IP address (shown in the Terminal window when you run <code>Start_Hub_For_PC_and_Phone.command</code>).</div>`;
       return;
     }
     const svg = window.PT_QR ? window.PT_QR.renderQRSVG(clean, 210) : "";
     if (!svg) {
       statusBox.innerHTML = `<div class="trap-banner">URL is too long for a compact QR code (max 134 characters). Shorten it to the root link.</div>`;
-      qrBox.innerHTML = `<div style="padding:16px;text-align:center;color:#5a6778;font-size:13.5px">Shorten the URL below and tap Update QR.</div>`;
+      qrBox.innerHTML = `<div class="qr-placeholder">Shorten the URL below and tap Update QR.</div>`;
       return;
     }
     const isRemote = clean.startsWith("https://");
@@ -3148,6 +3313,7 @@
   }
 
   function openPhoneModal() {
+    closeModals();
     const isHttp = window.location.protocol.startsWith("http");
     const currentUrl = isHttp ? window.location.origin + window.location.pathname : "";
     const intro = document.getElementById("phone-intro-text");
@@ -3188,6 +3354,53 @@
         persist();
       };
     }
+    if (gpPlay) {
+      gpPlay.onclick = () => {
+        if (!gpAudio) return;
+        if (gpAudio.paused !== false) {
+          const p = gpAudio.play();
+          if (p && p.catch) p.catch(() => {});
+        } else {
+          try { gpAudio.pause(); } catch (e) {}
+        }
+        syncPlayerPlayState();
+      };
+    }
+    if (gpSeek) {
+      gpSeek.oninput = (e) => {
+        if (!gpAudio || !Number.isFinite(gpAudio.duration) || gpAudio.duration <= 0) return;
+        const pct = parseFloat(e.target.value) || 0;
+        gpAudio.currentTime = (pct / 100) * gpAudio.duration;
+        syncPlayerProgress();
+      };
+    }
+    if (gpBack10) {
+      gpBack10.onclick = () => {
+        if (!gpAudio) return;
+        gpAudio.currentTime = Math.max(0, (gpAudio.currentTime || 0) - 10);
+        syncPlayerProgress();
+      };
+    }
+    if (gpFwd10) {
+      gpFwd10.onclick = () => {
+        if (!gpAudio) return;
+        const dur = Number.isFinite(gpAudio.duration) ? gpAudio.duration : (gpAudio.currentTime || 0) + 10;
+        gpAudio.currentTime = Math.min(dur, (gpAudio.currentTime || 0) + 10);
+        syncPlayerProgress();
+      };
+    }
+    const toggleGpExpand = () => {
+      if (!gpBar) return;
+      const isExp = gpBar.classList.toggle("expanded");
+      if (gpMetaToggle) gpMetaToggle.setAttribute("aria-expanded", String(isExp));
+    };
+    if (gpExpand) gpExpand.onclick = toggleGpExpand;
+    if (gpMetaToggle) {
+      gpMetaToggle.onclick = toggleGpExpand;
+      gpMetaToggle.onkeydown = (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleGpExpand(); }
+      };
+    }
     if (gpSpeed) {
       gpSpeed.onchange = (e) => { gpAudio.playbackRate = parseFloat(e.target.value) || 1.0; };
     }
@@ -3210,6 +3423,7 @@
       trackPlaylist.active = false;
       syncPlaylistControls();
       gpBar.classList.remove("visible");
+      gpBar.classList.remove("expanded");
     };
 
     document.querySelectorAll("[data-route]").forEach((btn) => {
@@ -3225,6 +3439,8 @@
     if (cr) cr.onclick = closeModals;
     document.getElementById("btn-open-phone-side").onclick = openPhoneModal;
     document.getElementById("btn-open-phone-top").onclick = openPhoneModal;
+    const ps = document.getElementById("btn-open-phone-sheet");
+    if (ps) ps.onclick = openPhoneModal;
     document.getElementById("btn-theme-side").onclick = toggleTheme;
     document.getElementById("btn-theme-top").onclick = toggleTheme;
     document.getElementById("btn-update-qr").onclick = () => updatePhoneQR(document.getElementById("phone-url-input").value);

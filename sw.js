@@ -1,5 +1,5 @@
 /* Offline Service Worker for Patrick's European Portuguese (pt-PT) Learning Hub */
-const SHELL_CACHE = "pt-studio-shell-v1";
+const SHELL_CACHE = "pt-studio-shell-v2";
 const AUDIO_CACHE = "pt-studio-audio-v1";
 const MAX_CACHED_CLIPS = 500;
 

@@ -1,7 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <rect width="128" height="128" rx="28" fill="#1B4980"/>
-  <rect x="12" y="12" width="104" height="104" rx="20" fill="none" stroke="#EBF2FA" stroke-opacity="0.35" stroke-width="3"/>
-  <path d="M64 24 L80 48 L104 64 L80 80 L64 104 L48 80 L24 64 L48 48 Z" fill="#FAF8F4" fill-opacity="0.16" stroke="#FAF8F4" stroke-width="3"/>
-  <circle cx="64" cy="64" r="24" fill="#FAF8F4"/>
-  <text x="64" y="72" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="24" fill="#1B4980">PT</text>
+  <!-- Wada Sanzo Combination #290: Lincoln Green #3D3B23, Vistoris Lake #4F2931, Pale Lemon #D1C897, Cobalt Green #8FB199 -->
+  <rect width="128" height="128" rx="26" fill="#3D3B23"/>
+  <rect x="10" y="10" width="108" height="108" rx="20" fill="none" stroke="#D1C897" stroke-opacity="0.34" stroke-width="2.5"/>
+  <!-- Plate #290 interlocking 4-swatch motif -->
+  <rect x="38" y="18" width="52" height="24" rx="5" fill="#2E2D1A" stroke="#D1C897" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="18" y="42" width="46" height="44" rx="5" fill="#4F2931"/>
+  <rect x="64" y="42" width="46" height="44" rx="5" fill="#D1C897"/>
+  <rect x="38" y="86" width="52" height="24" rx="5" fill="#8FB199"/>
+  <!-- Archival Ivory Center Medallion -->
+  <circle cx="64" cy="64" r="27" fill="#FCFBF7" stroke="#3D3B23" stroke-width="3"/>
+  <circle cx="64" cy="64" r="22.5" fill="none" stroke="#D1C897" stroke-width="1.2"/>
+  <text x="64" y="72.5" text-anchor="middle" font-family="Georgia, 'Iowan Old Style', serif" font-weight="700" font-size="24" letter-spacing="0.5" fill="#3D3B23">PT</text>
 </svg>

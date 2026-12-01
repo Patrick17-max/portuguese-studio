@@ -5,6 +5,7 @@
 Built specifically for a native Romanian speaker learning European Portuguese (`pt-PT`, Portugal — modern AO90 spelling, zero Brazilianisms).
 
 ## Highlights
+- **Wada Sanzo Combination #290** Light & Dark archival editorial design system
 - **2,511 FSRS-5 Flashcards** built right into the Web Hub (`#flashcards`) with instant Lisbon neural audio clips
 - **Step 1 · Week-1 Sound Trainer:** 75 minimal pairs, ear quiz, and 20 Lisbon vowel-compression lines
 - **Step 2 · 10 Personal Language Islands (600 lines)** + 32 Q&A direct reflex pairs
