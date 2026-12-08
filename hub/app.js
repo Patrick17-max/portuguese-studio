@@ -314,11 +314,37 @@
     HUB._renderMarkdown = renderMarkdown;
   }
 
+  // ===== Canonical Routes & Legacy Aliases (Living Tree + 11 Rooms) =====
+  const VALID_ROUTES = [
+    "tree",
+    "words", "sentences", "listening",
+    "islands", "verbs",
+    "sounds", "bridge",
+    "flashcards", "daily", "numbers", "guides",
+  ];
+  const LEGACY_ALIASES = {
+    today: "daily",
+    core: "words",
+    shield: "bridge",
+    resources: "guides",
+  };
+
+  function resolveRoute(rawHash) {
+    const clean = String(rawHash || "").replace(/^#/, "").trim().toLowerCase();
+    if (!clean) return "tree";
+    const mapped = LEGACY_ALIASES[clean] || clean;
+    return VALID_ROUTES.includes(mapped) ? mapped : "tree";
+  }
+
+  function isDesktopWide() {
+    return typeof window !== "undefined" && typeof window.innerWidth === "number" ? window.innerWidth >= 960 : true;
+  }
+
   // ===== Persistent State =====
   const saved = loadStore();
   const state = {
-    route: (window.location.hash || "#today").replace("#", "") || "today",
-    theme: saved.theme || "light",
+    route: resolveRoute(window.location.hash || "#tree"),
+    theme: saved.theme || "dark",
     phase: saved.phase || 1,
     busyFloor: !!saved.busyFloor,
     dailyChecks: saved.dailyChecks || {},
@@ -331,7 +357,7 @@
     soundsQuizDay: 1,
     soundsShowHints: true,
 
-    islandsMode: "browse", // browse | recall | qa
+    islandsMode: "browse", // browse | recall | qa | tracks
     islandsBatch: "all",
     islandsFilter: "all",
     islandsSearch: "",
@@ -346,7 +372,7 @@
     grammarSet: 1,
     grammarShowHint: false,
 
-    shieldTab: "ff", // ff | nc | br | anchors | quiz
+    shieldTab: "shortcuts", // shortcuts | ff | nc | br | anchors | quiz
     shieldCat: "all",
     shieldSearch: "",
 
@@ -354,12 +380,13 @@
     numbersSearch: "",
     numbersMode: "browse", // browse | quiz
 
-    coreTab: "words", // words | sentences | audio
+    coreTab: "words", // words | sentences | audio (kept in sync with #words/#sentences/#listening)
     coreChapter: 1,
     coreSearch: "",
     coreTag: "all",
     corePage: 1,
     coreAudioSet: "sentences_pt_only",
+    listeningTab: "core", // core | packs
 
     fcMode: "overview", // overview | study
     fcDeck: "all",
@@ -865,8 +892,99 @@
     return streak;
   }
 
-  // ===== VIEW 0: TODAY DASHBOARD =====
-  function renderToday(root) {
+  // ===== Living Tree Progress & Hybrid Category Hero Helpers =====
+  const CATEGORY_HERO_META = {
+    words: { tier: "Root · Foundation", title: "Base Words", art: "hub/art/cat_roots.webp" },
+    sentences: { tier: "Root · Foundation", title: "Base Sentences", art: "hub/art/cat_roots.webp" },
+    listening: { tier: "Root · Immersion", title: "Active Listening", art: "hub/art/cat_roots.webp" },
+    islands: { tier: "Lower Trunk · Personal Core", title: "My Stories", art: "hub/art/cat_stories.webp" },
+    verbs: { tier: "Upper Trunk · Structure", title: "Verbs & Patterns", art: "hub/art/cat_grammar.webp" },
+    sounds: { tier: "Left Bough · Ear & Mouth", title: "Lisbon Sounds", art: "hub/art/cat_sounds.webp" },
+    bridge: { tier: "Right Bough · RO ↔ PT", title: "RO ↔ PT & Traps", art: "hub/art/cat_bridge.webp" },
+    flashcards: { tier: "Canopy · Daily Recall", title: "Smart Cards", art: "hub/art/cat_cards.webp" },
+    daily: { tier: "Canopy · Rhythm", title: "Daily Plan", art: "hub/art/cat_cards.webp" },
+    numbers: { tier: "Canopy · Real Life", title: "Numbers & Time", art: "hub/art/cat_courtyard.webp" },
+    guides: { tier: "Canopy · Studio Shelf", title: "Guides & Anki", art: "hub/art/cat_courtyard.webp" },
+  };
+
+  function renderCategoryHero(route, desc, extraHtml) {
+    const m = CATEGORY_HERO_META[route] || CATEGORY_HERO_META.words;
+    return `
+      <section class="cat-hero">
+        <div class="cat-hero-media" aria-hidden="true">
+          <img class="cat-hero-img" src="${esc(m.art)}" alt="" decoding="async" />
+          <div class="cat-hero-scrim"></div>
+        </div>
+        <div class="cat-hero-body">
+          <div class="cat-hero-tier">${esc(m.tier)}</div>
+          <h1 class="cat-hero-title">${esc(m.title)}</h1>
+          <p class="cat-hero-desc">${desc}</p>
+          ${extraHtml || ""}
+        </div>
+      </section>
+    `;
+  }
+
+  function computeTreeProgress() {
+    const out = {};
+    const meta = HUB.meta || {};
+    const tk = todayKey();
+    const checks = state.dailyChecks[tk] || {};
+    const blocks = state.busyFloor ? (meta.routine_blocks || []).filter((b) => b.busy_floor) : (meta.routine_blocks || []);
+    const doneBlocks = blocks.filter((b) => checks[b.id]).length;
+    const dailyPct = blocks.length ? Math.round((doneBlocks / blocks.length) * 100) : 0;
+
+    out.daily = {
+      pct: dailyPct,
+      badge: `${doneBlocks}/${blocks.length}`,
+      active: doneBlocks > 0,
+    };
+
+    try {
+      const allCards = buildAllFlashcards();
+      const store = loadFsrsStore();
+      const allStats = getDeckQueueStats(allCards, store, "all", state.fcExtraNew);
+      const touchedTotal = Object.keys(store.cards || {}).length;
+      const overallPct = allCards.length ? Math.round((touchedTotal / allCards.length) * 100) : 0;
+      out.flashcards = {
+        pct: Math.max(overallPct, allStats.reviewedToday + allStats.learnedToday > 0 ? 18 : 0),
+        badge: allStats.orderedQueue.length > 0 ? `${allStats.orderedQueue.length} due` : "Done",
+        active: allStats.orderedQueue.length > 0,
+      };
+
+      const calcDecks = (deckIds) => {
+        let total = 0;
+        let touched = 0;
+        for (const c of allCards) {
+          if (deckIds.includes(c.deck)) {
+            total += 1;
+            if (store.cards[c.id]) touched += 1;
+          }
+        }
+        const pct = total ? Math.round((touched / total) * 100) : 0;
+        return { pct, active: touched > 0 };
+      };
+
+      out.sounds = calcDecks(["01_sounds"]);
+      out.islands = calcDecks(["02_islands_b1", "02_islands_b2", "02_islands_qa"]);
+      out.verbs = calcDecks(["03_verbs_200", "03_verbs_core15", "04_grammar"]);
+      out.bridge = calcDecks(["05_shield"]);
+      out.numbers = calcDecks(["06_numbers"]);
+
+      // Roots glow warmly as daily / card energy flows upward
+      const rootGlow = dailyPct > 0 || touchedTotal > 0;
+      const rootPct = Math.min(100, Math.max(dailyPct, overallPct));
+      out.words = { pct: rootPct, active: rootGlow };
+      out.sentences = { pct: rootPct, active: rootGlow };
+      out.listening = { pct: rootPct, active: rootGlow };
+      out.guides = { pct: dailyPct > 0 ? 25 : 0, active: false };
+    } catch (e) {}
+
+    return out;
+  }
+
+  // ===== VIEW: DAILY PLAN (#daily, alias #today) =====
+  function renderDaily(root) {
     const meta = HUB.meta;
     const tk = todayKey();
     const checks = state.dailyChecks[tk] || {};
@@ -877,7 +995,7 @@
     const todayDow = new Date().getDay();
     const todayRhythm = meta.weekly_rhythm.find((w) => w.day_idx === todayDow) || meta.weekly_rhythm[0];
     const activePhaseObj = meta.roadmap.find((r) => r.phase === state.phase) || meta.roadmap[0];
-    const isDesktopWide = typeof window !== "undefined" && typeof window.innerWidth === "number" ? window.innerWidth >= 960 : true;
+    const desktopWide = isDesktopWide();
 
     let fcReadyCount = 0;
     try {
@@ -885,45 +1003,24 @@
       fcReadyCount = fcStats.orderedQueue.length;
     } catch (e) {}
 
+    const heroExtras = `
+      <div class="hero-progress-wrap" style="margin-top:14px">
+        <div class="hero-progress-meta">
+          <span>Today's Progress · ${doneCount} of ${blocks.length} blocks complete · Streak: ${streak} ${streak === 1 ? "day" : "days"}</span>
+          <span>${pctDone}%</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuenow="${pctDone}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's study completion">
+          <div class="progress-fill" style="width:${pctDone}%"></div>
+        </div>
+      </div>
+      <div class="hero-actions" style="margin-top:12px">
+        <button class="btn btn-lemon hero-cta-primary" id="btn-today-flashcards">Start Smart Cards (${fcReadyCount} ready)</button>
+        <button class="btn hero-guide-btn" id="btn-today-guides">System Method &amp; Guides</button>
+      </div>
+    `;
+
     root.innerHTML = `
-      <section class="hero-banner">
-        <div class="wada-ribbon" aria-hidden="true">
-          <span class="wr-lincoln"></span>
-          <span class="wr-lake"></span>
-          <span class="wr-lemon"></span>
-          <span class="wr-cobalt"></span>
-        </div>
-        <div class="hero-inner">
-          <div class="hero-eyebrow">
-            <span>Patrick's European Portuguese (pt-PT) Studio</span>
-            <span class="hero-phase-chip">Phase ${state.phase} · ${esc(activePhaseObj.timeline)}</span>
-          </div>
-          <h1>Olá Patrick — Ready for Today's ${state.busyFloor ? "20-Min Floor" : "50-Min Focus Loop"}?</h1>
-          <p>Lisbon sounds, 10 personal Islands, verbs, grammar, and 2,511 FSRS flashcards — strictly pt-PT.</p>
-
-          <div class="hero-progress-wrap">
-            <div class="hero-progress-meta">
-              <span>Daily Progress · ${doneCount} of ${blocks.length} blocks complete</span>
-              <span>${pctDone}%</span>
-            </div>
-            <div class="progress-track" role="progressbar" aria-valuenow="${pctDone}" aria-valuemin="0" aria-valuemax="100" aria-label="Today's study completion">
-              <div class="progress-fill" style="width:${pctDone}%"></div>
-            </div>
-          </div>
-
-          <div class="hero-stats">
-            <div class="hero-stat"><span>Flashcards Ready</span><strong>${fcReadyCount} due / new</strong></div>
-            <div class="hero-stat"><span>Active Streak</span><strong>${streak} ${streak === 1 ? "day" : "days"}</strong></div>
-            <div class="hero-stat"><span>Today's Twist</span><strong>${esc(todayRhythm.day)}</strong></div>
-            <div class="hero-stat"><span>Library</span><strong>2,511 + 5k Core</strong></div>
-          </div>
-
-          <div class="hero-actions">
-            <button class="btn btn-lemon hero-cta-primary" id="btn-today-flashcards">Start Today's Flashcards (${fcReadyCount} ready)</button>
-            <button class="btn hero-guide-btn" id="btn-today-guides">System Method &amp; Guides</button>
-          </div>
-        </div>
-      </section>
+      ${renderCategoryHero("daily", `Olá Patrick — ready for today's ${state.busyFloor ? "20-minute floor" : "50-minute focus loop"}? Phase ${state.phase} (${esc(activePhaseObj.timeline)}) · Today: ${esc(todayRhythm.day)}.`, heroExtras)}
 
       <div class="today-grid">
         <!-- Daily Checklist Card -->
@@ -963,14 +1060,14 @@
         <!-- Live Session Timers & Active Phase Card -->
         <div class="card">
           <h2 class="card-title">Focus &amp; Fluency Timer</h2>
-          <p class="card-sub">Huberman 60s focus lock, 15s micro-break replay, and Wednesday 4/3/2 Speaking Sprint.</p>
+          <p class="card-sub">60-second focus lock, 15-second eyes-closed replay break, and the 4/3/2 Speaking Sprint.</p>
           <div class="timer-box">
             <div class="timer-label" id="timer-label">${esc(timerState.label)}</div>
             <div class="timer-display" id="timer-display">${formatSec(timerState.remaining)}</div>
             <div class="timer-presets">
-              <button class="btn btn-sm" data-preset="60" data-plabel="Huberman 60s Focus Lock (breathe &amp; fixate)">1m Focus</button>
+              <button class="btn btn-sm" data-preset="60" data-plabel="60s Focus Lock (breathe &amp; fixate)">1m Focus</button>
               <button class="btn btn-sm" data-preset="15" data-plabel="15s Eyes-Closed Micro-Break (replay!)">15s Break</button>
-              <button class="btn btn-sm" data-preset="900" data-plabel="15-Min Active Recall / Shadowing">15m Block</button>
+              <button class="btn btn-sm" data-preset="900" data-plabel="15-Min Spoken Active Recall / Shadowing">15m Block</button>
               <button class="btn btn-sm" data-preset="600" data-plabel="10-Min New Lines / Output Push">10m Block</button>
               <button class="btn btn-sm btn-warm" id="btn-432-sprint">4/3/2 Sprint</button>
             </div>
@@ -994,8 +1091,8 @@
         </div>
       </div>
 
-      <!-- Weekly Rhythm (Progressive Disclosure — collapsed by default on mobile) -->
-      <details class="fold-card" ${isDesktopWide ? "open" : ""}>
+      <!-- Weekly Rhythm (Progressive Disclosure) -->
+      <details class="fold-card" ${desktopWide ? "open" : ""}>
         <summary class="fold-summary">
           <div class="fold-summary-main">
             <span class="fold-summary-title">Weekly Rhythm · Today: ${esc(todayRhythm.day)}</span>
@@ -1016,25 +1113,27 @@
         </div>
       </details>
 
-      <!-- Logical Study Path Cards (Progressive Disclosure — collapsed by default on mobile) -->
-      <details class="fold-card" ${isDesktopWide ? "open" : ""}>
+      <!-- Quick Jump Directory -->
+      <details class="fold-card" ${desktopWide ? "open" : ""}>
         <summary class="fold-summary">
           <div class="fold-summary-main">
-            <span class="fold-summary-title">Complete Study System · Steps 1 → 7</span>
-            <span class="fold-summary-sub">Work top-to-bottom: Sound Lock (Week 1), Language Islands, Verbs &amp; Grammar, Shield, Numbers, Core 2,500 &amp; Anki.</span>
+            <span class="fold-summary-title">All Study Rooms on Your Tree</span>
+            <span class="fold-summary-sub">Jump straight to any Root, Trunk, Branch, or Canopy room.</span>
           </div>
           <span class="fold-chevron" aria-hidden="true">⌄</span>
         </summary>
         <div class="fold-body">
           <div class="grid-4" style="margin-top:12px">
-            <button class="step-card" data-jump="sounds"><span class="step-card-num">Step 1 · Week 1</span><span class="step-card-title">Sound Trainer &amp; Bridge</span><span class="step-card-desc">Only 5 new sounds, 75 minimal pairs, 20 Lisbon twisters, ear quiz &amp; printable one-pager.</span></button>
-            <button class="step-card" data-jump="islands"><span class="step-card-num">Step 2 · Weeks 1–6</span><span class="step-card-title">10 Language Islands</span><span class="step-card-desc">600 bespoke lines about your life, AI, design, classical music, via ferrata &amp; 3 mini-speeches.</span></button>
-            <button class="step-card" data-jump="verbs"><span class="step-card-num">Step 3 · Weeks 3–12</span><span class="step-card-title">Verbs &amp; Grammar</span><span class="step-card-desc">Top 200 verbs (800 lines), Core 15 all tenses (120), &amp; Unlabeled A1–B2 Grammar (400).</span></button>
-            <button class="step-card" data-jump="shield"><span class="step-card-num">Step 4 · Ongoing</span><span class="step-card-title">False-Friends Shield</span><span class="step-card-desc">24 false friends, 120 vivid Campayo mnemonics, 20 Portugal-vs-Brazil traps &amp; quizzes.</span></button>
-            <button class="step-card" data-jump="numbers"><span class="step-card-num">Step 5 · Week 1 Blitz</span><span class="step-card-title">Numbers, Prices &amp; Time</span><span class="step-card-desc">300 sequential entries (0–100M, euros, Lisbon time, days) + ~14.5-min loop &amp; ear quiz.</span></button>
-            <button class="step-card" data-jump="core"><span class="step-card-num">Step 6 · Months 2–6</span><span class="step-card-title">Core 2,500 &amp; Audio Vault</span><span class="step-card-desc">Searchable Top 2,500 Words &amp; Sentences + all 104 Lisbon &amp; RO→PT .m4a tracks.</span></button>
-            <button class="step-card" data-jump="resources"><span class="step-card-num">Step 7 · Daily Tools</span><span class="step-card-title">Anki FSRS &amp; Resources</span><span class="step-card-desc">1-click Master .apkg deck, 6 built-in System Guides, Portugal podcasts, &amp; copy-ready AI prompts.</span></button>
-            <button class="step-card" id="jump-phone-modal"><span class="step-card-num">Anywhere · Mobile</span><span class="step-card-title">Open on Your Phone</span><span class="step-card-desc">Scan a QR code to study, shadow, and drill flashcards offline on Android or iPhone.</span></button>
+            <button class="step-card" data-jump="words"><span class="step-card-num">Root · Base</span><span class="step-card-title">Base Words</span><span class="step-card-desc">Top 2,500 most-used Portugal words with Romanian &amp; English cues.</span></button>
+            <button class="step-card" data-jump="sentences"><span class="step-card-num">Root · Base</span><span class="step-card-title">Base Sentences</span><span class="step-card-desc">Top 2,500 real sentences, including 500 everyday Lisbon scenes.</span></button>
+            <button class="step-card" data-jump="listening"><span class="step-card-num">Root · Immersion</span><span class="step-card-title">Active Listening</span><span class="step-card-desc">All 128 Lisbon audio tracks &amp; continuous chapter playlists.</span></button>
+            <button class="step-card" data-jump="islands"><span class="step-card-num">Lower Trunk</span><span class="step-card-title">My Stories</span><span class="step-card-desc">600 personal lines across 10 Islands + 32 Q&amp;A reflex drills.</span></button>
+            <button class="step-card" data-jump="verbs"><span class="step-card-num">Upper Trunk</span><span class="step-card-title">Verbs &amp; Patterns</span><span class="step-card-desc">Top 200 verbs (800), Core 15 tenses (120) &amp; 400 pattern lines.</span></button>
+            <button class="step-card" data-jump="sounds"><span class="step-card-num">Left Branch</span><span class="step-card-title">Lisbon Sounds</span><span class="step-card-desc">Only 5 new sounds, 75 minimal pairs, ear quiz &amp; 20 fast lines.</span></button>
+            <button class="step-card" data-jump="bridge"><span class="step-card-num">Right Branch</span><span class="step-card-title">RO ↔ PT &amp; Traps</span><span class="step-card-desc">Romanian shortcuts, 24 false friends, 120 memory tricks &amp; Brazil traps.</span></button>
+            <button class="step-card" data-jump="numbers"><span class="step-card-num">Canopy</span><span class="step-card-title">Numbers &amp; Time</span><span class="step-card-desc">300 numbers, euro prices, Lisbon clock times, dates &amp; ear quiz.</span></button>
+            <button class="step-card" data-jump="guides"><span class="step-card-num">Canopy</span><span class="step-card-title">Guides &amp; Anki</span><span class="step-card-desc">6 built-in guides, Anki sync decks, Portugal podcasts &amp; AI prompts.</span></button>
+            <button class="step-card" id="jump-phone-modal"><span class="step-card-num">Anywhere · Mobile</span><span class="step-card-title">Open on Your Phone</span><span class="step-card-desc">Scan a QR code to study and listen offline on Android or iPhone.</span></button>
           </div>
         </div>
       </details>
@@ -1118,17 +1217,13 @@
     const pairs = p1.minimal_pairs.filter((m) => m.day === dayObj.day);
 
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Step 1 · Week-1 Sound Lock</div>
-        <h1 class="page-title">Portugal Sound &amp; Minimal-Pair Trainer</h1>
-        <p class="page-desc">You already own 4 of Lisbon's signature sounds from Romanian (î, ă, ș, j). Spend 15 minutes/day in Week 1 locking in the only 5 new sounds plus 20 fast Lisbon vowel-compression sentences.</p>
-      </div>
+      ${renderCategoryHero("sounds", "You already own 4 of Lisbon's signature sounds from Romanian (î, ă, ș, j). Practice the only 5 new sounds plus 20 fast Lisbon lines.")}
 
       <div class="tabs no-print">
-        <button class="tab-btn ${state.soundsTab === "pairs" ? "active" : ""}" data-stab="pairs">5-Day Minimal Pairs (75)</button>
-        <button class="tab-btn ${state.soundsTab === "quiz" ? "active" : ""}" data-stab="quiz">🎧 Ear-Test Quiz</button>
-        <button class="tab-btn ${state.soundsTab === "twisters" ? "active" : ""}" data-stab="twisters">20 Lisbon Compression Lines</button>
-        <button class="tab-btn ${state.soundsTab === "onepager" ? "active" : ""}" data-stab="onepager">🖨️ Printable RO→pt-PT One-Pager</button>
+        <button class="tab-btn ${state.soundsTab === "pairs" ? "active" : ""}" data-stab="pairs">5-Day Sound Pairs (75)</button>
+        <button class="tab-btn ${state.soundsTab === "quiz" ? "active" : ""}" data-stab="quiz">Ear Quiz</button>
+        <button class="tab-btn ${state.soundsTab === "twisters" ? "active" : ""}" data-stab="twisters">20 Fast Lisbon Lines</button>
+        <button class="tab-btn ${state.soundsTab === "onepager" ? "active" : ""}" data-stab="onepager">Print Cheat Sheet</button>
       </div>
 
       ${state.soundsTab === "pairs" ? `
@@ -1381,33 +1476,35 @@
     const filtered = getFilteredIslands();
 
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Step 2 · Weeks 1–6 Personal Speaking Core</div>
-        <h1 class="page-title">Patrick's 10 Custom Language Islands (600 Lines)</h1>
-        <p class="page-desc">Strictly natural Portugal Portuguese tailored to your actual life—cafés, AI workflows, psychology &amp; design, classical music, via ferrata vlogs, topic pivots, and 3 chronological mini-speeches.</p>
-      </div>
+      ${renderCategoryHero("islands", "600 natural Portugal sentences built around your real life — cafés, AI work, design, classical music, via ferrata, and 3 mini-speeches.")}
 
       <div class="tabs">
-        <button class="tab-btn ${state.islandsMode === "browse" ? "active" : ""}" data-imode="browse">📖 Read, Listen &amp; Shadow</button>
-        <button class="tab-btn ${state.islandsMode === "recall" ? "active" : ""}" data-imode="recall">🗣️ Spoken Active Recall</button>
-        <button class="tab-btn ${state.islandsMode === "qa" ? "active" : ""}" data-imode="qa">💬 Q&amp;A Direct Reflex (${p2.qa_reflex_pairs.length})</button>
-        <button class="tab-btn ${state.islandsMode === "tracks" ? "active" : ""}" data-imode="tracks">🎧 Full .m4a Audio Loops (10)</button>
+        <button class="tab-btn ${state.islandsMode === "browse" ? "active" : ""}" data-imode="browse">Read &amp; Shadow</button>
+        <button class="tab-btn ${state.islandsMode === "recall" ? "active" : ""}" data-imode="recall">Speak Out Loud</button>
+        <button class="tab-btn ${state.islandsMode === "qa" ? "active" : ""}" data-imode="qa">Q&amp;A Reflex (${p2.qa_reflex_pairs.length})</button>
+        <button class="tab-btn ${state.islandsMode === "tracks" ? "active" : ""}" data-imode="tracks">Story Loops (10)</button>
       </div>
 
       ${state.islandsMode !== "tracks" && state.islandsMode !== "qa" ? `
-        <div class="toolbar">
-          <select id="isl-batch" class="select-input">
-            <option value="all" ${state.islandsBatch === "all" ? "selected" : ""}>All 600 Lines (Batches 1 &amp; 2)</option>
-            <option value="1" ${state.islandsBatch === "1" ? "selected" : ""}>Batch 1 · Core 300 (Start Here!)</option>
-            <option value="2" ${state.islandsBatch === "2" ? "selected" : ""}>Batch 2 · Identity &amp; Stories 300</option>
-          </select>
-          <select id="isl-select" class="select-input" style="max-width:290px">
-            <option value="all">${state.islandsBatch === "all" ? "All 10 Islands" : `All Batch ${state.islandsBatch} Islands`}</option>
-            ${p2.islands.filter((isl) => state.islandsBatch === "all" || String(isl.batch) === String(state.islandsBatch)).map((isl) => `<option value="${esc(isl.id)}" ${state.islandsFilter === isl.id ? "selected" : ""}>${esc(isl.title)} (${isl.count})</option>`).join("")}
-          </select>
-          <input id="isl-search" class="search-input" type="search" placeholder="Search PT, Romanian, or English..." value="${esc(state.islandsSearch)}" />
-          <span class="pill pill-accent" id="isl-count-pill">${filtered.length} lines</span>
-        </div>
+        <details class="filter-drawer" ${isDesktopWide() ? "open" : ""}>
+          <summary class="filter-drawer-summary">
+            <span>Filters</span>
+            <span class="pill pill-accent" id="isl-count-pill">${filtered.length} lines</span>
+            <span class="filter-drawer-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="toolbar">
+            <select id="isl-batch" class="select-input">
+              <option value="all" ${state.islandsBatch === "all" ? "selected" : ""}>All 600 Lines (Batches 1 &amp; 2)</option>
+              <option value="1" ${state.islandsBatch === "1" ? "selected" : ""}>Batch 1 · Everyday Core (300)</option>
+              <option value="2" ${state.islandsBatch === "2" ? "selected" : ""}>Batch 2 · Stories &amp; Identity (300)</option>
+            </select>
+            <select id="isl-select" class="select-input" style="max-width:290px">
+              <option value="all">${state.islandsBatch === "all" ? "All 10 Islands" : `All Batch ${state.islandsBatch} Islands`}</option>
+              ${p2.islands.filter((isl) => state.islandsBatch === "all" || String(isl.batch) === String(state.islandsBatch)).map((isl) => `<option value="${esc(isl.id)}" ${state.islandsFilter === isl.id ? "selected" : ""}>${esc(isl.title)} (${isl.count})</option>`).join("")}
+            </select>
+            <input id="isl-search" class="search-input" type="search" placeholder="Search Portuguese, Romanian, or English..." value="${esc(state.islandsSearch)}" />
+          </div>
+        </details>
       ` : ""}
 
       ${state.islandsMode === "browse" ? `
@@ -1586,58 +1683,73 @@
     ];
 
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Step 3 · Weeks 3–12 Grammar &amp; Conjugation Engine</div>
-        <h1 class="page-title">Top 200 Verbs, 15 Core Tenses &amp; Unlabeled Grammar</h1>
-        <p class="page-desc">Zero dry conjugation tables or textbook jargon—1,320 real spoken European Portuguese sentences designed to wire verb endings and structure straight into your mouth.</p>
-      </div>
+      ${renderCategoryHero("verbs", "Zero dry tables or textbook jargon — 1,320 spoken Portugal sentences that wire verbs and everyday patterns straight into your mouth.")}
 
       <div class="tabs">
         <button class="tab-btn ${state.verbsTab === "top200" ? "active" : ""}" data-vtab="top200">Top 200 Verbs (800)</button>
-        <button class="tab-btn ${state.verbsTab === "core15" ? "active" : ""}" data-vtab="core15">15 Core Verbs × All Tenses (120)</button>
-        <button class="tab-btn ${state.verbsTab === "grammar" ? "active" : ""}" data-vtab="grammar">Unlabeled Grammar A1–B2 (400)</button>
-        <button class="tab-btn ${state.verbsTab === "tracks" ? "active" : ""}" data-vtab="tracks">🎧 Pack 3 Audio Loops (8)</button>
+        <button class="tab-btn ${state.verbsTab === "core15" ? "active" : ""}" data-vtab="core15">15 Core Verbs (120)</button>
+        <button class="tab-btn ${state.verbsTab === "grammar" ? "active" : ""}" data-vtab="grammar">Everyday Patterns (400)</button>
+        <button class="tab-btn ${state.verbsTab === "tracks" ? "active" : ""}" data-vtab="tracks">Audio Loops (8)</button>
       </div>
 
       ${state.verbsTab === "top200" ? `
-        <div class="toolbar">
-          <div style="display:flex;gap:5px;flex-wrap:wrap">
-            ${["A1", "A2", "B1", "ALL"].map((lv) => `<button class="tab-btn ${state.verbsLevel === lv ? "active" : ""}" data-vlevel="${lv}">${lv === "ALL" ? "All 800" : lv}</button>`).join("")}
+        <details class="filter-drawer" ${isDesktopWide() ? "open" : ""}>
+          <summary class="filter-drawer-summary">
+            <span>Filters</span>
+            <span class="pill pill-accent" id="v-count-pill">${currentItems.length} lines</span>
+            <span class="filter-drawer-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="toolbar">
+            <div style="display:flex;gap:5px;flex-wrap:wrap">
+              ${[["A1", "Starter"], ["A2", "Everyday"], ["B1", "Fluent"], ["ALL", "All 800"]].map(([lv, lbl]) => `<button class="tab-btn ${state.verbsLevel === lv ? "active" : ""}" data-vlevel="${lv}">${lbl}</button>`).join("")}
+            </div>
+            <input id="v-search" class="search-input" type="search" placeholder="Search verb, Portuguese, Romanian, English..." value="${esc(state.verbsSearch)}" />
+            <button class="btn btn-sm ${state.verbsMode === "recall" ? "btn-warm" : "btn-soft"}" id="v-toggle-mode">${state.verbsMode === "recall" ? "Back to List" : "Speak Out Loud"}</button>
           </div>
-          <input id="v-search" class="search-input" type="search" placeholder="Filter by verb, PT, RO, EN..." value="${esc(state.verbsSearch)}" />
-          <button class="btn btn-sm ${state.verbsMode === "recall" ? "btn-warm" : "btn-soft"}" id="v-toggle-mode">${state.verbsMode === "recall" ? "📖 Back to List" : "🗣️ Active Recall"}</button>
-          <span class="pill pill-accent" id="v-count-pill">${currentItems.length} lines</span>
-        </div>
+        </details>
       ` : ""}
 
       ${state.verbsTab === "core15" ? `
-        <div class="toolbar">
-          <select id="c15-verb" class="select-input">
-            <option value="all">All 15 Core Verbs (120)</option>
-            ${core15Names.map((v) => `<option value="${esc(v)}" ${state.core15Verb === v ? "selected" : ""}>${esc(v)}</option>`).join("")}
-          </select>
-          <select id="c15-tense" class="select-input">
-            <option value="all">All 8 Tenses &amp; Moods</option>
-            ${tenseList.map(([tid, tlbl]) => `<option value="${tid}" ${state.core15Tense === tid ? "selected" : ""}>${esc(tlbl)}</option>`).join("")}
-          </select>
-          <button class="btn btn-sm ${state.verbsMode === "recall" ? "btn-warm" : "btn-soft"}" id="v-toggle-mode">${state.verbsMode === "recall" ? "📖 Back to List" : "🗣️ Active Recall"}</button>
-          <span class="pill pill-accent">${currentItems.length} lines</span>
-        </div>
+        <details class="filter-drawer" ${isDesktopWide() ? "open" : ""}>
+          <summary class="filter-drawer-summary">
+            <span>Filters</span>
+            <span class="pill pill-accent">${currentItems.length} lines</span>
+            <span class="filter-drawer-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="toolbar">
+            <select id="c15-verb" class="select-input">
+              <option value="all">All 15 Core Verbs (120)</option>
+              ${core15Names.map((v) => `<option value="${esc(v)}" ${state.core15Verb === v ? "selected" : ""}>${esc(v)}</option>`).join("")}
+            </select>
+            <select id="c15-tense" class="select-input">
+              <option value="all">All 8 Time Forms</option>
+              ${tenseList.map(([tid, tlbl]) => `<option value="${tid}" ${state.core15Tense === tid ? "selected" : ""}>${esc(tlbl)}</option>`).join("")}
+            </select>
+            <button class="btn btn-sm ${state.verbsMode === "recall" ? "btn-warm" : "btn-soft"}" id="v-toggle-mode">${state.verbsMode === "recall" ? "Back to List" : "Speak Out Loud"}</button>
+          </div>
+        </details>
       ` : ""}
 
       ${state.verbsTab === "grammar" ? `
-        <div class="toolbar">
-          <div style="display:flex;gap:5px;flex-wrap:wrap">
-            ${["A1", "A2", "B1", "B2"].map((lv) => `<button class="tab-btn ${state.grammarLevel === lv ? "active" : ""}" data-glvl="${lv}">${lv}</button>`).join("")}
+        <details class="filter-drawer" ${isDesktopWide() ? "open" : ""}>
+          <summary class="filter-drawer-summary">
+            <span>Filters</span>
+            <span class="pill pill-accent">${currentItems.length} lines</span>
+            <span class="filter-drawer-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="toolbar">
+            <div style="display:flex;gap:5px;flex-wrap:wrap">
+              ${[["A1", "Stage 1"], ["A2", "Stage 2"], ["B1", "Stage 3"], ["B2", "Stage 4"]].map(([lv, lbl]) => `<button class="tab-btn ${state.grammarLevel === lv ? "active" : ""}" data-glvl="${lv}">${lbl}</button>`).join("")}
+            </div>
+            <select id="g-set" class="select-input">
+              <option value="0" ${state.grammarSet === 0 ? "selected" : ""}>All 10 Sets (100 lines)</option>
+              ${Array.from({ length: 10 }, (_, i) => i + 1).map((n) => `<option value="${n}" ${state.grammarSet === n ? "selected" : ""}>Set ${String(n).padStart(2, "0")} (10 lines)</option>`).join("")}
+            </select>
+            <button class="btn btn-sm ${state.verbsMode === "recall" ? "btn-warm" : "btn-soft"}" id="v-toggle-mode">${state.verbsMode === "recall" ? "Back to List" : "Speak Out Loud"}</button>
+            ${activeSetMeta ? `<button class="btn btn-sm" id="g-hint-toggle">${state.grammarShowHint ? "Hide Pattern Cue" : "Peek 1-Line Cue"}</button>` : ""}
           </div>
-          <select id="g-set" class="select-input">
-            <option value="0" ${state.grammarSet === 0 ? "selected" : ""}>All 10 Sets (${state.grammarLevel} · 100 lines)</option>
-            ${Array.from({ length: 10 }, (_, i) => i + 1).map((n) => `<option value="${n}" ${state.grammarSet === n ? "selected" : ""}>${state.grammarLevel} · Set ${String(n).padStart(2, "0")} (10 lines)</option>`).join("")}
-          </select>
-          <button class="btn btn-sm ${state.verbsMode === "recall" ? "btn-warm" : "btn-soft"}" id="v-toggle-mode">${state.verbsMode === "recall" ? "📖 Back to List" : "🗣️ Active Recall"}</button>
-          ${activeSetMeta ? `<button class="btn btn-sm" id="g-hint-toggle">${state.grammarShowHint ? "Hide Pattern Cue" : "💡 Curious? Peek 1-Line Cue"}</button>` : ""}
-        </div>
-        ${activeSetMeta && state.grammarShowHint ? `<div class="mnemonic-box" style="margin-bottom:14px"><strong>Optional Intuitive Cue (${state.grammarLevel} · Set ${String(state.grammarSet).padStart(2, "0")}):</strong> ${esc(activeSetMeta.hidden_hint)}</div>` : ""}
+        </details>
+        ${activeSetMeta && state.grammarShowHint ? `<div class="mnemonic-box" style="margin-bottom:14px"><strong>Pattern Cue (Set ${String(state.grammarSet).padStart(2, "0")}):</strong> ${esc(activeSetMeta.hidden_hint)}</div>` : ""}
       ` : ""}
 
       ${state.verbsTab === "tracks" ? `
@@ -1785,6 +1897,7 @@
 
   function renderShield(root) {
     const p4 = HUB.pack4;
+    const meta = HUB.meta;
     const cats = Array.from(new Set(p4.non_cognates.map((n) => n.category)));
     const q = state.shieldSearch.trim().toLowerCase();
     const ncFiltered = p4.non_cognates.filter((n) => {
@@ -1794,23 +1907,57 @@
     });
 
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Step 4 · Selective Memory &amp; Trap Protection</div>
-        <h1 class="page-title">False-Friends &amp; Mnemonic Shield</h1>
-        <p class="page-desc">Skip the 60–70% obvious Latin cognates you already know. Save your vivid memory hooks strictly for the 24 False Friends, 120 non-cognate workhorse words, and 20 Portugal-vs-Brazil traps.</p>
-      </div>
+      ${renderCategoryHero("bridge", "Your Romanian advantage in one place: 5 shared sounds, 6 Latin sound shortcuts, 6 structural differences, plus 24 false friends, 120 memory tricks, and 20 Brazil traps.")}
 
       <div class="tabs">
-        <button class="tab-btn ${state.shieldTab === "ff" ? "active" : ""}" data-shtab="ff">⚠️ 24 False Friends</button>
-        <button class="tab-btn ${state.shieldTab === "nc" ? "active" : ""}" data-shtab="nc">🧠 120 Non-Cognate Mnemonics</button>
-        <button class="tab-btn ${state.shieldTab === "br" ? "active" : ""}" data-shtab="br">🇵🇹 Portugal vs. Brazil (20)</button>
-        <button class="tab-btn ${state.shieldTab === "anchors" ? "active" : ""}" data-shtab="anchors">⚓ 6 Grammar Anchors</button>
-        <button class="tab-btn ${state.shieldTab === "quiz" ? "active" : ""}" data-shtab="quiz">🎯 Interactive Trap Quiz</button>
+        <button class="tab-btn ${state.shieldTab === "shortcuts" ? "active" : ""}" data-shtab="shortcuts">RO ↔ PT Shortcuts</button>
+        <button class="tab-btn ${state.shieldTab === "ff" ? "active" : ""}" data-shtab="ff">False Friends (24)</button>
+        <button class="tab-btn ${state.shieldTab === "nc" ? "active" : ""}" data-shtab="nc">Memory Tricks (120)</button>
+        <button class="tab-btn ${state.shieldTab === "br" ? "active" : ""}" data-shtab="br">Portugal vs. Brazil (20)</button>
+        <button class="tab-btn ${state.shieldTab === "anchors" ? "active" : ""}" data-shtab="anchors">6 Pattern Anchors</button>
+        <button class="tab-btn ${state.shieldTab === "quiz" ? "active" : ""}" data-shtab="quiz">Trap Quiz</button>
       </div>
 
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">
         ${p4.audio_tracks.map((t) => `<button class="btn btn-sm btn-soft" data-track="${esc(t.file)}" data-ttitle="${esc(t.title)}">▶ ${esc(t.title)}</button>`).join("")}
       </div>
+
+      ${state.shieldTab === "shortcuts" ? `
+        <div class="card">
+          <h2 class="card-title">1. Your 5 Romanian Sound Superpowers</h2>
+          <p class="card-sub">Lisbon sounds you already pronounce naturally from Romanian.</p>
+          <div class="table-wrap cards-on-mobile"><table class="data-table">
+            <thead><tr><th>pt-PT Spelling</th><th>Lisbon Sound</th><th>Romanian Match</th><th>Why It's Easy</th></tr></thead>
+            <tbody>
+              ${meta.bridge_superpowers.map((s) => `<tr><td class="cell-hero" data-label="Spelling"><strong>${esc(s.feature)}</strong></td><td data-label="Lisbon Sound">${esc(s.lisbon)}</td><td data-label="Romanian Match"><strong style="color:var(--lake)">${esc(s.ro)}</strong></td><td data-label="Why It's Easy">${esc(s.why)}</td></tr>`).join("")}
+            </tbody>
+          </table></div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">2. The 6 Latin Sound-Shift Shortcuts (RO ↔ pt-PT)</h2>
+          <p class="card-sub">Decode thousands of Portuguese words automatically from Romanian.</p>
+          <div class="table-wrap cards-on-mobile"><table class="data-table">
+            <thead><tr><th>Pattern</th><th>Romanian</th><th>European Portuguese</th><th>Meaning</th></tr></thead>
+            <tbody>
+              ${meta.sound_laws.map((l) => `<tr><td data-label="Pattern"><strong>${esc(l.law)}</strong></td><td data-label="Romanian" style="color:var(--lake)">${esc(l.ro)}</td><td class="cell-hero" data-label="Portugal"><strong style="color:var(--accent)">${esc(l.pt)}</strong></td><td data-label="Meaning">${esc(l.meaning)}</td></tr>`).join("")}
+            </tbody>
+          </table></div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">3. The 6 Key Structural Differences</h2>
+          <p class="card-sub">The only 6 places where Portuguese builds sentences differently from Romanian.</p>
+          <div class="grid-2">
+            ${meta.structural_deltas.map((d) => `
+              <div style="padding:13px 15px;border:1px solid var(--border);border-left:3px solid var(--cobalt);border-radius:0 var(--radius-sm) var(--radius-sm) 0;background:var(--bg-subtle)">
+                <div style="font-weight:800;color:var(--accent);margin-bottom:4px">${d.num}. ${esc(d.title)}</div>
+                <div style="font-size:13.5px;color:var(--text-muted)">${esc(d.rule)}</div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      ` : ""}
 
       ${state.shieldTab === "ff" ? `
         <div class="grid-2">
@@ -1821,11 +1968,11 @@
                   <span style="font-size:20px;font-weight:800;color:var(--accent)">${esc(f.pt_pt)}</span>
                   <span class="pill pill-success" style="margin-left:8px">${esc(f.actual_en)}</span>
                 </div>
-                <button class="play-btn" data-clip="${esc(f.clip)}">▶</button>
+                <button class="play-btn" data-clip="${esc(f.clip)}" aria-label="Play ${esc(f.pt_pt)}">▶</button>
               </div>
               <div style="font-size:14px;color:var(--text-muted);margin-top:2px">RO meaning: <strong>${esc(f.actual_ro)}</strong></div>
               <div class="trap-banner">⚠️ Trap: ${esc(f.trap)} · Instead use: <u>${esc(f.correct_pt)}</u></div>
-              <div class="mnemonic-box"><strong>Mnemonic:</strong> ${esc(f.mnemonic)}</div>
+              <div class="mnemonic-box"><strong>Memory Trick:</strong> ${esc(f.mnemonic)}</div>
               <div class="sentence-note"><strong>${esc(f.example_pt)}</strong><br>${esc(f.example_ro)} · <em>${esc(f.example_en)}</em></div>
             </div>
           `).join("")}
@@ -1833,14 +1980,20 @@
       ` : ""}
 
       ${state.shieldTab === "nc" ? `
-        <div class="toolbar">
-          <select id="sh-cat" class="select-input">
-            <option value="all">All 6 Categories (120 words)</option>
-            ${cats.map((c) => `<option value="${esc(c)}" ${state.shieldCat === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
-          </select>
-          <input id="sh-search" class="search-input" type="search" placeholder="Search word, RO, EN, or mnemonic..." value="${esc(state.shieldSearch)}" />
-          <span class="pill pill-accent" id="sh-count-pill">${ncFiltered.length} words</span>
-        </div>
+        <details class="filter-drawer" ${isDesktopWide() ? "open" : ""}>
+          <summary class="filter-drawer-summary">
+            <span>Filters</span>
+            <span class="pill pill-accent" id="sh-count-pill">${ncFiltered.length} words</span>
+            <span class="filter-drawer-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="toolbar">
+            <select id="sh-cat" class="select-input">
+              <option value="all">All 6 Topics (120 words)</option>
+              ${cats.map((c) => `<option value="${esc(c)}" ${state.shieldCat === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
+            </select>
+            <input id="sh-search" class="search-input" type="search" placeholder="Search word, Romanian, English, or memory trick..." value="${esc(state.shieldSearch)}" />
+          </div>
+        </details>
         <div id="sh-nc-wrap" class="grid-2"></div>
       ` : ""}
 
@@ -2003,33 +2156,39 @@
     });
 
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Step 5 · Week-1 Rapid Bottleneck Blitz</div>
-        <h1 class="page-title">Numbers, Prices, Time &amp; Dates (300 Entries)</h1>
-        <p class="page-desc">Loop the Lisbon audio (~14.5 min at 1.0× or ~12.5 min at 1.25×) for 2–3 cumulative hours across Week 1 until Portugal numbers (<em>dezasseis, dezanove</em>), euro prices (<em>cêntimos</em>), and telling time become instant reflexes.</p>
-      </div>
+      ${renderCategoryHero("numbers", "Loop 300 Portugal numbers (dezasseis, dezanove), euro prices (cêntimos), clocks, and dates until they feel automatic.")}
 
       <div class="card">
-        <div style="font-weight:700;margin-bottom:8px">🎧 Continuous Lisbon Audio Loops</div>
+        <div style="font-weight:700;margin-bottom:8px">Continuous Lisbon Audio Loops</div>
         <div style="display:flex;gap:8px;flex-wrap:wrap">
           ${p5.audio_tracks.map((t) => `<button class="btn btn-sm btn-soft" data-track="${esc(t.file)}" data-ttitle="${esc(t.title)}">▶ ${esc(t.title)}</button>`).join("")}
         </div>
       </div>
 
       <div class="tabs">
-        <button class="tab-btn ${state.numbersMode === "browse" ? "active" : ""}" data-nmode="browse">🔢 Browse &amp; Auto-Loop</button>
-        <button class="tab-btn ${state.numbersMode === "quiz" ? "active" : ""}" data-nmode="quiz">🎧 Rapid Number Ear Quiz</button>
+        <button class="tab-btn ${state.numbersMode === "browse" ? "active" : ""}" data-nmode="browse">Browse &amp; Auto-Loop</button>
+        <button class="tab-btn ${state.numbersMode === "quiz" ? "active" : ""}" data-nmode="quiz">Number Ear Quiz</button>
       </div>
 
       ${state.numbersMode === "browse" ? `
-        <div class="toolbar">
-          <select id="num-cat" class="select-input">
-            <option value="ALL" ${state.numbersTab === "ALL" ? "selected" : ""}>All 300 Entries</option>
-            ${p5.categories.map((c) => `<option value="${esc(c)}" ${state.numbersTab === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
-          </select>
-          <input id="num-search" class="search-input" type="search" placeholder="Search 19, 3,50 €, terça-feira..." value="${esc(state.numbersSearch)}" />
+        <details class="filter-drawer" ${isDesktopWide() ? "open" : ""}>
+          <summary class="filter-drawer-summary">
+            <span>Filters</span>
+            <span class="pill pill-accent" id="loop-status-text">${filtered.length} items</span>
+            <span class="filter-drawer-chevron" aria-hidden="true">⌄</span>
+          </summary>
+          <div class="toolbar">
+            <select id="num-cat" class="select-input">
+              <option value="ALL" ${state.numbersTab === "ALL" ? "selected" : ""}>All 300 Entries</option>
+              ${p5.categories.map((c) => `<option value="${esc(c)}" ${state.numbersTab === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
+            </select>
+            <input id="num-search" class="search-input" type="search" placeholder="Search 19, 3,50 €, terça-feira..." value="${esc(state.numbersSearch)}" />
+          </div>
+        </details>
+
+        <div class="loop-bar">
           <button class="btn btn-primary btn-sm" id="btn-loop-toggle">▶ Start Auto-Loop</button>
-          <span id="loop-status-text" style="font-size:13px;color:var(--text-muted)">${filtered.length} items</span>
+          <span style="font-size:12.5px;color:var(--text-muted)">Hands-free sequential Lisbon pronunciation</span>
         </div>
 
         <div id="num-list-wrap" class="sentence-list"></div>
@@ -2128,14 +2287,16 @@
     }
   }
 
-  // ===== VIEW 6: PHASE 1 CORE 2,500 LIBRARY & 104 AUDIO TRACKS =====
-  function renderCore(root) {
+  // ===== ROOT VIEWS: BASE WORDS (#words), BASE SENTENCES (#sentences), ACTIVE LISTENING (#listening) =====
+  function renderCoreDataView(root, mode) {
+    state.coreTab = mode; // "words" | "sentences"
     const core = HUB.core;
     const PER_PAGE = 50;
+    const isWords = mode === "words";
 
     function getFilteredCoreRows() {
       const qNow = state.coreSearch.trim().toLowerCase();
-      if (state.coreTab === "words") {
+      if (isWords) {
         return core.words.filter((r) => {
           if (state.coreChapter !== 0 && r[1] !== state.coreChapter) return false;
           if (state.coreTag !== "all" && r[6] !== state.coreTag) return false;
@@ -2143,50 +2304,50 @@
           return true;
         });
       }
-      if (state.coreTab === "sentences") {
-        return core.sentences.filter((r) => {
-          if (state.coreChapter !== 0 && r[1] !== state.coreChapter) return false;
-          if (!matchesCoreSentenceTag(r[5], state.coreTag)) return false;
-          if (qNow && !(`${r[2]} ${r[3]} ${r[4]}`.toLowerCase().includes(qNow))) return false;
-          return true;
-        });
-      }
-      return [];
+      return core.sentences.filter((r) => {
+        if (state.coreChapter !== 0 && r[1] !== state.coreChapter) return false;
+        if (!matchesCoreSentenceTag(r[5], state.coreTag)) return false;
+        if (qNow && !(`${r[2]} ${r[3]} ${r[4]}`.toLowerCase().includes(qNow))) return false;
+        return true;
+      });
     }
 
     const initialRows = getFilteredCoreRows();
-    const activeAudioSet = core.audio_sets.find((a) => a.id === state.coreAudioSet) || core.audio_sets[0];
-
-    // Chapter audio quick-play link for current chapter
     const chIdx = state.coreChapter >= 1 && state.coreChapter <= 25 ? state.coreChapter - 1 : 0;
-    const ptSet = core.audio_sets.find((a) => a.id === (state.coreTab === "words" ? "words_pt_only" : "sentences_pt_only"));
-    const roSet = core.audio_sets.find((a) => a.id === (state.coreTab === "words" ? "words_ro_to_pt" : "sentences_ro_to_pt"));
+    const ptSet = core.audio_sets.find((a) => a.id === (isWords ? "words_pt_only" : "sentences_pt_only"));
+    const roSet = core.audio_sets.find((a) => a.id === (isWords ? "words_ro_to_pt" : "sentences_ro_to_pt"));
 
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Step 6 · Months 2–6 Vocabulary &amp; Sentence Scale</div>
-        <h1 class="page-title">Core 2,500 Words, 2,500 Sentences &amp; 104 Audio Tracks</h1>
-        <p class="page-desc">Your entire Phase 1 frequency foundation—searchable, chapter-indexed, and paired with all 104 verified Lisbon neural .m4a tracks.</p>
-      </div>
+      ${renderCategoryHero(
+        mode,
+        isWords
+          ? "The 2,500 most common words in Portugal — sorted by real spoken frequency with Romanian & English cues and chapter audio."
+          : "2,500 everyday European Portuguese sentences (including 500 real-life Portugal scenes) paired with Lisbon audio chapters."
+      )}
 
       <div class="tabs">
-        <button class="tab-btn ${state.coreTab === "words" ? "active" : ""}" data-ctab="words">Top 2,500 Words</button>
-        <button class="tab-btn ${state.coreTab === "sentences" ? "active" : ""}" data-ctab="sentences">Top 2,500 Sentences</button>
-        <button class="tab-btn ${state.coreTab === "audio" ? "active" : ""}" data-ctab="audio">🎧 Full 104-Track Audio Vault</button>
+        <button class="tab-btn ${isWords ? "active" : ""}" data-root-nav="words">Base Words (2,500)</button>
+        <button class="tab-btn ${!isWords ? "active" : ""}" data-root-nav="sentences">Base Sentences (2,500)</button>
+        <button class="tab-btn" data-root-nav="listening">Active Listening (128 Tracks)</button>
       </div>
 
-      ${state.coreTab !== "audio" ? `
+      <details class="filter-drawer" ${isDesktopWide() ? "open" : ""}>
+        <summary class="filter-drawer-summary">
+          <span>Filters</span>
+          <span class="pill pill-accent" id="core-count-pill">${initialRows.length} matches</span>
+          <span class="filter-drawer-chevron" aria-hidden="true">⌄</span>
+        </summary>
         <div class="toolbar">
           <select id="core-ch" class="select-input">
             <option value="0" ${state.coreChapter === 0 ? "selected" : ""}>All 25 Chapters (2,500)</option>
             ${Array.from({ length: 25 }, (_, i) => i + 1).map((c) => `<option value="${c}" ${state.coreChapter === c ? "selected" : ""}>Chapter ${String(c).padStart(2, "0")} (${(c - 1) * 100 + 1}–${c * 100})</option>`).join("")}
           </select>
-          ${state.coreTab === "words" ? `
+          ${isWords ? `
             <select id="core-tag" class="select-input">
-              <option value="all" ${state.coreTag === "all" ? "selected" : ""}>All Tags</option>
-              <option value="new" ${state.coreTag === "new" ? "selected" : ""}>Non-Cognates (new)</option>
-              <option value="false_friend" ${state.coreTag === "false_friend" ? "selected" : ""}>False Friends</option>
-              <option value="cognate" ${state.coreTag === "cognate" ? "selected" : ""}>Cognates</option>
+              <option value="all" ${state.coreTag === "all" ? "selected" : ""}>All Word Types</option>
+              <option value="new" ${state.coreTag === "new" ? "selected" : ""}>New Words (learn first)</option>
+              <option value="false_friend" ${state.coreTag === "false_friend" ? "selected" : ""}>False Friends (watch out)</option>
+              <option value="cognate" ${state.coreTag === "cognate" ? "selected" : ""}>Easy Matches (like RO)</option>
             </select>
           ` : `
             <select id="core-tag" class="select-input">
@@ -2199,52 +2360,30 @@
             </select>
           `}
           <input id="core-search" class="search-input" type="search" placeholder="Search Portuguese, Romanian, English..." value="${esc(state.coreSearch)}" />
-          <span class="pill pill-accent" id="core-count-pill">${initialRows.length} matches</span>
         </div>
+      </details>
 
-        ${state.coreChapter > 0 ? `
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
-            <button class="btn btn-sm btn-soft" data-track="${esc(ptSet.chapters[chIdx].file)}" data-ttitle="${esc(ptSet.title + ' · ' + ptSet.chapters[chIdx].label)}">▶ Play Chapter ${String(state.coreChapter).padStart(2, "0")} (PT Only)</button>
-            <button class="btn btn-sm btn-soft" data-track="${esc(roSet.chapters[chIdx].file)}" data-ttitle="${esc(roSet.title + ' · ' + roSet.chapters[chIdx].label)}">▶ Play Chapter ${String(state.coreChapter).padStart(2, "0")} (RO → PT)</button>
-          </div>
-        ` : ""}
+      ${state.coreChapter > 0 ? `
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+          <button class="btn btn-sm btn-soft" data-track="${esc(ptSet.chapters[chIdx].file)}" data-ttitle="${esc(ptSet.title + " · " + ptSet.chapters[chIdx].label)}">▶ Listen Chapter ${String(state.coreChapter).padStart(2, "0")} (PT Only)</button>
+          <button class="btn btn-sm btn-soft" data-track="${esc(roSet.chapters[chIdx].file)}" data-ttitle="${esc(roSet.title + " · " + roSet.chapters[chIdx].label)}">▶ Listen Chapter ${String(state.coreChapter).padStart(2, "0")} (RO → PT)</button>
+        </div>
+      ` : ""}
 
-        <div id="core-table-wrap"></div>
-      ` : `
-        <div class="toolbar">
-          ${core.audio_sets.map((s) => `<button class="tab-btn ${state.coreAudioSet === s.id ? "active" : ""}" data-aset="${esc(s.id)}">${esc(s.title.replace("Top 2,500 ", ""))}</button>`).join("")}
-        </div>
-        <div class="card">
-          <div class="track-card track-card-featured">
-            <div class="track-info">
-              <div class="track-title">Continuous 25-Chapter Playlist — ${esc(activeAudioSet.title)}</div>
-              <div class="track-meta">Plays all 25 chapters back-to-back automatically with ⏮ / ⏭ controls (mobile-friendly streaming)</div>
-            </div>
-            <button class="btn btn-primary btn-sm" id="btn-play-all-chapters">▶ Play All 25 Chapters</button>
-          </div>
-          <div class="grid-3" style="margin-top:14px">
-            ${activeAudioSet.chapters.map((c, cIdx) => `
-              <div class="track-card" style="margin-bottom:0">
-                <div class="track-info"><div class="track-title">${esc(c.label)}</div></div>
-                <button class="play-btn" data-ch-idx="${cIdx}" title="Play from ${esc(c.label)} (Auto-Next)" aria-label="Play ${esc(c.label)}">▶</button>
-              </div>
-            `).join("")}
-          </div>
-        </div>
-      `}
+      <div id="core-table-wrap"></div>
     `;
 
-    root.querySelectorAll("[data-ctab]").forEach((b) => {
-      b.onclick = () => { state.coreTab = b.dataset.ctab; state.coreTag = "all"; state.corePage = 1; renderCurrent(); };
+    root.querySelectorAll("[data-root-nav]").forEach((b) => {
+      b.onclick = () => {
+        const dest = b.dataset.rootNav;
+        if (dest !== mode) {
+          state.coreTag = "all";
+          state.corePage = 1;
+          navigate(dest);
+        }
+      };
     });
-    root.querySelectorAll("[data-aset]").forEach((b) => {
-      b.onclick = () => { state.coreAudioSet = b.dataset.aset; renderCurrent(); };
-    });
-    const pac = document.getElementById("btn-play-all-chapters");
-    if (pac) pac.onclick = () => playChapterPlaylist(activeAudioSet, 0);
-    root.querySelectorAll("[data-ch-idx]").forEach((b) => {
-      b.onclick = () => playChapterPlaylist(activeAudioSet, parseInt(b.dataset.chIdx, 10) || 0);
-    });
+
     function paintCoreTable() {
       const filteredRows = getFilteredCoreRows();
       const tp = Math.max(1, Math.ceil(filteredRows.length / PER_PAGE));
@@ -2257,14 +2396,14 @@
       wrap.innerHTML = `
         <div class="table-wrap cards-on-mobile"><table class="data-table">
           <thead>
-            ${state.coreTab === "words"
-              ? `<tr><th>#</th><th>Portuguese (pt-PT)</th><th>POS</th><th>Romanian</th><th>English</th><th>Tag</th></tr>`
-              : `<tr><th>#</th><th>European Portuguese (pt-PT)</th><th>Romanian</th><th>English</th><th>Category</th><th>Ch</th></tr>`}
+            ${isWords
+              ? `<tr><th>#</th><th>Portuguese (pt-PT)</th><th>Type</th><th>Romanian</th><th>English</th><th>Tag</th></tr>`
+              : `<tr><th>#</th><th>European Portuguese (pt-PT)</th><th>Romanian</th><th>English</th><th>Topic</th><th>Ch</th></tr>`}
           </thead>
           <tbody>
-            ${pRows.length ? pRows.map((r) => state.coreTab === "words"
-              ? `<tr><td data-label="#">${r[0]}</td><td class="cell-hero" data-label="Portuguese"><strong style="color:var(--text)">${esc(r[2])}</strong></td><td data-label="POS">${esc(r[3])}</td><td data-label="RO" style="color:var(--lake)">${esc(r[4])}</td><td data-label="EN">${esc(r[5])}</td><td data-label="Tag"><span class="pill ${r[6] === "false_friend" ? "pill-danger" : r[6] === "new" ? "pill-lemon" : "pill-success"}">${esc(r[6])}</span></td></tr>`
-              : `<tr><td data-label="#">${r[0]}</td><td class="cell-hero" data-label="Portuguese"><strong style="color:var(--text)">${esc(r[2])}</strong></td><td data-label="RO" style="color:var(--lake)">${esc(r[3])}</td><td data-label="EN">${esc(r[4])}</td><td data-label="Category"><span class="pill ${r[5] === "corpus_spoken" ? "pill-accent" : "pill-lemon"}">${esc(CORE_DOMAIN_LABELS[r[5]] || r[5])}</span></td><td data-label="Chapter" style="white-space:nowrap">Ch ${String(r[1]).padStart(2, "0")}</td></tr>`
+            ${pRows.length ? pRows.map((r) => isWords
+              ? `<tr><td data-label="#">${r[0]}</td><td class="cell-hero" data-label="Portuguese"><strong style="color:var(--text)">${esc(r[2])}</strong></td><td data-label="Type">${esc(r[3])}</td><td data-label="RO" style="color:var(--lake)">${esc(r[4])}</td><td data-label="EN">${esc(r[5])}</td><td data-label="Tag"><span class="pill ${r[6] === "false_friend" ? "pill-danger" : r[6] === "new" ? "pill-lemon" : "pill-success"}">${esc(r[6])}</span></td></tr>`
+              : `<tr><td data-label="#">${r[0]}</td><td class="cell-hero" data-label="Portuguese"><strong style="color:var(--text)">${esc(r[2])}</strong></td><td data-label="RO" style="color:var(--lake)">${esc(r[3])}</td><td data-label="EN">${esc(r[4])}</td><td data-label="Topic"><span class="pill ${r[5] === "corpus_spoken" ? "pill-accent" : "pill-lemon"}">${esc(CORE_DOMAIN_LABELS[r[5]] || r[5])}</span></td><td data-label="Chapter" style="white-space:nowrap">Ch ${String(r[1]).padStart(2, "0")}</td></tr>`
             ).join("") : `<tr><td colspan="6" class="cell-empty" style="text-align:center;color:var(--text-muted);padding:18px">No matches found.</td></tr>`}
           </tbody>
         </table></div>
@@ -2285,7 +2424,7 @@
       state.coreChapter = parseInt(e.target.value, 10);
       state.corePage = 1;
       if (state.coreChapter !== 0 && state.coreTag !== "all") {
-        const hasMatch = state.coreTab === "sentences"
+        const hasMatch = !isWords
           ? core.sentences.some((r) => r[1] === state.coreChapter && matchesCoreSentenceTag(r[5], state.coreTag))
           : core.words.some((r) => r[1] === state.coreChapter && r[6] === state.coreTag);
         if (!hasMatch) state.coreTag = "all";
@@ -2297,8 +2436,7 @@
       state.coreTag = e.target.value;
       state.corePage = 1;
       if (state.coreChapter !== 0 && state.coreTag !== "all") {
-        if (state.coreTab === "sentences") {
-          // Sentence categories & domains span across chapters (e.g., 1-2000, 2001-2500, Transport Ch21-22)
+        if (!isWords) {
           state.coreChapter = 0;
           renderCurrent();
           return;
@@ -2315,7 +2453,84 @@
     const cs = document.getElementById("core-search");
     if (cs) cs.oninput = (e) => { state.coreSearch = e.target.value; state.corePage = 1; paintCoreTable(); };
     bindAudioButtons(root);
-    if (state.coreTab !== "audio") paintCoreTable();
+    paintCoreTable();
+  }
+
+  function renderListening(root) {
+    const core = HUB.core;
+    const activeAudioSet = core.audio_sets.find((a) => a.id === state.coreAudioSet) || core.audio_sets[0];
+    const packGroups = [
+      { title: "Lisbon Sounds & Compression Loops", sub: "Pack 1 · 5 new sounds & 20 fast lines", tracks: (HUB.pack1 && HUB.pack1.audio_tracks) || [] },
+      { title: "My 10 Personal Stories (Batches 1 & 2)", sub: "Pack 2 · 600 personal lines in 5 walk/shadow modes", tracks: (HUB.pack2 && HUB.pack2.audio_tracks) || [] },
+      { title: "Verbs & Everyday Pattern Loops", sub: "Pack 3 · 200 verbs, 15 core tenses & grammar", tracks: (HUB.pack3 && HUB.pack3.audio_tracks) || [] },
+      { title: "RO ↔ PT Traps & Memory Loops", sub: "Pack 4 · False friends, 120 tricks & Brazil traps", tracks: (HUB.pack4 && HUB.pack4.audio_tracks) || [] },
+      { title: "Numbers, Euro Prices & Time Loops", sub: "Pack 5 · 300 sequential entries (1.0×, 1.25×, RO→PT)", tracks: (HUB.pack5 && HUB.pack5.audio_tracks) || [] },
+    ];
+    const totalPackTracks = packGroups.reduce((sum, g) => sum + g.tracks.length, 0);
+    const totalCoreChapters = core.audio_sets.reduce((sum, s) => sum + (s.chapters ? s.chapters.length : 0), 0);
+
+    root.innerHTML = `
+      ${renderCategoryHero("listening", `All ${totalCoreChapters + totalPackTracks} European Portuguese listening tracks in one place — continuous 25-chapter playlists and hands-free walk loops.`)}
+
+      <div class="tabs">
+        <button class="tab-btn ${state.listeningTab === "core" ? "active" : ""}" data-ltab="core">Core 2,500 Playlists (${totalCoreChapters})</button>
+        <button class="tab-btn ${state.listeningTab === "packs" ? "active" : ""}" data-ltab="packs">Story &amp; Drill Loops (${totalPackTracks})</button>
+      </div>
+
+      ${state.listeningTab === "core" ? `
+        <div class="toolbar">
+          ${core.audio_sets.map((s) => `<button class="tab-btn ${state.coreAudioSet === s.id ? "active" : ""}" data-aset="${esc(s.id)}">${esc(s.title.replace("Top 2,500 ", ""))}</button>`).join("")}
+        </div>
+        <div class="card">
+          <div class="track-card track-card-featured">
+            <div class="track-info">
+              <div class="track-title">Continuous 25-Chapter Playlist — ${esc(activeAudioSet.title)}</div>
+              <div class="track-meta">Plays all 25 chapters back-to-back automatically with ⏮ / ⏭ controls</div>
+            </div>
+            <button class="btn btn-primary btn-sm" id="btn-play-all-chapters">▶ Play All 25 Chapters</button>
+          </div>
+          <div class="grid-3" style="margin-top:14px">
+            ${activeAudioSet.chapters.map((c, cIdx) => `
+              <div class="track-card" style="margin-bottom:0">
+                <div class="track-info"><div class="track-title">${esc(c.label)}</div></div>
+                <button class="play-btn" data-ch-idx="${cIdx}" title="Play from ${esc(c.label)} (Auto-Next)" aria-label="Play ${esc(c.label)}">▶</button>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      ` : `
+        <div class="grid-2">
+          ${packGroups.map((g) => `
+            <div class="card">
+              <h2 class="card-title">${esc(g.title)}</h2>
+              <p class="card-sub">${esc(g.sub)}</p>
+              ${g.tracks.map((t) => `
+                <div class="track-card">
+                  <div class="track-info">
+                    <div class="track-title">${esc(t.mode || t.title)}</div>
+                    ${t.mode ? `<div class="track-meta">${esc(t.title)}</div>` : `<div class="track-meta">Lisbon Voice · pt-PT</div>`}
+                  </div>
+                  <button class="play-btn" data-track="${esc(t.file)}" data-ttitle="${esc(t.title)}" aria-label="Play ${esc(t.title)}">▶</button>
+                </div>
+              `).join("")}
+            </div>
+          `).join("")}
+        </div>
+      `}
+    `;
+
+    root.querySelectorAll("[data-ltab]").forEach((b) => {
+      b.onclick = () => { state.listeningTab = b.dataset.ltab; renderCurrent(); };
+    });
+    root.querySelectorAll("[data-aset]").forEach((b) => {
+      b.onclick = () => { state.coreAudioSet = b.dataset.aset; renderCurrent(); };
+    });
+    const pac = document.getElementById("btn-play-all-chapters");
+    if (pac) pac.onclick = () => playChapterPlaylist(activeAudioSet, 0);
+    root.querySelectorAll("[data-ch-idx]").forEach((b) => {
+      b.onclick = () => playChapterPlaylist(activeAudioSet, parseInt(b.dataset.chIdx, 10) || 0);
+    });
+    bindAudioButtons(root);
   }
 
   // ===== VIEW: BUILT-IN 2,511-CARD FSRS FLASHCARDS ENGINE =====
@@ -2816,14 +3031,10 @@
       "all";
 
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Built-In Spaced Repetition · Free Offline FSRS Engine</div>
-        <h1 class="page-title">All 2,511 Flashcards (FSRS + Lisbon Audio)</h1>
-        <p class="page-desc">Every single card from your Anki Master deck runs natively right here on your phone and computer—with real FSRS-5 scheduling (0.90 target retention), zero setup, and offline caching.</p>
-      </div>
+      ${renderCategoryHero("flashcards", "All 2,511 cards with native Lisbon audio and automatic smart review scheduling — works offline on phone and computer.")}
 
       <div class="fc-stats-strip">
-        <div class="fc-stat-box stat-due"><div class="fc-stat-num">${totalStats.dueCount}</div><div class="fc-stat-lbl">Due Reviews Now</div></div>
+        <div class="fc-stat-box stat-due"><div class="fc-stat-num">${totalStats.dueCount}</div><div class="fc-stat-lbl">Due Now</div></div>
         <div class="fc-stat-box"><div class="fc-stat-num">${totalStats.newTodayCount}</div><div class="fc-stat-lbl">New Ready Today</div></div>
         <div class="fc-stat-box"><div class="fc-stat-num">${totalStats.reviewedToday + totalStats.learnedToday}</div><div class="fc-stat-lbl">Studied Today</div></div>
         <div class="fc-stat-box stat-mastered"><div class="fc-stat-num">${totalStats.masteredCount} / ${allCards.length}</div><div class="fc-stat-lbl">Mastered (≥7d)</div></div>
@@ -2832,18 +3043,18 @@
       <div class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
           <div>
-            <h2 class="card-title" style="margin:0">Today's FSRS Study Queue</h2>
+            <h2 class="card-title" style="margin:0">Today's Smart Study Queue</h2>
             <div style="font-size:13.5px;color:var(--text-muted)">Say every European Portuguese answer <strong>OUT LOUD</strong> before tapping Show Answer.</div>
           </div>
-          <button class="btn btn-primary" id="fc-start-recommended">▶ Study Recommended Queue (${totalStats.orderedQueue.length})</button>
+          <button class="btn btn-primary" id="fc-start-recommended">▶ Study Next Cards (${totalStats.orderedQueue.length})</button>
         </div>
       </div>
 
       <details class="fold-card fold-compact">
         <summary class="fold-summary">
           <div class="fold-summary-main">
-            <span class="fold-summary-title" style="font-size:15.5px">FSRS Settings &amp; Progress Backup</span>
-            <span class="fold-summary-sub">${store.settings.dailyNew} new/day · Retention ${store.settings.retention.toFixed(2)} · Auto-play ${store.settings.autoPlay ? "ON" : "OFF"}</span>
+            <span class="fold-summary-title" style="font-size:15.5px">Study Settings &amp; Progress Backup</span>
+            <span class="fold-summary-sub">${store.settings.dailyNew} new/day · Target ${Math.round(store.settings.retention * 100)}% recall · Auto-play ${store.settings.autoPlay ? "ON" : "OFF"}</span>
           </div>
           <span class="fold-chevron" aria-hidden="true">⌄</span>
         </summary>
@@ -2971,16 +3182,12 @@
     }
   }
 
-  // ===== VIEW 7: ANKI FSRS DECKS, PROMPTS & VETTED RESOURCES =====
-  function renderResources(root) {
+  // ===== VIEW: GUIDES & ANKI (#guides, alias #resources) =====
+  function renderGuides(root) {
     const meta = HUB.meta;
     const cloud = isCloudHost();
     root.innerHTML = `
-      <div class="page-header">
-        <div class="page-eyebrow">Step 7 · Spaced Repetition, Immersion &amp; AI Practice</div>
-        <h1 class="page-title">Anki FSRS Decks, Portugal Resources &amp; AI Prompts</h1>
-        <p class="page-desc">Review all 2,511 flashcards right inside this web app, sync your official Mac Anki deck to AnkiWeb + AnkiDroid (free on Android), and access your Portugal immersion links.</p>
-      </div>
+      ${renderCategoryHero("guides", "All 6 full study guides (readable offline), ready-to-import Anki decks with Lisbon audio, vetted Portugal podcasts, and AI practice prompts.")}
 
       <!-- Two Ways to Run Anki on Mobile & Web -->
       <div class="card" style="border-color:var(--accent)">
@@ -3139,27 +3346,42 @@
     }
   }
 
-  // ===== Routing & Shell Chrome =====
-  const VALID_ROUTES = ["today", "flashcards", "sounds", "islands", "verbs", "shield", "numbers", "core", "resources"];
-  const MORE_SHEET_ROUTES = ["verbs", "shield", "numbers", "core", "resources"];
+  // ===== Routing & Living Tree Shell Chrome =====
+  const MORE_SHEET_ROUTES = ["words", "sentences", "verbs", "sounds", "bridge", "daily", "numbers", "guides"];
   const ROUTE_META = {
-    today: { stage: "Daily", title: "Today" },
-    flashcards: { stage: "Daily", title: "Flashcards" },
-    sounds: { stage: "Step 1", title: "Sound Trainer" },
-    islands: { stage: "Step 2", title: "Language Islands" },
-    verbs: { stage: "Step 3", title: "Verbs & Grammar" },
-    shield: { stage: "Step 4", title: "False-Friends Shield" },
-    numbers: { stage: "Step 5", title: "Numbers & Time" },
-    core: { stage: "Step 6", title: "Core 2,500 & Audio" },
-    resources: { stage: "Step 7", title: "Anki & Resources" },
+    tree: { stage: "Home", title: "Living Tree" },
+    words: { stage: "Root", title: "Base Words" },
+    sentences: { stage: "Root", title: "Base Sentences" },
+    listening: { stage: "Root", title: "Active Listening" },
+    islands: { stage: "Trunk", title: "My Stories" },
+    verbs: { stage: "Trunk", title: "Verbs & Patterns" },
+    sounds: { stage: "Branch", title: "Lisbon Sounds" },
+    bridge: { stage: "Branch", title: "RO ↔ PT & Traps" },
+    flashcards: { stage: "Canopy", title: "Smart Cards" },
+    daily: { stage: "Canopy", title: "Daily Plan" },
+    numbers: { stage: "Canopy", title: "Numbers & Time" },
+    guides: { stage: "Canopy", title: "Guides & Anki" },
   };
 
-  function navigate(route) {
-    if (!VALID_ROUTES.includes(route)) route = "today";
+  let pendingTreeZoomBack = false;
+
+  function openRoomsModal() {
+    const mm = document.getElementById("modal-more");
+    if (mm) mm.classList.add("open");
+    if (document.body) document.body.classList.add("modal-open");
+  }
+
+  function navigate(route, opts) {
+    const prevRoute = state.route;
+    const resolved = resolveRoute(route);
     stopShadowLoop();
-    state.route = route;
-    if (window.location.hash !== `#${route}`) {
-      try { history.replaceState(null, "", `#${route}`); } catch (e) {}
+    if (prevRoute === "tree" && resolved !== "tree" && window.PT_TREE && window.PT_TREE.unmountTree) {
+      window.PT_TREE.unmountTree();
+    }
+    pendingTreeZoomBack = !!(opts && opts.zoomBack && resolved === "tree" && prevRoute !== "tree");
+    state.route = resolved;
+    if (window.location.hash !== `#${resolved}`) {
+      try { history.replaceState(null, "", `#${resolved}`); } catch (e) {}
     }
     closeModals();
     renderCurrent();
@@ -3167,6 +3389,17 @@
   }
 
   function syncNavHighlight() {
+    const isTree = state.route === "tree";
+    if (document.body) {
+      document.body.classList.toggle("mode-tree", isTree);
+      document.body.classList.toggle("mode-branch", !isTree);
+    }
+    const ambEl = document.getElementById("cat-ambient-bg");
+    if (ambEl) {
+      const heroMeta = CATEGORY_HERO_META[state.route];
+      ambEl.style.backgroundImage = !isTree && heroMeta ? `url("${heroMeta.art}")` : "none";
+    }
+
     document.querySelectorAll("[data-route]").forEach((el) => {
       el.classList.toggle("active", el.dataset.route === state.route);
     });
@@ -3174,53 +3407,61 @@
     if (moreBtn) {
       moreBtn.classList.toggle("active", MORE_SHEET_ROUTES.includes(state.route));
     }
-    const rm = ROUTE_META[state.route] || ROUTE_META.today;
+    const rm = ROUTE_META[state.route] || ROUTE_META.tree;
     const stageEl = document.getElementById("topbar-stage");
     const titleEl = document.getElementById("topbar-title");
     if (stageEl) stageEl.textContent = rm.stage;
     if (titleEl) titleEl.textContent = rm.title;
-
-    // Live due badge on desktop sidebar Flashcards link
-    const dueEl = document.getElementById("nav-fc-due");
-    if (dueEl) {
-      try {
-        const fcStats = getDeckQueueStats(buildAllFlashcards(), loadFsrsStore(), "all", state.fcExtraNew);
-        const ready = fcStats.orderedQueue.length;
-        if (ready > 0) {
-          dueEl.textContent = String(ready);
-          dueEl.hidden = false;
-        } else {
-          dueEl.hidden = true;
-        }
-      } catch (e) {}
-    }
   }
 
   function renderCurrent() {
     syncNavHighlight();
     const root = document.getElementById("app-main");
     if (!root) return;
-    if (state.route === "today") renderToday(root);
-    else if (state.route === "flashcards") renderFlashcards(root);
-    else if (state.route === "sounds") renderSounds(root);
+    if (state.route !== "tree" && window.PT_TREE && window.PT_TREE.unmountTree) {
+      window.PT_TREE.unmountTree();
+    }
+    if (state.route === "tree") {
+      const zBack = pendingTreeZoomBack;
+      pendingTreeZoomBack = false;
+      if (window.PT_TREE && window.PT_TREE.renderTreeHome) {
+        window.PT_TREE.renderTreeHome(root, {
+          progressMap: computeTreeProgress(),
+          theme: state.theme,
+          zoomBack: zBack,
+          onSelectRoute: (r) => navigate(r),
+          onOpenMap: openRoomsModal,
+          onOpenPhone: openPhoneModal,
+          onToggleTheme: toggleTheme,
+        });
+      }
+      return;
+    }
+    if (state.route === "words") renderCoreDataView(root, "words");
+    else if (state.route === "sentences") renderCoreDataView(root, "sentences");
+    else if (state.route === "listening") renderListening(root);
     else if (state.route === "islands") renderIslands(root);
     else if (state.route === "verbs") renderVerbs(root);
-    else if (state.route === "shield") renderShield(root);
+    else if (state.route === "sounds") renderSounds(root);
+    else if (state.route === "bridge") renderShield(root);
+    else if (state.route === "flashcards") renderFlashcards(root);
+    else if (state.route === "daily") renderDaily(root);
     else if (state.route === "numbers") renderNumbers(root);
-    else if (state.route === "core") renderCore(root);
-    else if (state.route === "resources") renderResources(root);
+    else if (state.route === "guides") renderGuides(root);
   }
 
   // ===== Theme & Modals =====
   function applyTheme() {
     document.documentElement.setAttribute("data-theme", state.theme);
-    const label = state.theme === "dark" ? "☀️ Switch Light Mode" : "🌙 Switch Dark Mode";
+    const label = state.theme === "dark" ? "☀️ Sunlit Mode" : "🌙 Moonlit Mode";
     const sBtn = document.getElementById("btn-theme-side");
     const tBtn = document.getElementById("btn-theme-top");
+    const treeTBtn = document.getElementById("tree-btn-theme");
     if (sBtn) sBtn.textContent = label;
     if (tBtn) tBtn.textContent = state.theme === "dark" ? "☀️" : "🌙";
+    if (treeTBtn) treeTBtn.textContent = state.theme === "dark" ? "☀️" : "🌙";
     const metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) metaTheme.setAttribute("content", state.theme === "dark" ? "#151510" : "#3D3B23");
+    if (metaTheme) metaTheme.setAttribute("content", state.theme === "dark" ? "#12130E" : "#3D3B23");
   }
 
   function toggleTheme() {
@@ -3427,23 +3668,51 @@
     };
 
     document.querySelectorAll("[data-route]").forEach((btn) => {
-      btn.onclick = () => navigate(btn.dataset.route);
+      btn.onclick = () => navigate(btn.dataset.route, { zoomBack: btn.dataset.route === "tree" });
     });
-    document.getElementById("btn-mobile-more").onclick = () => {
-      document.getElementById("modal-more").classList.add("open");
-      if (document.body) document.body.classList.add("modal-open");
-    };
-    document.getElementById("close-more").onclick = closeModals;
-    document.getElementById("close-phone").onclick = closeModals;
+    const backTreeBtn = document.getElementById("btn-back-tree");
+    if (backTreeBtn) backTreeBtn.onclick = () => navigate("tree", { zoomBack: true });
+    const roomsTopBtn = document.getElementById("btn-open-rooms-top");
+    if (roomsTopBtn) roomsTopBtn.onclick = openRoomsModal;
+    const mobileMoreBtn = document.getElementById("btn-mobile-more");
+    if (mobileMoreBtn) mobileMoreBtn.onclick = openRoomsModal;
+    const cm = document.getElementById("close-more");
+    if (cm) cm.onclick = closeModals;
+    const cp = document.getElementById("close-phone");
+    if (cp) cp.onclick = closeModals;
     const cr = document.getElementById("close-reader");
     if (cr) cr.onclick = closeModals;
-    document.getElementById("btn-open-phone-side").onclick = openPhoneModal;
-    document.getElementById("btn-open-phone-top").onclick = openPhoneModal;
+    const pSide = document.getElementById("btn-open-phone-side");
+    if (pSide) pSide.onclick = openPhoneModal;
+    const pTop = document.getElementById("btn-open-phone-top");
+    if (pTop) pTop.onclick = openPhoneModal;
     const ps = document.getElementById("btn-open-phone-sheet");
     if (ps) ps.onclick = openPhoneModal;
-    document.getElementById("btn-theme-side").onclick = toggleTheme;
-    document.getElementById("btn-theme-top").onclick = toggleTheme;
-    document.getElementById("btn-update-qr").onclick = () => updatePhoneQR(document.getElementById("phone-url-input").value);
+    const tSide = document.getElementById("btn-theme-side");
+    if (tSide) tSide.onclick = toggleTheme;
+    const tTop = document.getElementById("btn-theme-top");
+    if (tTop) tTop.onclick = toggleTheme;
+    const uQr = document.getElementById("btn-update-qr");
+    if (uQr) uQr.onclick = () => updatePhoneQR(document.getElementById("phone-url-input").value);
+
+    // Subtle scroll parallax on category hero banners (respects reduced motion)
+    if (typeof window !== "undefined" && window.addEventListener) {
+      let parallaxPending = false;
+      window.addEventListener("scroll", () => {
+        if (parallaxPending || state.route === "tree") return;
+        parallaxPending = true;
+        const applyParallax = () => {
+          parallaxPending = false;
+          const img = document.querySelector(".cat-hero-img");
+          if (img) {
+            const y = Math.min(20, Math.max(0, (window.scrollY || 0) * 0.08));
+            img.style.setProperty("--hero-parallax", `${y.toFixed(1)}px`);
+          }
+        };
+        if (typeof requestAnimationFrame === "function") requestAnimationFrame(applyParallax);
+        else applyParallax();
+      }, { passive: true });
+    }
 
     // Close modals on backdrop click or Escape + Flashcards keyboard shortcuts
     ["modal-more", "modal-phone", "modal-reader"].forEach((id) => {
@@ -3471,8 +3740,8 @@
       }
     });
     window.addEventListener("hashchange", () => {
-      const r = (window.location.hash || "#today").replace("#", "");
-      if (r !== state.route && VALID_ROUTES.includes(r)) {
+      const r = resolveRoute(window.location.hash || "#tree");
+      if (r !== state.route) {
         state.route = r;
         renderCurrent();
       }
@@ -3482,7 +3751,7 @@
       navigator.serviceWorker.register("./sw.js").catch(() => {});
     }
 
-    if (!VALID_ROUTES.includes(state.route)) state.route = "today";
+    state.route = resolveRoute(state.route);
     renderCurrent();
   }
 

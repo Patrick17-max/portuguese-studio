@@ -1,112 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#3D3B23" />
-  <title>Patrick's European Portuguese (pt-PT) Learning Hub</title>
+  <meta name="theme-color" content="#12130E" />
+  <title>Patrick's European Portuguese (pt-PT) Living Tree Studio</title>
   <link rel="icon" type="image/svg+xml" href="hub/icon.svg" />
   <link rel="apple-touch-icon" href="hub/icon-192.png" />
   <script>if(location.protocol.startsWith("http")){var l=document.createElement("link");l.rel="manifest";l.href="manifest.json";document.head.appendChild(l);}</script>
   <link rel="stylesheet" href="hub/styles.css" />
 </head>
-<body>
+<body class="mode-tree">
+  <!-- Full-Screen Soft Ambient Botanical Backdrop for Branch Views -->
+  <div class="cat-ambient-bg" id="cat-ambient-bg" aria-hidden="true"></div>
+
   <div class="app-shell">
-    <!-- Desktop Sidebar Navigation (Ordered Logically) -->
-    <aside class="sidebar" aria-label="Primary Navigation">
-      <div class="wada-ribbon" aria-hidden="true">
-        <span class="wr-lincoln"></span>
-        <span class="wr-lake"></span>
-        <span class="wr-lemon"></span>
-        <span class="wr-cobalt"></span>
-      </div>
-      <div class="brand">
-        <div class="brand-mark" aria-hidden="true">PT</div>
-        <div class="brand-copy">
-          <div class="brand-title">Portugal Studio</div>
-          <div class="brand-sub">Strictly pt-PT · RO → Lisbon</div>
-        </div>
-      </div>
-
-      <ul class="nav-list" id="desktop-nav">
-        <li class="nav-section-label">Daily Command</li>
-        <li>
-          <button class="nav-btn active" data-route="today">
-            <span class="nav-step">0</span>
-            <span class="nav-label">Start Here · Today</span>
-          </button>
-        </li>
-        <li>
-          <button class="nav-btn" data-route="flashcards">
-            <span class="nav-step nav-step-fc">F</span>
-            <span class="nav-label">Flashcards (2,511)</span>
-            <span class="nav-due-pill" id="nav-fc-due" hidden></span>
-          </button>
-        </li>
-
-        <li class="nav-section-label">Study Order · Steps 1–6</li>
-        <li>
-          <button class="nav-btn" data-route="sounds">
-            <span class="nav-step">1</span>
-            <span class="nav-label">Week-1 Sound Trainer</span>
-          </button>
-        </li>
-        <li>
-          <button class="nav-btn" data-route="islands">
-            <span class="nav-step">2</span>
-            <span class="nav-label">Language Islands (600)</span>
-          </button>
-        </li>
-        <li>
-          <button class="nav-btn" data-route="verbs">
-            <span class="nav-step">3</span>
-            <span class="nav-label">Verbs &amp; Grammar (1,320)</span>
-          </button>
-        </li>
-        <li>
-          <button class="nav-btn" data-route="shield">
-            <span class="nav-step">4</span>
-            <span class="nav-label">False Friends &amp; Shield</span>
-          </button>
-        </li>
-        <li>
-          <button class="nav-btn" data-route="numbers">
-            <span class="nav-step">5</span>
-            <span class="nav-label">Numbers, Prices &amp; Time</span>
-          </button>
-        </li>
-        <li>
-          <button class="nav-btn" data-route="core">
-            <span class="nav-step">6</span>
-            <span class="nav-label">Core 2,500 &amp; Audio Vault</span>
-          </button>
-        </li>
-
-        <li class="nav-section-label">Tools &amp; Sync</li>
-        <li>
-          <button class="nav-btn" data-route="resources">
-            <span class="nav-step">7</span>
-            <span class="nav-label">Anki FSRS &amp; Resources</span>
-          </button>
-        </li>
-      </ul>
-
-      <div class="sidebar-footer">
-        <button class="btn btn-soft btn-sm" id="btn-open-phone-side">Open on Phone (QR)</button>
-        <button class="btn btn-sm" id="btn-theme-side">🌙 Switch Dark Mode</button>
-      </div>
-    </aside>
-
-    <!-- Main Area -->
-    <div class="main-area">
-      <header class="topbar">
+    <!-- Main Full-Width Area (No Permanent Sidebar — Living Tree Is Home) -->
+    <div class="main-area" id="main-area">
+      <!-- Floating Branch Topbar (Hidden on Full-Screen Living Tree Home) -->
+      <header class="topbar branch-topbar" id="branch-topbar">
         <div class="topbar-left">
-          <div class="topbar-crumb" id="topbar-crumb" aria-label="Current location">
-            <span class="crumb-stage" id="topbar-stage">Daily</span>
+          <button type="button" class="btn btn-sm back-tree-pill" id="btn-back-tree" aria-label="Return to Living Tree home">← Tree</button>
+          <div class="topbar-crumb" id="topbar-crumb" aria-label="Current study room">
+            <span class="crumb-stage" id="topbar-stage">Root</span>
             <span class="crumb-sep" aria-hidden="true">/</span>
-            <span class="crumb-title" id="topbar-title">Today</span>
+            <span class="crumb-title" id="topbar-title">Base Words</span>
           </div>
-          <span class="pt-lock-pill"><span class="pt-lock-dot" aria-hidden="true"></span>Portugal (pt-PT) · AO90</span>
+          <span class="pt-lock-pill"><span class="pt-lock-dot" aria-hidden="true"></span>Portugal (pt-PT)</span>
         </div>
         <div class="topbar-actions">
           <label for="global-speed" class="sr-only">Audio Speed</label>
@@ -116,8 +36,9 @@
             <option value="1" selected>1.0× Natural</option>
             <option value="1.25">1.25× Fast</option>
           </select>
-          <button class="btn btn-sm btn-soft topbar-phone-btn" id="btn-open-phone-top" title="Open Hub on your phone over Wi-Fi">Phone QR</button>
-          <button class="btn btn-sm topbar-theme-btn" id="btn-theme-top" title="Toggle Light / Dark theme" aria-label="Toggle Light or Dark theme">🌙</button>
+          <button type="button" class="btn btn-sm btn-soft topbar-rooms-btn" id="btn-open-rooms-top" title="Jump to any room">All Rooms</button>
+          <button type="button" class="btn btn-sm btn-soft topbar-phone-btn" id="btn-open-phone-top" title="Open Hub on your phone over Wi-Fi">Phone QR</button>
+          <button type="button" class="btn btn-sm topbar-theme-btn" id="btn-theme-top" title="Switch Sunlit / Moonlit theme" aria-label="Toggle Light or Dark theme">🌙</button>
         </div>
       </header>
 
@@ -135,7 +56,7 @@
       <div class="gp-meta" id="gp-meta-toggle" role="button" tabindex="0" aria-expanded="false" title="Tap to toggle seek bar">
         <div class="gp-title" id="gp-title">Audio Track</div>
         <div class="gp-sub-row">
-          <span class="gp-sub" id="gp-sub">Lisbon Neural Voice · pt-PT</span>
+          <span class="gp-sub" id="gp-sub">Lisbon Voice · pt-PT</span>
           <span class="gp-time" id="gp-time">0:00 / 0:00</span>
         </div>
       </div>
@@ -161,13 +82,25 @@
     <audio id="gp-audio" class="sr-only" preload="metadata"></audio>
   </div>
 
-  <!-- Mobile Bottom Navigation -->
+  <!-- Mobile Bottom Navigation (Shown Inside Branch Rooms; Hidden on Full-Screen Tree Home) -->
   <nav class="mobile-nav" aria-label="Mobile Navigation" id="mobile-nav">
-    <button class="mobile-nav-btn active" data-route="today">
+    <button class="mobile-nav-btn" data-route="tree">
       <span class="mobile-nav-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c-4 0-7-2.5-7-6a5 5 0 0 1 3.2-4.6A5 5 0 0 1 15.8 2.4 5 5 0 0 1 19 7c0 3.5-3 6-7 6Z"/><path d="M8 21h8"/></svg>
       </span>
-      <span>Today</span>
+      <span>Tree</span>
+    </button>
+    <button class="mobile-nav-btn" data-route="listening">
+      <span class="mobile-nav-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="4" height="6" rx="1.5"/><rect x="18" y="14" width="4" height="6" rx="1.5"/></svg>
+      </span>
+      <span>Listen</span>
+    </button>
+    <button class="mobile-nav-btn" data-route="islands">
+      <span class="mobile-nav-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+      </span>
+      <span>Stories</span>
     </button>
     <button class="mobile-nav-btn" data-route="flashcards">
       <span class="mobile-nav-icon" aria-hidden="true">
@@ -175,53 +108,49 @@
       </span>
       <span>Cards</span>
     </button>
-    <button class="mobile-nav-btn" data-route="sounds">
-      <span class="mobile-nav-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="4" height="6" rx="1.5"/><rect x="18" y="14" width="4" height="6" rx="1.5"/></svg>
-      </span>
-      <span>Sounds</span>
-    </button>
-    <button class="mobile-nav-btn" data-route="islands">
-      <span class="mobile-nav-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
-      </span>
-      <span>Islands</span>
-    </button>
     <button class="mobile-nav-btn" id="btn-mobile-more">
       <span class="mobile-nav-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
       </span>
-      <span>All Steps</span>
+      <span>Rooms</span>
     </button>
   </nav>
 
-  <!-- Mobile All-Steps Bottom Sheet Modal -->
+  <!-- All 11 Study Rooms Drawer / Bottom Sheet -->
   <div class="modal-backdrop modal-sheet-backdrop" id="modal-more" role="dialog" aria-modal="true" aria-labelledby="more-title">
     <div class="modal-card modal-sheet-card">
       <div class="sheet-handle" aria-hidden="true"></div>
       <div class="modal-head">
         <div>
-          <div class="sheet-eyebrow">Strictly pt-PT · AO90</div>
-          <h2 class="card-title" id="more-title" style="margin:0">All Study Steps</h2>
+          <div class="sheet-eyebrow">Living Tree · Portugal (pt-PT)</div>
+          <h2 class="card-title" id="more-title" style="margin:0">All 11 Study Rooms</h2>
         </div>
-        <button class="btn btn-sm" id="close-more" aria-label="Close steps menu">✕</button>
+        <button class="btn btn-sm" id="close-more" aria-label="Close rooms menu">✕</button>
       </div>
       <div class="sheet-nav-list" id="mobile-drawer-links">
-        <div class="sheet-group-label">Daily Command</div>
-        <button class="sheet-nav-btn" data-route="today"><span class="nav-step">0</span><span>Start Here · Daily Routine &amp; Timers</span></button>
-        <button class="sheet-nav-btn" data-route="flashcards"><span class="nav-step nav-step-fc">F</span><span>Flashcards · All 2,511 FSRS Cards</span></button>
+        <button class="sheet-nav-btn sheet-tree-btn" data-route="tree"><span class="nav-step">🌳</span><span>Living Tree Home (Overview)</span></button>
 
-        <div class="sheet-group-label">Study Order · Steps 1–6</div>
-        <button class="sheet-nav-btn" data-route="sounds"><span class="nav-step">1</span><span>Week-1 Sound Trainer &amp; Bridge</span></button>
-        <button class="sheet-nav-btn" data-route="islands"><span class="nav-step">2</span><span>Patrick's 10 Language Islands (600)</span></button>
-        <button class="sheet-nav-btn" data-route="verbs"><span class="nav-step">3</span><span>Top 200 Verbs &amp; Unlabeled Grammar</span></button>
-        <button class="sheet-nav-btn" data-route="shield"><span class="nav-step">4</span><span>False Friends &amp; Mnemonic Shield</span></button>
-        <button class="sheet-nav-btn" data-route="numbers"><span class="nav-step">5</span><span>Numbers, Prices, Time &amp; Dates (300)</span></button>
-        <button class="sheet-nav-btn" data-route="core"><span class="nav-step">6</span><span>Core 2,500 Words, Sentences &amp; Audio</span></button>
+        <div class="sheet-group-label">Roots · Foundation</div>
+        <button class="sheet-nav-btn" data-route="words"><span class="nav-step">1</span><span>Base Words · Top 2,500 Words</span></button>
+        <button class="sheet-nav-btn" data-route="sentences"><span class="nav-step">2</span><span>Base Sentences · Top 2,500 Lines</span></button>
+        <button class="sheet-nav-btn" data-route="listening"><span class="nav-step">3</span><span>Active Listening · 128 Audio Tracks</span></button>
 
-        <div class="sheet-group-label">Tools &amp; Sync</div>
-        <button class="sheet-nav-btn" data-route="resources"><span class="nav-step">7</span><span>Anki FSRS Decks, Prompts &amp; Guides</span></button>
-        <button class="sheet-nav-btn sheet-tool-btn" id="btn-open-phone-sheet"><span class="nav-step">QR</span><span>Open on Phone / Install PWA</span></button>
+        <div class="sheet-group-label">Trunk · Core Speaking</div>
+        <button class="sheet-nav-btn" data-route="islands"><span class="nav-step">4</span><span>My Stories · 10 Personal Islands (600)</span></button>
+        <button class="sheet-nav-btn" data-route="verbs"><span class="nav-step">5</span><span>Verbs &amp; Patterns · 200 Verbs &amp; Grammar</span></button>
+
+        <div class="sheet-group-label">Main Branches · Ear &amp; Bridge</div>
+        <button class="sheet-nav-btn" data-route="sounds"><span class="nav-step">6</span><span>Lisbon Sounds · 5 New Sounds &amp; Ear Quiz</span></button>
+        <button class="sheet-nav-btn" data-route="bridge"><span class="nav-step">7</span><span>RO ↔ PT &amp; Traps · Shortcuts &amp; Shield</span></button>
+
+        <div class="sheet-group-label">Canopy · Daily Tools</div>
+        <button class="sheet-nav-btn" data-route="flashcards"><span class="nav-step">8</span><span>Smart Cards · All 2,511 Cards</span></button>
+        <button class="sheet-nav-btn" data-route="daily"><span class="nav-step">9</span><span>Daily Plan · Checklist &amp; Timers</span></button>
+        <button class="sheet-nav-btn" data-route="numbers"><span class="nav-step">10</span><span>Numbers &amp; Time · Euros, Clocks &amp; Dates</span></button>
+        <button class="sheet-nav-btn" data-route="guides"><span class="nav-step">11</span><span>Guides &amp; Anki · 6 Guides, Sync &amp; Podcasts</span></button>
+
+        <div class="sheet-group-label">Phone &amp; Offline</div>
+        <button class="sheet-nav-btn sheet-tool-btn" id="btn-open-phone-sheet"><span class="nav-step">QR</span><span>Open on Phone / Install App</span></button>
       </div>
     </div>
   </div>
@@ -280,6 +209,7 @@
   <script src="hub/data/guides_content.js"></script>
   <script src="hub/qr.js"></script>
   <script src="hub/fsrs.js"></script>
+  <script src="hub/tree.js"></script>
   <script src="hub/app.js"></script>
 </body>
 </html>

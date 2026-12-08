@@ -1,5 +1,5 @@
 /* Offline Service Worker for Patrick's European Portuguese (pt-PT) Learning Hub */
-const SHELL_CACHE = "pt-studio-shell-v2";
+const SHELL_CACHE = "pt-studio-shell-v3";
 const AUDIO_CACHE = "pt-studio-audio-v1";
 const MAX_CACHED_CLIPS = 500;
 
@@ -8,12 +8,22 @@ const SHELL_ASSETS = [
   "./index.html",
   "./manifest.json",
   "./hub/styles.css",
+  "./hub/tree.js",
   "./hub/app.js",
   "./hub/fsrs.js",
   "./hub/qr.js",
   "./hub/icon.svg",
   "./hub/icon-192.png",
   "./hub/icon-512.png",
+  "./hub/art/tree_desktop.webp",
+  "./hub/art/tree_mobile.webp",
+  "./hub/art/cat_roots.webp",
+  "./hub/art/cat_stories.webp",
+  "./hub/art/cat_grammar.webp",
+  "./hub/art/cat_sounds.webp",
+  "./hub/art/cat_bridge.webp",
+  "./hub/art/cat_cards.webp",
+  "./hub/art/cat_courtyard.webp",
   "./hub/data/pack1.js",
   "./hub/data/pack2.js",
   "./hub/data/pack3.js",
